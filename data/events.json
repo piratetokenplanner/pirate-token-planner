@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-11-28T18:48:21.009Z",
+    "checkedAt": "2026-11-29T01:04:26.766Z",
     "reachable": true,
     "found": [
      {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-11-28T18:48:21.375Z",
+    "checkedAt": "2026-11-29T01:04:27.010Z",
     "reachable": true,
     "found": [
      {
@@ -42,12 +42,14 @@
      }
     ],
     "verified": true,
-    "hash": "0ab8ace4615a3168",
+    "hash": "dc0453419c7adf07",
     "changedSinceLastCheck": true
    }
   ],
-  "newsHits": [],
-  "status": "confirmed"
+  "newsHits": [
+   "end event"
+  ],
+  "status": "announced"
  },
  {
   "id": "ch8-launch",
@@ -67,7 +69,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-11-28T18:48:21.376Z",
+    "checkedAt": "2026-11-29T01:04:27.011Z",
     "reachable": true,
     "found": [
      {
@@ -127,7 +129,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-11-28T18:48:21.820Z",
+    "checkedAt": "2026-11-29T01:04:28.476Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +138,7 @@
      }
     ],
     "verified": true,
-    "hash": "f7e9a5de03917458",
+    "hash": "7e55a9946b7dc7e3",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +146,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-11-28T18:48:21.908Z",
+    "checkedAt": "2026-11-29T01:04:28.625Z",
     "reachable": true,
     "found": [
      {
@@ -168,22 +170,22 @@
   "status": "pattern",
   "fromHistory": {
    "byKind": {
-    "bundle": 7787,
-    "outfit": 80876,
-    "pickaxe": 8047,
-    "emote": 5316,
-    "backpack": -15731,
-    "instrument": 11150,
-    "wrap": 426,
-    "glider": 5654,
-    "kicks": 6565,
-    "jamtrack": -25485,
-    "other": 1431,
-    "contrail": -441,
-    "car": 226,
-    "lego": -265,
-    "sidekick": -2507,
-    "loadingscreen": -625
+    "bundle": 7311,
+    "outfit": 80690,
+    "pickaxe": 8017,
+    "emote": 5320,
+    "backpack": -15839,
+    "instrument": 11161,
+    "wrap": 374,
+    "glider": 5639,
+    "kicks": 6606,
+    "jamtrack": -25434,
+    "other": 1435,
+    "contrail": -439,
+    "car": 220,
+    "lego": -264,
+    "sidekick": -2490,
+    "loadingscreen": -624
    },
    "from": [
     {
@@ -192,22 +194,22 @@
      "label": "Winterfest 2025",
      "days": 15,
      "byKind": {
-      "bundle": 7787,
-      "outfit": 80876,
-      "pickaxe": 8047,
-      "emote": 5316,
-      "backpack": -15731,
-      "instrument": 11150,
-      "wrap": 426,
-      "glider": 5654,
-      "kicks": 6565,
-      "jamtrack": -25485,
-      "other": 1431,
-      "contrail": -441,
-      "car": 226,
-      "lego": -265,
-      "sidekick": -2507,
-      "loadingscreen": -625
+      "bundle": 7311,
+      "outfit": 80690,
+      "pickaxe": 8017,
+      "emote": 5320,
+      "backpack": -15839,
+      "instrument": 11161,
+      "wrap": 374,
+      "glider": 5639,
+      "kicks": 6606,
+      "jamtrack": -25434,
+      "other": 1435,
+      "contrail": -439,
+      "car": 220,
+      "lego": -264,
+      "sidekick": -2490,
+      "loadingscreen": -624
      }
     }
    ]
