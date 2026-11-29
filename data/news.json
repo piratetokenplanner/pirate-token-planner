@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T12:57:46.768Z",
+ "fetchedAt": "2026-11-29T18:51:41.762Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
@@ -11,16 +11,16 @@
    "body": "Rare Devil Fruits have dropped in across the map! Eat the Gum-Gum Fruit to stretch your skills as Luffy, or the Flame-Flame Fruit to come in hot as Ace... just stay away from water."
   },
   {
+   "title": "Unvaulted Loot Ahoy",
+   "body": "Captain's Day has arrived! Make the most of it by hunting down the unvaulted Arc-Lightning Gun, Slapperoni Pizza, and Seven Sliders across the Island."
+  },
+  {
    "title": "TWINDRILL DIVA Music Pass",
    "body": "Virtual Diva Kasane Teto takes the stage! TWINDRILL DIVA Music Pass holders get access to the Kasane Teto Outfit, Back Bling, Emote, and more. Dive into Festival to start unlocking rewards!"
   },
   {
    "title": "Monkey D. Luffy, Nami, and Usopp Outfits",
    "body": "When adventure calls, the Straw Hats answer! Set sail with Monkey D. Luffy, Nami, and Usopp Outfits and chart a course to uncharted waters."
-  },
-  {
-   "title": "Multi-Punches Flex",
-   "body": "GUM-GUM GATLING!"
   }
  ]
 }
