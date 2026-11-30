@@ -663,7 +663,7 @@
    "regular": 500,
    "inDate": "2026-11-25",
    "outDate": "2026-11-30",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/50ceb3c76d85fa5a/renderimage_0.png",
    "gap": 89,
    "items": [
@@ -840,7 +840,7 @@
    "regular": 500,
    "inDate": "2026-11-25",
    "outDate": "2026-11-30",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af42622e2b508e33/renderimage_0.png",
    "gap": 117,
    "items": [
@@ -1264,7 +1264,7 @@
    "regular": 500,
    "inDate": "2026-11-29",
    "outDate": "2026-12-04",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8c61e351e6cce9b9/renderimage_0.png",
    "gap": 143,
    "items": [
@@ -1710,7 +1710,7 @@
    "regular": 500,
    "inDate": "2026-11-29",
    "outDate": "2026-12-04",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ebcc592fed03a1cc/renderimage_0.png",
    "gap": 99,
    "items": [
@@ -2597,7 +2597,7 @@
    "regular": 500,
    "inDate": "2026-11-25",
    "outDate": "2026-11-30",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7f948bd630d26fd3/renderimage_0.png",
    "gap": "unseen",
    "items": [
@@ -3204,7 +3204,7 @@
    "regular": 500,
    "inDate": "2026-11-29",
    "outDate": "2026-12-04",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/93d14195ac050a29/renderimage_0.png",
    "gap": 388,
    "items": [
@@ -7541,7 +7541,7 @@
    "regular": 500,
    "inDate": "2026-11-25",
    "outDate": "2026-11-30",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6300eb4daa72153f/renderimage_0.png",
    "gap": 141,
    "items": [
@@ -7961,7 +7961,7 @@
    "regular": 500,
    "inDate": "2026-11-27",
    "outDate": "2026-12-02",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b71d5605f8f7d6b5/renderimage_0.png",
    "gap": 115,
    "items": [
@@ -8030,7 +8030,7 @@
    "regular": 500,
    "inDate": "2026-11-27",
    "outDate": "2026-12-02",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cbaec04c0af6de3a/renderimage_0.png",
    "gap": 161,
    "items": [
@@ -9092,7 +9092,7 @@
    "regular": 500,
    "inDate": "2026-11-27",
    "outDate": "2026-12-02",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/19e5d87c9229bfb3/renderimage_0.png",
    "gap": 99,
    "items": [
@@ -11767,7 +11767,7 @@
    "regular": 500,
    "inDate": "2026-11-27",
    "outDate": "2026-12-02",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/404229583ae109e2/renderimage_0.png",
    "gap": 432,
    "items": [
@@ -11811,7 +11811,7 @@
    "regular": 500,
    "inDate": "2026-11-29",
    "outDate": "2026-12-04",
-   "section": "Max Vibes",
+   "section": "Iconic Emotes",
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/555717db2e5b65a6/renderimage_0.png",
    "gap": 163,
    "items": [
@@ -13928,7 +13928,7 @@
    ]
   }
  ],
- "fetchedAt": "2026-11-30T13:16:20.650Z",
+ "fetchedAt": "2026-11-30T19:06:36.142Z",
  "source": "https://fortnite-api.com/v2/shop?language=en",
  "historyFrom": "2025-05-04"
 }
