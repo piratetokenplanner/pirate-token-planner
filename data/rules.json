@@ -73,7 +73,7 @@
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-01T01:38:26.604Z",
+     "checkedAt": "2026-12-01T08:27:11.090Z",
      "reachable": true,
      "found": [
       {
@@ -90,7 +90,7 @@
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-01T01:38:26.810Z",
+     "checkedAt": "2026-12-01T08:27:11.159Z",
      "reachable": true,
      "found": [
       {
@@ -99,7 +99,7 @@
       }
      ],
      "verified": true,
-     "hash": "8fb4f861018f2be9",
+     "hash": "b256fa9552a2fd5f",
      "changedSinceLastCheck": true
     }
    ],
@@ -116,7 +116,7 @@
      "mustContain": [
       "December 15"
      ],
-     "checkedAt": "2026-12-01T01:38:26.811Z",
+     "checkedAt": "2026-12-01T08:27:11.159Z",
      "reachable": true,
      "found": [
       {
@@ -144,7 +144,7 @@
       "gifting",
       "real money bundles"
      ],
-     "checkedAt": "2026-12-01T01:38:26.820Z",
+     "checkedAt": "2026-12-01T08:27:11.166Z",
      "reachable": true,
      "found": [
       {
@@ -178,7 +178,7 @@
      "mustContain": [
       "sidekick"
      ],
-     "checkedAt": "2026-12-01T01:38:26.830Z",
+     "checkedAt": "2026-12-01T08:27:11.175Z",
      "reachable": true,
      "found": [
       {
@@ -204,7 +204,7 @@
      "mustContain": [
       "00:00 UTC"
      ],
-     "checkedAt": "2026-12-01T01:38:27.016Z",
+     "checkedAt": "2026-12-01T08:27:11.276Z",
      "reachable": true,
      "found": [
       {
@@ -213,8 +213,8 @@
       }
      ],
      "verified": true,
-     "hash": "7453a922bd4bd2f8",
-     "changedSinceLastCheck": false
+     "hash": "6d2af69b23d8cf9d",
+     "changedSinceLastCheck": true
     }
    ],
    "newsHits": [],
@@ -230,7 +230,7 @@
      "mustContain": [
       "2027"
      ],
-     "checkedAt": "2026-12-01T01:38:27.016Z",
+     "checkedAt": "2026-12-01T08:27:11.276Z",
      "reachable": true,
      "found": [
       {
@@ -239,7 +239,7 @@
       }
      ],
      "verified": true,
-     "hash": "8fb4f861018f2be9",
+     "hash": "b256fa9552a2fd5f",
      "changedSinceLastCheck": true
     }
    ],
