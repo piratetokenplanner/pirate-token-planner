@@ -73,7 +73,7 @@
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-01T08:27:11.090Z",
+     "checkedAt": "2026-12-01T14:05:26.385Z",
      "reachable": true,
      "found": [
       {
@@ -90,7 +90,7 @@
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-01T08:27:11.159Z",
+     "checkedAt": "2026-12-01T14:05:26.540Z",
      "reachable": true,
      "found": [
       {
@@ -99,7 +99,7 @@
       }
      ],
      "verified": true,
-     "hash": "b256fa9552a2fd5f",
+     "hash": "690537db8da35e6a",
      "changedSinceLastCheck": true
     }
    ],
@@ -116,7 +116,7 @@
      "mustContain": [
       "December 15"
      ],
-     "checkedAt": "2026-12-01T08:27:11.159Z",
+     "checkedAt": "2026-12-01T14:05:26.540Z",
      "reachable": true,
      "found": [
       {
@@ -144,7 +144,7 @@
       "gifting",
       "real money bundles"
      ],
-     "checkedAt": "2026-12-01T08:27:11.166Z",
+     "checkedAt": "2026-12-01T14:05:26.546Z",
      "reachable": true,
      "found": [
       {
@@ -178,7 +178,7 @@
      "mustContain": [
       "sidekick"
      ],
-     "checkedAt": "2026-12-01T08:27:11.175Z",
+     "checkedAt": "2026-12-01T14:05:26.552Z",
      "reachable": true,
      "found": [
       {
@@ -204,7 +204,7 @@
      "mustContain": [
       "00:00 UTC"
      ],
-     "checkedAt": "2026-12-01T08:27:11.276Z",
+     "checkedAt": "2026-12-01T14:05:26.688Z",
      "reachable": true,
      "found": [
       {
@@ -214,7 +214,7 @@
      ],
      "verified": true,
      "hash": "6d2af69b23d8cf9d",
-     "changedSinceLastCheck": true
+     "changedSinceLastCheck": false
     }
    ],
    "newsHits": [],
@@ -230,7 +230,7 @@
      "mustContain": [
       "2027"
      ],
-     "checkedAt": "2026-12-01T08:27:11.276Z",
+     "checkedAt": "2026-12-01T14:05:26.688Z",
      "reachable": true,
      "found": [
       {
@@ -239,7 +239,7 @@
       }
      ],
      "verified": true,
-     "hash": "b256fa9552a2fd5f",
+     "hash": "690537db8da35e6a",
      "changedSinceLastCheck": true
     }
    ],
