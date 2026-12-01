@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T14:05:26.690Z",
+ "generatedAt": "2026-12-01T19:57:39.361Z",
  "fixture": false,
  "shopOk": true,
  "newsOk": true,
@@ -14,7 +14,7 @@
  "fetches": [
   {
    "url": "https://raw.githubusercontent.com/Fortnite-Datamining/Fortnite-Datamining/history/shop/…",
-   "at": "2026-12-01T14:05:24.174Z",
+   "at": "2026-12-01T19:57:34.593Z",
    "ok": true,
    "status": 200,
    "bytes": 0,
@@ -22,84 +22,84 @@
   },
   {
    "url": "https://fortnite-api.com/v2/shop?language=en",
-   "at": "2026-12-01T14:05:24.176Z",
+   "at": "2026-12-01T19:57:34.595Z",
    "status": 200,
    "ok": true,
    "bytes": 1270532,
    "sha256": "966442d4eb363b77",
-   "ms": 776
+   "ms": 1115
   },
   {
    "url": "https://fortnite-api.com/v2/news/br?language=en",
-   "at": "2026-12-01T14:05:25.005Z",
+   "at": "2026-12-01T19:57:35.768Z",
    "status": 200,
    "ok": true,
    "bytes": 3338,
    "sha256": "38f45f6812478f85",
-   "ms": 133
+   "ms": 201
   },
   {
    "url": "https://ggseason.com/fortnite/",
-   "at": "2026-12-01T14:05:25.139Z",
+   "at": "2026-12-01T19:57:35.971Z",
    "status": 200,
    "ok": true,
    "bytes": 149896,
    "sha256": "dc5173daf9d2eaff",
-   "ms": 179
+   "ms": 206
   },
   {
    "url": "https://lootrundown.com/fortnite/event-calendar",
-   "at": "2026-12-01T14:05:25.319Z",
+   "at": "2026-12-01T19:57:36.178Z",
    "status": 200,
    "ok": true,
    "bytes": 121088,
-   "sha256": "732db259f0036844",
-   "ms": 293
+   "sha256": "0b9f038570d41be6",
+   "ms": 302
   },
   {
    "url": "https://arenatrek.com/when-does-fortnite-winterfest-start-your-complete-2026-guide-to-dates-rewards-and-exclusive-content/",
-   "at": "2026-12-01T14:05:25.613Z",
+   "at": "2026-12-01T19:57:36.481Z",
    "status": 200,
    "ok": true,
-   "bytes": 192820,
-   "sha256": "35c0b9db24e88589",
-   "ms": 478
+   "bytes": 192793,
+   "sha256": "b8e3d4f4ebb4b20d",
+   "ms": 1580
   },
   {
    "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
-   "at": "2026-12-01T14:05:26.092Z",
+   "at": "2026-12-01T19:57:38.062Z",
    "status": 200,
    "ok": true,
    "bytes": 1822919,
    "sha256": "e26a2157996cb7c6",
-   "ms": 95
+   "ms": 75
   },
   {
    "url": "https://www.gamesradar.com/games/fortnite/fortnite-pirate-shop-token/",
-   "at": "2026-12-01T14:05:26.193Z",
+   "at": "2026-12-01T19:57:38.145Z",
    "status": 200,
    "ok": true,
    "bytes": 2211253,
    "sha256": "04fcb77617402053",
-   "ms": 192
+   "ms": 269
   },
   {
    "url": "https://beebom.com/fortnite-pirate-shop-guide/",
-   "at": "2026-12-01T14:05:26.392Z",
+   "at": "2026-12-01T19:57:38.422Z",
    "status": 200,
    "ok": true,
-   "bytes": 185560,
-   "sha256": "690537db8da35e6a",
-   "ms": 148
+   "bytes": 185646,
+   "sha256": "420bff891b8f6514",
+   "ms": 787
   },
   {
    "url": "https://piratetoken.net/pirate-token-activation",
-   "at": "2026-12-01T14:05:26.558Z",
+   "at": "2026-12-01T19:57:39.234Z",
    "status": 200,
    "ok": true,
    "bytes": 23706,
    "sha256": "6d2af69b23d8cf9d",
-   "ms": 130
+   "ms": 125
   }
  ]
 }
