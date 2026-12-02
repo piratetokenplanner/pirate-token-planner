@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-02T01:59:04.369Z",
+ "fetchedAt": "2026-12-02T08:22:31.550Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
@@ -11,16 +11,16 @@
    "body": "Rare Devil Fruits have dropped in across the map! Eat the Gum-Gum Fruit to stretch your skills as Luffy, or the Flame-Flame Fruit to come in hot as Ace... just stay away from water."
   },
   {
+   "title": "Final Treasure Hours This Saturday",
+   "body": "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale, the final Treasure Hours will have these boosted drop rates: 10x Pirate Shop Access, 20x Gold Outfits (10x w/ 2x Golden Week Boost), and 10x Gold Vehicles!"
+  },
+  {
    "title": "TWINDRILL DIVA Music Pass",
    "body": "Virtual Diva Kasane Teto takes the stage! TWINDRILL DIVA Music Pass holders get access to the Kasane Teto Outfit, Back Bling, Emote, and more. Dive into Festival to start unlocking rewards!"
   },
   {
    "title": "A New Era Begins",
    "body": "Battle Royale is evolving! Prepare for Infinite, coming December 5."
-  },
-  {
-   "title": "Monkey D. Luffy, Nami, and Usopp Outfits",
-   "body": "When adventure calls, the Straw Hats answer! Set sail with Monkey D. Luffy, Nami, and Usopp Outfits and chart a course to uncharted waters."
   }
  ]
 }
