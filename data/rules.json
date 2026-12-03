@@ -73,7 +73,7 @@
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-03T02:16:54.447Z",
+     "checkedAt": "2026-12-03T08:27:42.130Z",
      "reachable": true,
      "found": [
       {
@@ -90,7 +90,7 @@
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-03T02:16:54.476Z",
+     "checkedAt": "2026-12-03T08:27:42.158Z",
      "reachable": true,
      "found": [
       {
@@ -99,7 +99,7 @@
       }
      ],
      "verified": true,
-     "hash": "88aeb66ac090589f",
+     "hash": "244e8c2fb42b6df0",
      "changedSinceLastCheck": true
     }
    ],
@@ -116,7 +116,7 @@
      "mustContain": [
       "December 15"
      ],
-     "checkedAt": "2026-12-03T02:16:54.476Z",
+     "checkedAt": "2026-12-03T08:27:42.159Z",
      "reachable": true,
      "found": [
       {
@@ -144,7 +144,7 @@
       "gifting",
       "real money bundles"
      ],
-     "checkedAt": "2026-12-03T02:16:54.485Z",
+     "checkedAt": "2026-12-03T08:27:42.166Z",
      "reachable": true,
      "found": [
       {
@@ -178,7 +178,7 @@
      "mustContain": [
       "sidekick"
      ],
-     "checkedAt": "2026-12-03T02:16:54.494Z",
+     "checkedAt": "2026-12-03T08:27:42.175Z",
      "reachable": true,
      "found": [
       {
@@ -204,7 +204,7 @@
      "mustContain": [
       "00:00 UTC"
      ],
-     "checkedAt": "2026-12-03T02:16:54.578Z",
+     "checkedAt": "2026-12-03T08:27:42.263Z",
      "reachable": true,
      "found": [
       {
@@ -230,7 +230,7 @@
      "mustContain": [
       "2027"
      ],
-     "checkedAt": "2026-12-03T02:16:54.579Z",
+     "checkedAt": "2026-12-03T08:27:42.263Z",
      "reachable": true,
      "found": [
       {
@@ -239,7 +239,7 @@
       }
      ],
      "verified": true,
-     "hash": "88aeb66ac090589f",
+     "hash": "244e8c2fb42b6df0",
      "changedSinceLastCheck": true
     }
    ],
