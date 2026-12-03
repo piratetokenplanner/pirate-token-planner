@@ -1,41 +1,41 @@
 {
  "goodDayExtra": {
-  "bundle": 7524,
-  "outfit": 7972,
-  "pickaxe": 2239,
-  "emote": 793,
-  "backpack": 1510,
-  "instrument": 103,
-  "wrap": 516,
-  "glider": 627,
-  "kicks": 635,
-  "jamtrack": 4802,
-  "other": -53,
+  "bundle": 7598,
+  "outfit": 8012,
+  "pickaxe": 2250,
+  "emote": 805,
+  "backpack": 1533,
+  "instrument": 104,
+  "wrap": 517,
+  "glider": 628,
+  "kicks": 628,
+  "jamtrack": 4638,
+  "other": -52,
   "contrail": 40,
-  "car": 111,
+  "car": 112,
   "lego": 53,
-  "sidekick": 469,
+  "sidekick": 467,
   "loadingscreen": 59
  },
  "meanDayByKind": {
-  "bundle": 9128,
-  "outfit": 17073,
-  "pickaxe": 3865,
-  "emote": 2842,
-  "backpack": 1904,
-  "instrument": 387,
-  "wrap": 985,
-  "glider": 1450,
-  "kicks": 1416,
+  "bundle": 9139,
+  "outfit": 17069,
+  "pickaxe": 3867,
+  "emote": 2841,
+  "backpack": 1912,
+  "instrument": 386,
+  "wrap": 984,
+  "glider": 1449,
+  "kicks": 1420,
   "jamtrack": 2846,
-  "other": 144,
+  "other": 143,
   "contrail": 56,
-  "car": 173,
-  "lego": 18,
-  "sidekick": 592,
+  "car": 172,
+  "lego": 17,
+  "sidekick": 594,
   "loadingscreen": 41
  },
- "method": "past shops 2025-05-04 to 2026-12-01",
+ "method": "past shops 2025-05-04 to 2026-12-02",
  "source": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/tree/history/shop",
  "sources": [
   {
@@ -51,7 +51,7 @@
   }
  ],
  "windowFrom": "2025-05-05",
- "windowTo": "2026-12-01",
+ "windowTo": "2026-12-02",
  "days": [
   {
    "date": "2025-05-05",
@@ -8324,9 +8324,25 @@
     "wrap": 2000,
     "sidekick": 5100
    }
+  },
+  {
+   "date": "2026-12-02",
+   "count": 56,
+   "byKind": {
+    "backpack": 6100,
+    "pickaxe": 5000,
+    "bundle": 14800,
+    "outfit": 15000,
+    "emote": 2400,
+    "jamtrack": 2500,
+    "kicks": 3600,
+    "wrap": 500,
+    "glider": 800,
+    "sidekick": 1500
+   }
   }
  ],
- "medianDayVbucks": 39800,
+ "medianDayVbucks": 39900,
  "medianByKind": {
   "bundle": 8100,
   "outfit": 15900,
@@ -8347,22 +8363,22 @@
  },
  "genreShare": {
   "originals": {
-   "glider": 0.685,
-   "bundle": 0.536,
-   "pickaxe": 0.622,
-   "outfit": 0.771,
-   "backpack": 0.672,
-   "wrap": 0.703,
-   "emote": 0.365,
+   "glider": 0.686,
+   "bundle": 0.534,
+   "pickaxe": 0.619,
+   "outfit": 0.77,
+   "backpack": 0.669,
+   "wrap": 0.702,
+   "emote": 0.364,
    "car": 0.961,
-   "sidekick": 0.766,
-   "kicks": 0.374,
+   "sidekick": 0.761,
+   "kicks": 0.371,
    "lego": 1,
    "contrail": 0.416
   },
   "starwars": {
    "bundle": 0.036,
-   "outfit": 0.015,
+   "outfit": 0.014,
    "pickaxe": 0.025,
    "backpack": 0.024,
    "emote": 0.009,
@@ -8373,13 +8389,13 @@
    "sidekick": 0.013
   },
   "icons": {
-   "emote": 0.521,
-   "wrap": 0.115,
-   "backpack": 0.147,
-   "bundle": 0.156,
-   "outfit": 0.066,
+   "emote": 0.522,
+   "wrap": 0.117,
+   "backpack": 0.15,
+   "bundle": 0.158,
+   "outfit": 0.068,
    "sidekick": 0.04,
-   "pickaxe": 0.105,
+   "pickaxe": 0.108,
    "glider": 0.08,
    "contrail": 0.464
   },
@@ -8397,12 +8413,12 @@
    "glider": 0.005
   },
   "spooky": {
-   "bundle": 0.039,
+   "bundle": 0.04,
    "wrap": 0.023,
    "outfit": 0.024,
    "pickaxe": 0.026,
    "backpack": 0.02,
-   "jamtrack": 0.015,
+   "jamtrack": 0.016,
    "glider": 0.025,
    "emote": 0.004,
    "sidekick": 0.016,
@@ -8419,15 +8435,15 @@
    "emote": 0.003
   },
   "gaming": {
-   "backpack": 0.06,
+   "backpack": 0.061,
    "emote": 0.041,
    "pickaxe": 0.081,
-   "bundle": 0.079,
-   "outfit": 0.05,
+   "bundle": 0.08,
+   "outfit": 0.049,
    "wrap": 0.062,
    "glider": 0.032,
-   "kicks": 0.04,
-   "sidekick": 0.091,
+   "kicks": 0.043,
+   "sidekick": 0.097,
    "car": 0.014
   },
   "anime": {
@@ -8442,7 +8458,7 @@
    "sidekick": 0.013
   },
   "marvel": {
-   "emote": 0.018,
+   "emote": 0.017,
    "pickaxe": 0.039,
    "outfit": 0.015,
    "backpack": 0.025,
@@ -8463,22 +8479,22 @@
    "kicks": 0.012
   }
  },
- "genreDays": 192,
+ "genreDays": 193,
  "medianStayDays": 3,
- "staySamples": 209,
+ "staySamples": 210,
  "survival": [
   1,
   0.878,
-  0.842,
-  0.634,
+  0.841,
+  0.633,
   0.388,
-  0.244,
-  0.238,
+  0.242,
+  0.237,
   0.075,
   0.067,
   0.064,
   0.027,
-  0.026,
+  0.025,
   0.025,
   0.024,
   0.014,
@@ -8498,6 +8514,6 @@
   0.007,
   0.007
  ],
- "survivalDays": 214,
- "snapshots": 577
+ "survivalDays": 215,
+ "snapshots": 578
 }

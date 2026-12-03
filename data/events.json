@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-02T19:55:49.937Z",
+    "checkedAt": "2026-12-03T02:16:53.720Z",
     "reachable": true,
     "found": [
      {
@@ -25,15 +25,15 @@
      }
     ],
     "verified": true,
-    "hash": "9c2b8a3bb2139e77",
-    "changedSinceLastCheck": false
+    "hash": "4b68735f80915a05",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-02T19:55:50.378Z",
+    "checkedAt": "2026-12-03T02:16:53.989Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "98b012e8f6bf3628",
+    "hash": "68dab4982ac0a92c",
     "changedSinceLastCheck": true
    }
   ],
@@ -69,7 +69,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-02T19:55:50.378Z",
+    "checkedAt": "2026-12-03T02:16:53.990Z",
     "reachable": true,
     "found": [
      {
@@ -78,8 +78,8 @@
      }
     ],
     "verified": true,
-    "hash": "9c2b8a3bb2139e77",
-    "changedSinceLastCheck": false
+    "hash": "4b68735f80915a05",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -129,7 +129,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-02T19:55:51.797Z",
+    "checkedAt": "2026-12-03T02:16:54.119Z",
     "reachable": true,
     "found": [
      {
@@ -138,7 +138,7 @@
      }
     ],
     "verified": true,
-    "hash": "0bc6e3faed86c475",
+    "hash": "ab3aa3c894fa4b27",
     "changedSinceLastCheck": true
    },
    {
@@ -146,7 +146,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-02T19:55:51.973Z",
+    "checkedAt": "2026-12-03T02:16:54.272Z",
     "reachable": true,
     "found": [
      {
@@ -155,8 +155,8 @@
      }
     ],
     "verified": true,
-    "hash": "e26a2157996cb7c6",
-    "changedSinceLastCheck": false
+    "hash": "9d40bf283e83e5b6",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -170,22 +170,22 @@
   "status": "pattern",
   "fromHistory": {
    "byKind": {
-    "bundle": 6480,
-    "outfit": 80311,
-    "pickaxe": 7623,
-    "emote": 5266,
-    "backpack": -16166,
-    "instrument": 11194,
-    "wrap": 220,
-    "glider": 5649,
-    "kicks": 6366,
-    "jamtrack": -26697,
-    "other": 1447,
-    "contrail": -434,
-    "car": 211,
-    "lego": -263,
-    "sidekick": -2586,
-    "loadingscreen": -620
+    "bundle": 6318,
+    "outfit": 80371,
+    "pickaxe": 7590,
+    "emote": 5278,
+    "backpack": -16285,
+    "instrument": 11205,
+    "wrap": 234,
+    "glider": 5667,
+    "kicks": 6303,
+    "jamtrack": -26687,
+    "other": 1451,
+    "contrail": -433,
+    "car": 216,
+    "lego": -262,
+    "sidekick": -2612,
+    "loadingscreen": -619
    },
    "from": [
     {
@@ -194,22 +194,22 @@
      "label": "Winterfest 2025",
      "days": 15,
      "byKind": {
-      "bundle": 6480,
-      "outfit": 80311,
-      "pickaxe": 7623,
-      "emote": 5266,
-      "backpack": -16166,
-      "instrument": 11194,
-      "wrap": 220,
-      "glider": 5649,
-      "kicks": 6366,
-      "jamtrack": -26697,
-      "other": 1447,
-      "contrail": -434,
-      "car": 211,
-      "lego": -263,
-      "sidekick": -2586,
-      "loadingscreen": -620
+      "bundle": 6318,
+      "outfit": 80371,
+      "pickaxe": 7590,
+      "emote": 5278,
+      "backpack": -16285,
+      "instrument": 11205,
+      "wrap": 234,
+      "glider": 5667,
+      "kicks": 6303,
+      "jamtrack": -26687,
+      "other": 1451,
+      "contrail": -433,
+      "car": 216,
+      "lego": -262,
+      "sidekick": -2612,
+      "loadingscreen": -619
      }
     }
    ]
