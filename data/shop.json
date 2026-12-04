@@ -5893,7 +5893,7 @@
    "inDate": "2026-12-03",
    "outDate": "2026-12-05",
    "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5ac1c55f66ad5942/renderimage_1.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5ac1c55f66ad5942/renderimage_0.png",
    "gap": 108,
    "items": [
     {
@@ -11467,7 +11467,7 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-04T02:13:55.853Z",
+ "fetchedAt": "2026-12-04T07:18:09.757Z",
  "source": "https://fortnite-api.com/v2/shop?language=en",
  "historyFrom": "2025-05-04"
 }
