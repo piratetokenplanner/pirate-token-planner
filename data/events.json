@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-05T01:21:13.472Z",
+    "checkedAt": "2026-12-05T07:09:20.377Z",
     "reachable": true,
     "found": [
      {
@@ -25,7 +25,7 @@
      }
     ],
     "verified": true,
-    "hash": "5be4d757ca59bcc2",
+    "hash": "0620890bf37aa0b6",
     "changedSinceLastCheck": true
    },
    {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-05T01:21:13.806Z",
+    "checkedAt": "2026-12-05T07:09:20.484Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "e54099b98b149520",
+    "hash": "675a562df5e2ef14",
     "changedSinceLastCheck": true
    }
   ],
@@ -69,7 +69,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-05T01:21:13.807Z",
+    "checkedAt": "2026-12-05T07:09:20.485Z",
     "reachable": true,
     "found": [
      {
@@ -78,7 +78,7 @@
      }
     ],
     "verified": true,
-    "hash": "5be4d757ca59bcc2",
+    "hash": "0620890bf37aa0b6",
     "changedSinceLastCheck": true
    }
   ],
@@ -129,7 +129,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-05T01:21:14.358Z",
+    "checkedAt": "2026-12-05T07:09:20.838Z",
     "reachable": true,
     "found": [
      {
@@ -138,7 +138,7 @@
      }
     ],
     "verified": true,
-    "hash": "d12493d93c4d292c",
+    "hash": "bc840183866f1344",
     "changedSinceLastCheck": true
    },
    {
@@ -146,7 +146,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-05T01:21:14.450Z",
+    "checkedAt": "2026-12-05T07:09:21.025Z",
     "reachable": true,
     "found": [
      {
@@ -240,7 +240,7 @@
   "fromNews": {
    "title": "Chapter End Event on Saturday, 12/5",
    "body": "Time's almost up. Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET. Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected.",
-   "fetchedAt": "2026-12-05T01:21:13.229Z"
+   "fetchedAt": "2026-12-05T07:09:20.233Z"
   },
   "fromHistory": {
    "byKind": {

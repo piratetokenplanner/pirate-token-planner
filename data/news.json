@@ -1,14 +1,10 @@
 {
- "fetchedAt": "2026-12-05T01:21:13.229Z",
+ "fetchedAt": "2026-12-05T07:09:20.233Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
    "title": "Chapter End Event on Saturday, 12/5",
    "body": "Time's almost up. Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET. Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected."
-  },
-  {
-   "title": "Devil Fruits Across the Island",
-   "body": "Rare Devil Fruits have dropped in across the map! Eat the Gum-Gum Fruit to stretch your skills as Luffy, or the Flame-Flame Fruit to come in hot as Ace... just stay away from water."
   },
   {
    "title": "Final Treasure Hours This Saturday",
@@ -21,6 +17,10 @@
   {
    "title": "A New Era Begins",
    "body": "Battle Royale is evolving! Prepare for Infinite, coming December 5."
+  },
+  {
+   "title": "A$AP Rocky Outfits",
+   "body": "Don't Be Dumb. Drop into Lord Flacko Jodye's dimension with reactive Outfits that react to beats and get fly."
   }
  ]
 }
