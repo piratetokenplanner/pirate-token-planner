@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-05T12:59:26.243Z",
+    "checkedAt": "2026-12-05T18:51:11.944Z",
     "reachable": true,
     "found": [
      {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-05T12:59:26.371Z",
+    "checkedAt": "2026-12-05T18:51:12.069Z",
     "reachable": true,
     "found": [
      {
@@ -42,14 +42,12 @@
      }
     ],
     "verified": true,
-    "hash": "4376e962ad98ab60",
+    "hash": "bbdaf811390ae4fc",
     "changedSinceLastCheck": true
    }
   ],
-  "newsHits": [
-   "end event"
-  ],
-  "status": "announced"
+  "newsHits": [],
+  "status": "confirmed"
  },
  {
   "id": "ch8-launch",
@@ -69,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-05T12:59:26.371Z",
+    "checkedAt": "2026-12-05T18:51:12.070Z",
     "reachable": true,
     "found": [
      {
@@ -129,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-05T12:59:26.574Z",
+    "checkedAt": "2026-12-05T18:51:12.534Z",
     "reachable": true,
     "found": [
      {
@@ -139,14 +137,14 @@
     ],
     "verified": true,
     "hash": "8c61efcbc71db890",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-05T12:59:26.700Z",
+    "checkedAt": "2026-12-05T18:51:12.651Z",
     "reachable": true,
     "found": [
      {
@@ -227,54 +225,5 @@
   "sources": [],
   "newsHits": [],
   "status": "pattern"
- },
- {
-  "id": "news-592afa5c",
-  "name": "From the news: Chapter End Event on Saturday, 12/5",
-  "from": "2026-12-12",
-  "to": "2026-12-14",
-  "claim": "reported",
-  "status": "reported",
-  "extraVbucks": 0,
-  "basis": "Detected automatically in the in-game news. Sized like a good shop day (average of the best quarter of past days), because announced drops have no past data of their own.",
-  "fromNews": {
-   "title": "Chapter End Event on Saturday, 12/5",
-   "body": "Time's almost up. Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET. Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected.",
-   "fetchedAt": "2026-12-05T12:59:26.126Z"
-  },
-  "fromHistory": {
-   "byKind": {
-    "bundle": 22881,
-    "outfit": 23853,
-    "pickaxe": 6726,
-    "emote": 2394,
-    "backpack": 4611,
-    "instrument": 306,
-    "wrap": 1536,
-    "glider": 1863,
-    "kicks": 1815,
-    "jamtrack": 13917,
-    "other": -159,
-    "contrail": 117,
-    "car": 372,
-    "lego": 156,
-    "sidekick": 1410,
-    "loadingscreen": 174
-   },
-   "from": [
-    {
-     "label": "a good shop day (best quarter of past days), × 3 days"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "url": "https://fortnite-api.com/v2/news/br?language=en",
-    "verified": true
-   }
-  ],
-  "newsHits": [
-   "Chapter End Event on Saturday, 12/5"
-  ]
  }
 ]
