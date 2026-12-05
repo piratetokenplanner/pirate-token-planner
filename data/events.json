@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-04T19:04:35.375Z",
+    "checkedAt": "2026-12-05T01:21:13.472Z",
     "reachable": true,
     "found": [
      {
@@ -25,15 +25,15 @@
      }
     ],
     "verified": true,
-    "hash": "c810c79a568279d6",
-    "changedSinceLastCheck": false
+    "hash": "5be4d757ca59bcc2",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-04T19:04:35.777Z",
+    "checkedAt": "2026-12-05T01:21:13.806Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "c17d1ff6beb3e35f",
+    "hash": "e54099b98b149520",
     "changedSinceLastCheck": true
    }
   ],
@@ -69,7 +69,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-04T19:04:35.778Z",
+    "checkedAt": "2026-12-05T01:21:13.807Z",
     "reachable": true,
     "found": [
      {
@@ -78,8 +78,8 @@
      }
     ],
     "verified": true,
-    "hash": "c810c79a568279d6",
-    "changedSinceLastCheck": false
+    "hash": "5be4d757ca59bcc2",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -129,7 +129,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-04T19:04:38.833Z",
+    "checkedAt": "2026-12-05T01:21:14.358Z",
     "reachable": true,
     "found": [
      {
@@ -138,7 +138,7 @@
      }
     ],
     "verified": true,
-    "hash": "6d9bbd09a13d4408",
+    "hash": "d12493d93c4d292c",
     "changedSinceLastCheck": true
    },
    {
@@ -146,7 +146,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-04T19:04:38.923Z",
+    "checkedAt": "2026-12-05T01:21:14.450Z",
     "reachable": true,
     "found": [
      {
@@ -170,22 +170,22 @@
   "status": "pattern",
   "fromHistory": {
    "byKind": {
-    "bundle": 6234,
-    "outfit": 80543,
-    "pickaxe": 7581,
-    "emote": 5260,
-    "backpack": -16313,
-    "instrument": 11216,
+    "bundle": 5772,
+    "outfit": 80599,
+    "pickaxe": 7532,
+    "emote": 5261,
+    "backpack": -16404,
+    "instrument": 11227,
     "wrap": 213,
-    "glider": 5686,
-    "kicks": 6156,
-    "jamtrack": -26635,
-    "other": 1455,
-    "contrail": -431,
-    "car": 221,
-    "lego": -262,
-    "sidekick": -2595,
-    "loadingscreen": -618
+    "glider": 5704,
+    "kicks": 6197,
+    "jamtrack": -26795,
+    "other": 1459,
+    "contrail": -430,
+    "car": 158,
+    "lego": -261,
+    "sidekick": -2620,
+    "loadingscreen": -616
    },
    "from": [
     {
@@ -194,22 +194,22 @@
      "label": "Winterfest 2025",
      "days": 15,
      "byKind": {
-      "bundle": 6234,
-      "outfit": 80543,
-      "pickaxe": 7581,
-      "emote": 5260,
-      "backpack": -16313,
-      "instrument": 11216,
+      "bundle": 5772,
+      "outfit": 80599,
+      "pickaxe": 7532,
+      "emote": 5261,
+      "backpack": -16404,
+      "instrument": 11227,
       "wrap": 213,
-      "glider": 5686,
-      "kicks": 6156,
-      "jamtrack": -26635,
-      "other": 1455,
-      "contrail": -431,
-      "car": 221,
-      "lego": -262,
-      "sidekick": -2595,
-      "loadingscreen": -618
+      "glider": 5704,
+      "kicks": 6197,
+      "jamtrack": -26795,
+      "other": 1459,
+      "contrail": -430,
+      "car": 158,
+      "lego": -261,
+      "sidekick": -2620,
+      "loadingscreen": -616
      }
     }
    ]
@@ -227,5 +227,54 @@
   "sources": [],
   "newsHits": [],
   "status": "pattern"
+ },
+ {
+  "id": "news-592afa5c",
+  "name": "From the news: Chapter End Event on Saturday, 12/5",
+  "from": "2026-12-12",
+  "to": "2026-12-14",
+  "claim": "reported",
+  "status": "reported",
+  "extraVbucks": 0,
+  "basis": "Detected automatically in the in-game news. Sized like a good shop day (average of the best quarter of past days), because announced drops have no past data of their own.",
+  "fromNews": {
+   "title": "Chapter End Event on Saturday, 12/5",
+   "body": "Time's almost up. Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET. Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected.",
+   "fetchedAt": "2026-12-05T01:21:13.229Z"
+  },
+  "fromHistory": {
+   "byKind": {
+    "bundle": 22881,
+    "outfit": 23853,
+    "pickaxe": 6726,
+    "emote": 2394,
+    "backpack": 4611,
+    "instrument": 306,
+    "wrap": 1536,
+    "glider": 1863,
+    "kicks": 1815,
+    "jamtrack": 13917,
+    "other": -159,
+    "contrail": 117,
+    "car": 372,
+    "lego": 156,
+    "sidekick": 1410,
+    "loadingscreen": 174
+   },
+   "from": [
+    {
+     "label": "a good shop day (best quarter of past days), × 3 days"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://fortnite-api.com/v2/news/br?language=en",
+    "verified": true
+   }
+  ],
+  "newsHits": [
+   "Chapter End Event on Saturday, 12/5"
+  ]
  }
 ]
