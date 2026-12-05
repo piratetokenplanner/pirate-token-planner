@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-05T07:09:20.377Z",
+    "checkedAt": "2026-12-05T12:59:26.243Z",
     "reachable": true,
     "found": [
      {
@@ -26,14 +26,14 @@
     ],
     "verified": true,
     "hash": "0620890bf37aa0b6",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-05T07:09:20.484Z",
+    "checkedAt": "2026-12-05T12:59:26.371Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "675a562df5e2ef14",
+    "hash": "4376e962ad98ab60",
     "changedSinceLastCheck": true
    }
   ],
@@ -69,7 +69,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-05T07:09:20.485Z",
+    "checkedAt": "2026-12-05T12:59:26.371Z",
     "reachable": true,
     "found": [
      {
@@ -79,7 +79,7 @@
     ],
     "verified": true,
     "hash": "0620890bf37aa0b6",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [
@@ -129,7 +129,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-05T07:09:20.838Z",
+    "checkedAt": "2026-12-05T12:59:26.574Z",
     "reachable": true,
     "found": [
      {
@@ -138,7 +138,7 @@
      }
     ],
     "verified": true,
-    "hash": "bc840183866f1344",
+    "hash": "8c61efcbc71db890",
     "changedSinceLastCheck": true
    },
    {
@@ -146,7 +146,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-05T07:09:21.025Z",
+    "checkedAt": "2026-12-05T12:59:26.700Z",
     "reachable": true,
     "found": [
      {
@@ -240,7 +240,7 @@
   "fromNews": {
    "title": "Chapter End Event on Saturday, 12/5",
    "body": "Time's almost up. Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET. Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected.",
-   "fetchedAt": "2026-12-05T07:09:20.233Z"
+   "fetchedAt": "2026-12-05T12:59:26.126Z"
   },
   "fromHistory": {
    "byKind": {
