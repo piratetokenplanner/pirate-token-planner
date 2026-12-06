@@ -35,7 +35,7 @@
   "sidekick": 595,
   "loadingscreen": 41
  },
- "method": "past shops 2025-05-04 to 2026-12-04",
+ "method": "past shops 2025-05-04 to 2026-12-05",
  "source": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/tree/history/shop",
  "sources": [
   {
@@ -51,7 +51,7 @@
   }
  ],
  "windowFrom": "2025-05-05",
- "windowTo": "2026-12-04",
+ "windowTo": "2026-12-05",
  "days": [
   {
    "date": "2025-05-05",
@@ -8371,6 +8371,22 @@
     "wrap": 1000,
     "glider": 800
    }
+  },
+  {
+   "date": "2026-12-05",
+   "count": 58,
+   "byKind": {
+    "kicks": 4000,
+    "pickaxe": 2400,
+    "outfit": 30900,
+    "emote": 2500,
+    "jamtrack": 6700,
+    "wrap": 1000,
+    "glider": 1300,
+    "bundle": 12400,
+    "backpack": 2000,
+    "car": 400
+   }
   }
  ],
  "medianDayVbucks": 39900,
@@ -8512,15 +8528,15 @@
  },
  "genreDays": 195,
  "medianStayDays": 3,
- "staySamples": 212,
+ "staySamples": 213,
  "survival": [
   1,
   0.879,
-  0.841,
-  0.633,
-  0.385,
-  0.241,
-  0.235,
+  0.842,
+  0.63,
+  0.383,
+  0.24,
+  0.234,
   0.074,
   0.066,
   0.063,
@@ -8529,7 +8545,7 @@
   0.025,
   0.023,
   0.014,
-  0.012,
+  0.011,
   0.01,
   0.01,
   0.01,
@@ -8545,6 +8561,6 @@
   0.007,
   0.007
  ],
- "survivalDays": 217,
- "snapshots": 580
+ "survivalDays": 218,
+ "snapshots": 581
 }

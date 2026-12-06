@@ -1,26 +1,26 @@
 {
- "fetchedAt": "2026-12-05T18:51:11.794Z",
+ "fetchedAt": "2026-12-06T01:05:52.105Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
+  {
+   "title": "A New Era Begins Now",
+   "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
+  },
+  {
+   "title": "Wield Powerful New Loot!",
+   "body": "Take down opponents with the Shatterpoint Shotgun, which fires slugs that ricochet on impact, and the Shield Breaker AR, which deals bonus damage to shields. Find these and plenty more weapons across the Continent!"
+  },
+  {
+   "title": "22 Wins Unlocks Mjolnir!",
+   "body": "Mjolnir waits on the map, sealed until a skilled Infinite reaches a 22-win Run. Once that happens, Mjolnir will be usable... but only by Infinites! Win matches, take breaks when needed, and try to be the first to unlock it."
+  },
   {
    "title": "TWINDRILL DIVA Music Pass",
    "body": "Virtual Diva Kasane Teto takes the stage! TWINDRILL DIVA Music Pass holders get access to the Kasane Teto Outfit, Back Bling, Emote, and more. Dive into Festival to start unlocking rewards!"
   },
   {
-   "title": "A$AP Rocky Outfits",
-   "body": "Don't Be Dumb. Drop into Lord Flacko Jodye's dimension with reactive Outfits that react to beats and get fly."
-  },
-  {
-   "title": "What You Saying Emote",
-   "body": "Make in a day what they make in a life."
-  },
-  {
-   "title": "Olivia Rodrigo Outfits",
-   "body": "Embody the vibe! Glam up with the reactive SOUR or Lover Girl Olivia Rodrigo Outfits to make every match a moment."
-  },
-  {
-   "title": "Vote for your favorite developer made island!",
-   "body": "The Game Awards Vote in Fortnite Island is now live! Drop in and collect the missing Game Awards statues, and vote for your favorite developer made island of 2026!"
+   "title": "Drake Outfits",
+   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options."
   }
  ]
 }
