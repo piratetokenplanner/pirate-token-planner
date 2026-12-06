@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-06T01:05:52.309Z",
+    "checkedAt": "2026-12-06T07:08:52.738Z",
     "reachable": true,
     "found": [
      {
@@ -25,15 +25,15 @@
      }
     ],
     "verified": true,
-    "hash": "0620890bf37aa0b6",
-    "changedSinceLastCheck": false
+    "hash": "8998473d0b8527b6",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-06T01:05:52.592Z",
+    "checkedAt": "2026-12-06T07:08:52.855Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "5c3ccf441ccc356f",
+    "hash": "681692c660b102e4",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-06T01:05:52.593Z",
+    "checkedAt": "2026-12-06T07:08:52.855Z",
     "reachable": true,
     "found": [
      {
@@ -76,8 +76,8 @@
      }
     ],
     "verified": true,
-    "hash": "0620890bf37aa0b6",
-    "changedSinceLastCheck": false
+    "hash": "8998473d0b8527b6",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-06T01:05:55.209Z",
+    "checkedAt": "2026-12-06T07:08:53.030Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +136,7 @@
      }
     ],
     "verified": true,
-    "hash": "de7c81a0eaaa473f",
+    "hash": "5022b9166b145189",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +144,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-06T01:05:55.484Z",
+    "checkedAt": "2026-12-06T07:08:53.202Z",
     "reachable": true,
     "found": [
      {
@@ -154,7 +154,7 @@
     ],
     "verified": true,
     "hash": "406bbe7125d18755",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [

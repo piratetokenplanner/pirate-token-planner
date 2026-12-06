@@ -80,6 +80,14 @@
   "outDate": "2026-12-06"
  },
  {
+  "id": "v2:/94ca77a4f7826582733eb8eb576a6137e91699b76f51997eaa83473518705484",
+  "name": "Hotline Bling",
+  "kind": "emote",
+  "price": 500,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
+ },
+ {
   "id": "v2:/d0016f5d58f1302595dc1d7038f4fa5e9bb088ffb01e9cbeab523149d99451d3",
   "name": "Rockstar",
   "kind": "jamtrack",
@@ -137,8 +145,8 @@
  },
  {
   "id": "v2:/b349fa0e30a454cbe0082b9a541cc92151d8e1b7d1c36924c66394f021bba67b",
-  "name": "LISA",
-  "kind": "outfit",
+  "name": "LISA Bundle",
+  "kind": "bundle",
   "price": 2500,
   "inDate": "2026-12-06",
   "outDate": "2026-12-09"
@@ -297,8 +305,8 @@
  },
  {
   "id": "v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86",
-  "name": "Princess",
-  "kind": "jamtrack",
+  "name": "The Boy & Drizzy Bundle",
+  "kind": "bundle",
   "price": 2800,
   "inDate": "2026-12-05",
   "outDate": "2026-12-26"
@@ -310,6 +318,14 @@
   "price": 500,
   "inDate": "2026-12-04",
   "outDate": "2026-12-10"
+ },
+ {
+  "id": "v2:/1cc06671ad25bb397a3195badd63d271e80e910d55b59aa6aebc5df78e2ba044",
+  "name": "The 6",
+  "kind": "backpack",
+  "price": 800,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
  },
  {
   "id": "v2:/a6b62e908a87bf123e979e897723cbb6f3824077c5f19ae318e2f2ed68817f79",
@@ -408,6 +424,14 @@
   "outDate": "2026-12-09"
  },
  {
+  "id": "v2:/967f592d0e3e80ca266b45f282accce3394bc9d4f36f19e415da0a970936b6ed",
+  "name": "Burning Bridges",
+  "kind": "emote",
+  "price": 500,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
+ },
+ {
   "id": "v2:/0e6bbd884ad0e8ba4af2923f80ceee1256c6895a14757256415bd94c77919dff",
   "name": "vampire",
   "kind": "jamtrack",
@@ -422,6 +446,14 @@
   "price": 1100,
   "inDate": "2026-11-06",
   "outDate": "2026-12-06"
+ },
+ {
+  "id": "v2:/ac63253c29077d05d0e39cbe4b0b239143c48733382b10263840153fa4e270b2",
+  "name": "Hotline Backbling",
+  "kind": "backpack",
+  "price": 500,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
  },
  {
   "id": "v2:/9b430ed5950b17b528019a7196ab93dcd24b78df36e5d0fe2b49b782b76c2754",
@@ -742,6 +774,14 @@
   "price": 800,
   "inDate": "2026-12-04",
   "outDate": "2026-12-07"
+ },
+ {
+  "id": "v2:/58a15b605adb38e621c0354effc83d0c0f294fb79db42577141893d683a6da82",
+  "name": "Owl Chain",
+  "kind": "pickaxe",
+  "price": 500,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
  },
  {
   "id": "v2:/a0b0b679f04c11a341d4be12e0c2bfff1c2d14c8c8a14f4eb0f783607e12fa68",
@@ -1721,8 +1761,8 @@
  },
  {
   "id": "v2:/6d608465588ccc87adf1506fc6a0ad45cce7ed6bfcf9c20163706ba16fbd69b9",
-  "name": "NOKIA",
-  "kind": "jamtrack",
+  "name": "Drake Bundle",
+  "kind": "bundle",
   "price": 2400,
   "inDate": "2026-12-05",
   "outDate": "2026-12-26"
@@ -1737,8 +1777,8 @@
  },
  {
   "id": "v2:/c32b13f3799f59e6b00b0a51e34fb9475411dac864799e4f4a4cf26289f1df10",
-  "name": "Venturion",
-  "kind": "outfit",
+  "name": "VENTURE BUNDLE",
+  "kind": "bundle",
   "price": 2100,
   "inDate": "2026-12-06",
   "outDate": "2026-12-10"
@@ -1750,6 +1790,14 @@
   "price": 500,
   "inDate": "2026-12-01",
   "outDate": "2026-12-31"
+ },
+ {
+  "id": "v2:/de917e80d0cae276307c0ccdadd12512419f411d5bde605d1c3f6ea2b37b96e1",
+  "name": "Daddy GOAT",
+  "kind": "backpack",
+  "price": 400,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
  },
  {
   "id": "v2:/0a945323f26f544d6dbd3d4d508df2296fd474b57c19043da7563badd2a4c796",
@@ -1830,6 +1878,14 @@
   "price": 1500,
   "inDate": "2026-11-13",
   "outDate": "2026-12-12"
+ },
+ {
+  "id": "v2:/40ee7fb7dbcd437b1f952a12903d48a5e6c714e0f5287f58700f9be61974d4cc",
+  "name": "Hotline Swing",
+  "kind": "pickaxe",
+  "price": 800,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
  },
  {
   "id": "v2:/80cf1fb41a4e804443c6041f659f246e2119121f5d9d28396cfc54c87bb50e27",
@@ -2209,8 +2265,8 @@
  },
  {
   "id": "v2:/7cb082c625eccf34a65aac500b793ee3b4adfba871372fd6926606166078142b",
-  "name": "Snowfoot",
-  "kind": "outfit",
+  "name": "Snow Clan Bundle",
+  "kind": "bundle",
   "price": 2300,
   "inDate": "2026-12-06",
   "outDate": "2026-12-08"
@@ -2320,6 +2376,14 @@
   "outDate": "2026-12-10"
  },
  {
+  "id": "v2:/cd0464a57396b4bb6fb55acd89d625ed76b42006deaaafe37448f2b45e927182",
+  "name": "Drake",
+  "kind": "outfit",
+  "price": 1800,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
+ },
+ {
   "id": "v2:/338a275e542db274983f1986cd93e44c609e6341a29e53596450689f44e00435",
   "name": "Hunter",
   "kind": "outfit",
@@ -2424,6 +2488,14 @@
   "outDate": "2026-12-07"
  },
  {
+  "id": "v2:/4dd38d69caa4404870722369758fec5766d5aeb5d81377d9b4d633013657e751",
+  "name": "SINODA",
+  "kind": "backpack",
+  "price": 400,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
+ },
+ {
   "id": "v2:/9844c1a093e67d8271291feb01f1ea33bf51fc100777830b7860f9d0712377fb",
   "name": "Multipoint Edge",
   "kind": "glider",
@@ -2456,12 +2528,28 @@
   "outDate": "2026-12-07"
  },
  {
+  "id": "v2:/f42c922c6d599628e912f8325f2c495dd2d606c43143bc9b5394f1f25e2e0e05",
+  "name": "ELFCALIBUR",
+  "kind": "pickaxe",
+  "price": 800,
+  "inDate": "2026-12-06",
+  "outDate": "2026-12-10"
+ },
+ {
   "id": "v2:/2d2537ac9bb7f2943ad4bf4dbd295fa38cc8fd3b86f7361a97074b67990a5ce4",
   "name": "Love's Level Up",
   "kind": "emote",
   "price": 300,
   "inDate": "2026-11-29",
   "outDate": "2026-12-08"
+ },
+ {
+  "id": "v2:/05eb0fd70c8230d1ceb31b738a98083c5433734cb246653a56b9c92581c001a7",
+  "name": "The Boy",
+  "kind": "outfit",
+  "price": 1500,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
  },
  {
   "id": "v2:/71f7c513c3fb40479e089147ebdc09ddd34ea74e4379e37e94cc88b6ca6199b5",
@@ -2705,11 +2793,19 @@
  },
  {
   "id": "v2:/c75218ac40c50bfd30eafaef6e94df890f8234dd42c709a1120401e2bbad2655",
-  "name": "Helicopter Flacko",
+  "name": "Shirthead Flacko",
   "kind": "outfit",
   "price": 2000,
   "inDate": "2026-11-06",
   "outDate": "2026-12-06"
+ },
+ {
+  "id": "v2:/9d4d0c6256a36cb8d4f678470c3f2992188e4963138bc9b818f7a90e4a374252",
+  "name": "Elf on the Shelf",
+  "kind": "sidekick",
+  "price": 1200,
+  "inDate": "2026-12-06",
+  "outDate": "2026-12-10"
  },
  {
   "id": "v2:/9356affd4b77b9f082947dcaaac671b47c923a0a5ecab2145e43083e3fa0776f",
@@ -2854,6 +2950,14 @@
   "price": 500,
   "inDate": "2026-12-01",
   "outDate": "2026-12-31"
+ },
+ {
+  "id": "v2:/a2f0e90fa8f888ddf16e181127b2ff4d93f7849056721d30794571ca5e9768c3",
+  "name": "Drizzy",
+  "kind": "outfit",
+  "price": 1500,
+  "inDate": "2026-12-05",
+  "outDate": "2026-12-26"
  },
  {
   "id": "v2:/85f27b1c73fdf51ddf408d038ce118135c7eae664693920682568a5593b892b6",
