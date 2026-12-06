@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-06T12:57:05.472Z",
+ "fetchedAt": "2026-12-06T18:50:11.166Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
@@ -11,16 +11,16 @@
    "body": "Welcome to the next era! Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields. Every win raises the Infinite level, and taking a break between matches is always okay: the Run picks up right where it left off."
   },
   {
-   "title": "22 Wins Unlocks Mjolnir!",
-   "body": "Mjolnir waits on the map, sealed until a skilled Infinite reaches a 22-win Run. Once that happens, Mjolnir will be usable... but only by Infinites! Win matches, take breaks when needed, and try to be the first to unlock it."
+   "title": "The Hammer Is Down",
+   "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
   },
   {
    "title": "Drake Outfits",
    "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options."
   },
   {
-   "title": "Recap the Treasure Hunters Adventure",
-   "body": "Uncover your unique season playstyle, most-played modes, and everything in between. Relive the biggest moments from this Season, one Treasure at a time!"
+   "title": "See Victory Up Close",
+   "body": "Chase Victory from a fresh perspective! Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights. Slide into cover, climb ledges, and go Infinite in a whole new way."
   }
  ]
 }
