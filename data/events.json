@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-06T18:50:11.272Z",
+    "checkedAt": "2026-12-07T01:08:38.586Z",
     "reachable": true,
     "found": [
      {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-06T18:50:11.571Z",
+    "checkedAt": "2026-12-07T01:08:39.056Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "cd012539ac593be5",
+    "hash": "56296fc93e0b4f76",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-06T18:50:11.572Z",
+    "checkedAt": "2026-12-07T01:08:39.057Z",
     "reachable": true,
     "found": [
      {
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-06T18:50:11.755Z",
+    "checkedAt": "2026-12-07T01:08:41.112Z",
     "reachable": true,
     "found": [
      {
@@ -136,15 +136,15 @@
      }
     ],
     "verified": true,
-    "hash": "ab45e8b330ac18e4",
-    "changedSinceLastCheck": false
+    "hash": "8ddacf452afaa3c4",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-06T18:50:11.968Z",
+    "checkedAt": "2026-12-07T01:08:41.294Z",
     "reachable": true,
     "found": [
      {
