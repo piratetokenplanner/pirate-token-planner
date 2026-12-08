@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-08T07:17:53.545Z",
+    "checkedAt": "2026-12-08T13:17:36.973Z",
     "reachable": true,
     "found": [
      {
@@ -25,7 +25,7 @@
      }
     ],
     "verified": true,
-    "hash": "8589a8412ce8a908",
+    "hash": "3e06184f1e80c886",
     "changedSinceLastCheck": true
    },
    {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-08T07:17:53.816Z",
+    "checkedAt": "2026-12-08T13:17:37.253Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "082de0917af90e3f",
+    "hash": "127ae34ac9026ec6",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-08T07:17:53.816Z",
+    "checkedAt": "2026-12-08T13:17:37.253Z",
     "reachable": true,
     "found": [
      {
@@ -76,7 +76,7 @@
      }
     ],
     "verified": true,
-    "hash": "8589a8412ce8a908",
+    "hash": "3e06184f1e80c886",
     "changedSinceLastCheck": true
    }
   ],
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-08T07:17:54.222Z",
+    "checkedAt": "2026-12-08T13:17:39.279Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +136,7 @@
      }
     ],
     "verified": true,
-    "hash": "8aead848b54394f6",
+    "hash": "efa044e0bbf28089",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +144,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-08T07:17:54.447Z",
+    "checkedAt": "2026-12-08T13:17:39.430Z",
     "reachable": true,
     "found": [
      {
