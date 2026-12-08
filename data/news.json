@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08T13:17:36.771Z",
+ "fetchedAt": "2026-12-08T18:59:37.369Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
@@ -15,12 +15,12 @@
    "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
   },
   {
-   "title": "More Sprite Dust and XP",
-   "body": "Double down on the loot hunt with double Sprite Dust and XP, plus boosted Sprite Chests!"
-  },
-  {
    "title": "Drake Outfits",
    "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options."
+  },
+  {
+   "title": "See Victory Up Close",
+   "body": "Chase Victory from a fresh perspective! Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights. Slide into cover, climb ledges, and go Infinite in a whole new way."
   }
  ]
 }
