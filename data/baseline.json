@@ -35,7 +35,7 @@
   "sidekick": 595,
   "loadingscreen": 41
  },
- "method": "past shops 2025-05-04 to 2026-12-06",
+ "method": "past shops 2025-05-04 to 2026-12-07",
  "source": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/tree/history/shop",
  "sources": [
   {
@@ -51,7 +51,7 @@
   }
  ],
  "windowFrom": "2025-05-05",
- "windowTo": "2026-12-06",
+ "windowTo": "2026-12-07",
  "days": [
   {
    "date": "2025-05-05",
@@ -3038,8 +3038,7 @@
     "wrap": 1700,
     "glider": 3000,
     "car": 400
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-01",
@@ -3053,8 +3052,7 @@
     "wrap": 1000,
     "instrument": 1000,
     "jamtrack": 6000
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-02",
@@ -3069,8 +3067,7 @@
     "emote": 700,
     "backpack": 400,
     "jamtrack": 500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-03",
@@ -3085,8 +3082,7 @@
     "kicks": 1800,
     "glider": 2000,
     "jamtrack": 2000
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-04",
@@ -3100,8 +3096,7 @@
     "pickaxe": 4200,
     "jamtrack": 500,
     "glider": 1200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-05",
@@ -3115,8 +3110,7 @@
     "wrap": 1000,
     "kicks": 3800,
     "glider": 500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-06",
@@ -3131,8 +3125,7 @@
     "glider": 3700,
     "wrap": 500,
     "jamtrack": 500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-07",
@@ -4549,8 +4542,7 @@
     "emote": 3300,
     "pickaxe": 2100,
     "backpack": 300
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-03-20",
@@ -4562,8 +4554,7 @@
     "wrap": 1500,
     "pickaxe": 2400,
     "backpack": 800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-03-21",
@@ -4576,8 +4567,7 @@
     "kicks": 2800,
     "emote": 4600,
     "backpack": 1700
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-03-22",
@@ -4590,8 +4580,7 @@
     "wrap": 2000,
     "glider": 1700,
     "kicks": 2200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-03-23",
@@ -4605,8 +4594,7 @@
     "sidekick": 1200,
     "glider": 800,
     "kicks": 800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-03-24",
@@ -4618,8 +4606,7 @@
     "pickaxe": 1600,
     "kicks": 2000,
     "backpack": 400
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-03-25",
@@ -4633,8 +4620,7 @@
     "glider": 800,
     "backpack": 300,
     "sidekick": 2400
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-03-26",
@@ -5665,8 +5651,7 @@
     "car": 3300,
     "bundle": 600,
     "wrap": 300
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-06-07",
@@ -5681,8 +5666,7 @@
     "car": 400,
     "glider": 1500,
     "wrap": 800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-06-08",
@@ -5695,8 +5679,7 @@
     "kicks": 3400,
     "pickaxe": 800,
     "bundle": 5600
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-06-09",
@@ -5711,8 +5694,7 @@
     "wrap": 1300,
     "emote": 800,
     "sidekick": 2700
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-06-10",
@@ -5725,8 +5707,7 @@
     "outfit": 5100,
     "emote": 3200,
     "wrap": 500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-06-11",
@@ -5741,8 +5722,7 @@
     "bundle": 6800,
     "kicks": 800,
     "glider": 1300
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-06-12",
@@ -5757,8 +5737,7 @@
     "bundle": 11300,
     "glider": 500,
     "kicks": 1000
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-06-13",
@@ -6773,8 +6752,7 @@
     "glider": 800,
     "outfit": 2000,
     "wrap": 500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-08-21",
@@ -6791,8 +6769,7 @@
     "wrap": 1300,
     "kicks": 1000,
     "glider": 800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-08-22",
@@ -6807,8 +6784,7 @@
     "wrap": 1500,
     "kicks": 1000,
     "sidekick": 1500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-08-23",
@@ -6823,8 +6799,7 @@
     "glider": 4000,
     "pickaxe": 9000,
     "wrap": 500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-08-24",
@@ -6840,8 +6815,7 @@
     "emote": 1000,
     "glider": 500,
     "contrail": 300
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-08-25",
@@ -6855,8 +6829,7 @@
     "wrap": 2300,
     "glider": 800,
     "sidekick": 2700
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-08-26",
@@ -6872,8 +6845,7 @@
     "glider": 2000,
     "emote": 1500,
     "car": 1200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-08-27",
@@ -7862,8 +7834,7 @@
     "outfit": 11400,
     "glider": 1200,
     "bundle": 2800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-11-02",
@@ -7878,8 +7849,7 @@
     "sidekick": 3000,
     "kicks": 3600,
     "car": 800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-11-03",
@@ -7894,8 +7864,7 @@
     "pickaxe": 2600,
     "wrap": 1900,
     "kicks": 1000
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-11-04",
@@ -7910,8 +7879,7 @@
     "sidekick": 1200,
     "kicks": 1400,
     "car": 400
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-11-05",
@@ -7924,8 +7892,7 @@
     "pickaxe": 5200,
     "outfit": 12300,
     "glider": 800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-11-06",
@@ -7940,8 +7907,7 @@
     "bundle": 13300,
     "kicks": 6800,
     "emote": 2600
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-11-07",
@@ -7955,8 +7921,7 @@
     "pickaxe": 7600,
     "wrap": 2000,
     "outfit": 9700
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-11-08",
@@ -8401,7 +8366,24 @@
     "pickaxe": 4200,
     "glider": 2100,
     "sidekick": 1200
-   }
+   },
+   "reserved": true
+  },
+  {
+   "date": "2026-12-07",
+   "count": 56,
+   "byKind": {
+    "pickaxe": 5300,
+    "outfit": 14500,
+    "backpack": 2600,
+    "emote": 3000,
+    "bundle": 9500,
+    "kicks": 8800,
+    "jamtrack": 2000,
+    "glider": 1600,
+    "wrap": 1800
+   },
+   "reserved": true
   }
  ],
  "medianDayVbucks": 39900,
@@ -8543,23 +8525,23 @@
  },
  "genreDays": 195,
  "medianStayDays": 3,
- "staySamples": 214,
+ "staySamples": 215,
  "survival": [
   1,
   0.88,
   0.843,
-  0.63,
+  0.631,
   0.384,
   0.239,
   0.233,
-  0.073,
-  0.066,
-  0.062,
+  0.075,
+  0.067,
+  0.064,
+  0.027,
   0.026,
-  0.025,
-  0.025,
-  0.023,
-  0.014,
+  0.026,
+  0.024,
+  0.013,
   0.011,
   0.01,
   0.01,
@@ -8576,6 +8558,6 @@
   0.007,
   0.007
  ],
- "survivalDays": 219,
- "snapshots": 582
+ "survivalDays": 220,
+ "snapshots": 583
 }
