@@ -1,7 +1,11 @@
 {
- "fetchedAt": "2026-12-09T13:33:33.513Z",
+ "fetchedAt": "2026-12-09T18:59:29.588Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
+  {
+   "title": "Post Malone Icon Cup - Dec 9",
+   "body": "Compete in the Duos Reload, Duos Zero Build, or Solo Reload Mobile Post Malone Icon Cup December 9. Top regional performers will receive the Post Malone Outfit. Find additional details in the Compete Tab."
+  },
   {
    "title": "A New Era Begins Now",
    "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
@@ -15,12 +19,8 @@
    "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
   },
   {
-   "title": "Drake Outfits",
-   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options."
-  },
-  {
-   "title": "See Victory Up Close",
-   "body": "Chase Victory from a fresh perspective! Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights. Slide into cover, climb ledges, and go Infinite in a whole new way."
+   "title": "Loot Fit for a Hero",
+   "body": "Marvel weaponry has hit the Continent! Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor and use them to fight for Victory."
   }
  ]
 }
