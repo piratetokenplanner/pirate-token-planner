@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-08T18:59:37.631Z",
+    "checkedAt": "2026-12-09T01:18:59.444Z",
     "reachable": true,
     "found": [
      {
@@ -25,15 +25,15 @@
      }
     ],
     "verified": true,
-    "hash": "3e06184f1e80c886",
-    "changedSinceLastCheck": false
+    "hash": "a276cc0b5abb185e",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-08T18:59:37.921Z",
+    "checkedAt": "2026-12-09T01:18:59.808Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "debb4d1dd1081bbd",
+    "hash": "644fe21298562c20",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-08T18:59:37.922Z",
+    "checkedAt": "2026-12-09T01:18:59.808Z",
     "reachable": true,
     "found": [
      {
@@ -76,8 +76,8 @@
      }
     ],
     "verified": true,
-    "hash": "3e06184f1e80c886",
-    "changedSinceLastCheck": false
+    "hash": "a276cc0b5abb185e",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-08T18:59:38.610Z",
+    "checkedAt": "2026-12-09T01:19:02.149Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +136,7 @@
      }
     ],
     "verified": true,
-    "hash": "93e7105275c42bdd",
+    "hash": "ca1e011792c410a4",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +144,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-08T18:59:38.679Z",
+    "checkedAt": "2026-12-09T01:19:02.502Z",
     "reachable": true,
     "found": [
      {
@@ -153,8 +153,8 @@
      }
     ],
     "verified": true,
-    "hash": "406bbe7125d18755",
-    "changedSinceLastCheck": false
+    "hash": "a612aa1ec69763cf",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
