@@ -1,11 +1,7 @@
 {
- "fetchedAt": "2026-12-10T01:36:46.501Z",
+ "fetchedAt": "2026-12-10T07:56:20.049Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
-  {
-   "title": "Live - Post Malone Icon Cup",
-   "body": "Compete in the Duos Reload or the Duos Zero Build Post Malone Icon Cup now! Top regional performers will receive the Post Malone Outfit. Find additional details in the Compete Tab."
-  },
   {
    "title": "A New Era Begins Now",
    "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
@@ -21,6 +17,10 @@
   {
    "title": "Loot Fit for a Hero",
    "body": "Marvel weaponry has hit the Continent! Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor and use them to fight for Victory."
+  },
+  {
+   "title": "Post Malone Rolling In",
+   "body": "The many eras of Post Malone hit the Island December 10."
   }
  ]
 }
