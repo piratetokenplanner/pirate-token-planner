@@ -1,5 +1,5 @@
 {
- "shopDate": "2026-12-09",
+ "shopDate": "2026-12-10",
  "entries": [
   {
    "id": "v2:/17fe9b7908485ae800e611cbff3108d419b46d243de656a1678d62ebf1431087",
@@ -23,6 +23,52 @@
    ]
   },
   {
+   "id": "v2:/ab07c43a390d8f2f4fc0da51d85173159050a57857061931ee6cf179af5662d1",
+   "name": "Flutterfish",
+   "kind": "backpack",
+   "price": 200,
+   "regular": 200,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-11",
+   "section": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/bid_620_teriyakifishprincess/featured.png",
+   "gap": 20,
+   "items": [
+    {
+     "id": "BID_620_TeriyakiFishPrincess",
+     "name": "Flutterfish",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/d600a0d205498eedc44462cce270ce52efc1ca3788cc92f41ee40a61a52d993e",
+   "name": "Arctic Hardcase",
+   "kind": "backpack",
+   "price": 200,
+   "regular": 200,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4009443090d0e0ff/renderimage_0.png",
+   "gap": 577,
+   "items": [
+    {
+     "id": "Backpack_MetroPunk",
+     "name": "Arctic Hardcase",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Winter Warrior",
+     "appearances": 1
+    }
+   ]
+  },
+  {
    "id": "v2:/0825ee2d879ee64ce2a7e363b8b87204b69601912173517a957cc36b3e8fa6a6",
    "name": "Poker Face",
    "kind": "jamtrack",
@@ -40,6 +86,38 @@
      "type": "jamtrack",
      "series": null,
      "set": "Lady Gaga"
+    }
+   ]
+  },
+  {
+   "id": "v2:/9269173a0f9a934f991d101720d7ba44a35d1073e838a0778b8e8635c5a7c977",
+   "name": "Warthog Beat",
+   "kind": "backpack",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Master Chief",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0dc9c93dc30881ab/renderimage_0.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "Backpack_ClaimReflect_DrumStick",
+     "name": "Warthog Beat",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Spartan Operations",
+     "appearances": 1
+    },
+    {
+     "id": "Pickaxe_ClaimReflect_DrumStick",
+     "name": "Warthog Beat",
+     "type": "pickaxe",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Spartan Operations",
+     "appearances": 1
     }
    ]
   },
@@ -131,6 +209,29 @@
    ]
   },
   {
+   "id": "v2:/486da79ded6372d7de544a262c38ad9daf60ee16569916425a60a1b87bff57db",
+   "name": "Lil' Warthog",
+   "kind": "emote",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Master Chief",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9a8a04b16a16d59c/renderimage_0.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "EID_Jupiter_7JZ9R",
+     "name": "Lil' Warthog",
+     "type": "emote",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 6
+    }
+   ]
+  },
+  {
    "id": "v2:/08fdee350ae2e9f3122e7166ba9f4e66f4bb4cedcb629becc9cf7f2d2e72b026",
    "name": "CHIHIRO",
    "kind": "jamtrack",
@@ -198,27 +299,6 @@
    ]
   },
   {
-   "id": "v2:/d0016f5d58f1302595dc1d7038f4fa5e9bb088ffb01e9cbeab523149d99451d3",
-   "name": "Rockstar",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-09",
-   "section": "LISA",
-   "image": "https://cdn.fortnite-api.com/tracks/04a094918afe52c3.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_696",
-     "name": "Rockstar",
-     "type": "jamtrack",
-     "series": null,
-     "set": "LISA"
-    }
-   ]
-  },
-  {
    "id": "v2:/6b693fc5bb3c41459914ac06e2e6726a3e809a04152188bff24d2d0825c6d896",
    "name": "Cold Hearted",
    "kind": "pickaxe",
@@ -237,7 +317,7 @@
      "rarity": "Frozen Series",
      "series": "Frozen Series",
      "set": "Frozen Legends",
-     "appearances": 0
+     "appearances": 2
     }
    ]
   },
@@ -280,6 +360,27 @@
      "type": "jamtrack",
      "series": null,
      "set": "Huey Lewis & The News"
+    }
+   ]
+  },
+  {
+   "id": "v2:/b50659005ab0bac349b659ffbacd98eefb8f66f88c51dc6eecf9b3b48a2659d5",
+   "name": "Nothing Else Matters",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/ec70a816344ac34f.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_237",
+     "name": "Nothing Else Matters",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Metallica"
     }
    ]
   },
@@ -424,7 +525,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Feeding Frenzy",
-     "appearances": 8
+     "appearances": 9
     },
     {
      "id": "BID_557_SharkSuitFemale",
@@ -433,103 +534,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Feeding Frenzy",
-     "appearances": 8
-    }
-   ]
-  },
-  {
-   "id": "v2:/b50659005ab0bac349b659ffbacd98eefb8f66f88c51dc6eecf9b3b48a2659d5",
-   "name": "Nothing Else Matters",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/ec70a816344ac34f.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_237",
-     "name": "Nothing Else Matters",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Metallica"
-    }
-   ]
-  },
-  {
-   "id": "v2:/b349fa0e30a454cbe0082b9a541cc92151d8e1b7d1c36924c66394f021bba67b",
-   "name": "LISA Bundle",
-   "kind": "bundle",
-   "price": 2500,
-   "regular": 3500,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-09",
-   "section": "LISA",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8cb360e0e00c7652/renderimage_0.png",
-   "gap": 67,
-   "items": [
-    {
-     "id": "Character_ChimeCurlCorn",
-     "name": "LISA",
-     "type": "outfit",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 7
-    },
-    {
-     "id": "Backpack_ChimeCurlCorn",
-     "name": "Louis Plushie",
-     "type": "backpack",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 9
-    },
-    {
-     "id": "EID_ChimeCurlCorn",
-     "name": "FUTW",
-     "type": "emote",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 6
-    },
-    {
-     "id": "EID_ChimeCurlTell",
-     "name": "Rockstar",
-     "type": "emote",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 6
-    },
-    {
-     "id": "Backpack_ChimeCurlCorn_Mic",
-     "name": "LISA's Classic Mic",
-     "type": "backpack",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 5
-    },
-    {
-     "id": "Pickaxe_ChimeCurlCorn_Mic",
-     "name": "LISA's Classic Mic",
-     "type": "pickaxe",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 5
-    },
-    {
-     "id": "sid_placeholder_696",
-     "name": "Rockstar",
-     "type": "jamtrack",
-     "series": null,
-     "set": "LISA"
+     "appearances": 10
     }
    ]
   },
@@ -635,27 +640,6 @@
    ]
   },
   {
-   "id": "v2:/3316cf618e1dc227b5874eb1afdbf16ae6001ee4e0f3f99e033e94463091f7c4",
-   "name": "Ain't No Rest For The Wicked",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/e07fa254070f4bb7.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_296",
-     "name": "Ain't No Rest For The Wicked",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Cage The Elephant"
-    }
-   ]
-  },
-  {
    "id": "v2:/8ae9ca079d3559ded4af799f766908f740993b62e8ebcb8975c6aa5869d7f220",
    "name": "Pyro Rocket",
    "kind": "pickaxe",
@@ -674,7 +658,28 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
+    }
+   ]
+  },
+  {
+   "id": "v2:/3316cf618e1dc227b5874eb1afdbf16ae6001ee4e0f3f99e033e94463091f7c4",
+   "name": "Ain't No Rest For The Wicked",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/e07fa254070f4bb7.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_296",
+     "name": "Ain't No Rest For The Wicked",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Cage The Elephant"
     }
    ]
   },
@@ -709,29 +714,6 @@
      "type": "jamtrack",
      "series": null,
      "set": "Bruno Mars"
-    }
-   ]
-  },
-  {
-   "id": "v2:/650939573e23d12fd83b1e6d3a33407dfe7ea2fedf63606abc1810c3318c566a",
-   "name": "High Stakes Protector",
-   "kind": "wrap",
-   "price": 300,
-   "regular": 300,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cabfac8850cb7f2c/renderimage_0.png",
-   "gap": 70,
-   "items": [
-    {
-     "id": "Wrap_Sparrow",
-     "name": "High Stakes Protector",
-     "type": "wrap",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 4
     }
    ]
   },
@@ -859,7 +841,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Jordan Shoes",
-     "appearances": 10
+     "appearances": 13
     }
    ]
   },
@@ -887,27 +869,6 @@
    ]
   },
   {
-   "id": "v2:/0a84ae24480f24edecf08967023782ad2be954c074c0d705c4d2a3902f387581",
-   "name": "Barbarian",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/b50ea9c72098d1c9.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_430",
-     "name": "Barbarian",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Juice WRLD"
-    }
-   ]
-  },
-  {
    "id": "v2:/cd87d098df9c998fabe1135cb71a0e00613af7cba5d366455361ceb664b184bd",
    "name": "There She Goes",
    "kind": "emote",
@@ -931,70 +892,46 @@
    ]
   },
   {
-   "id": "v2:/fab10feee87d66554b074c3c94023050087a08a2f1817f2a759f5c640b164b98",
-   "name": "Rizart's Locker Bundle",
-   "kind": "bundle",
-   "price": 2000,
-   "regular": 3300,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Rizart's Locker",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/27b4e440dee818bb/renderimage_0.png",
-   "gap": 31,
+   "id": "v2:/0a84ae24480f24edecf08967023782ad2be954c074c0d705c4d2a3902f387581",
+   "name": "Barbarian",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/b50ea9c72098d1c9.jpg",
+   "gap": null,
    "items": [
     {
-     "id": "Character_MirageHike",
-     "name": "Serenade",
-     "type": "outfit",
-     "rarity": "Rare",
+     "id": "sid_placeholder_430",
+     "name": "Barbarian",
+     "type": "jamtrack",
      "series": null,
-     "set": "Ethereal Song",
-     "appearances": 17
-    },
+     "set": "Juice WRLD"
+    }
+   ]
+  },
+  {
+   "id": "v2:/97184c42a0ed67c9cef3ca24cc3e01a3ad5bfda13f83e63dcf9db2a5c1f4771f",
+   "name": "Shugoki",
+   "kind": "glider",
+   "price": 1200,
+   "regular": 1200,
+   "inDate": "2026-12-08",
+   "outDate": "2026-12-10",
+   "section": "SypherPK",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d22764932adcba97/renderimage_0.png",
+   "gap": 95,
+   "items": [
     {
-     "id": "Backpack_MirageHike",
-     "name": "Fluttering Notes",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Ethereal Song",
-     "appearances": 15
-    },
-    {
-     "id": "Pickaxe_ID_215_Pug",
-     "name": "Chew Toy",
-     "type": "pickaxe",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Grumble Gang",
-     "appearances": 8
-    },
-    {
-     "id": "Glider_ID_097_Feathers",
-     "name": "Flappy Flyer",
+     "id": "Glider_Headset",
+     "name": "Shugoki",
      "type": "glider",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Fowl Play",
-     "appearances": 7
-    },
-    {
-     "id": "EID_Bendy",
-     "name": "Zany",
-     "type": "emote",
-     "rarity": "Rare",
-     "series": null,
-     "set": null,
-     "appearances": 8
-    },
-    {
-     "id": "Wrap_199_AgentAce",
-     "name": "Yellow Glow",
-     "type": "wrap",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Artificial Evolved",
-     "appearances": 3
+     "rarity": "Icon Series",
+     "series": "Icon Series",
+     "set": "SypherPK",
+     "appearances": 11
     }
    ]
   },
@@ -1088,29 +1025,6 @@
      "type": "jamtrack",
      "series": null,
      "set": "Drake"
-    }
-   ]
-  },
-  {
-   "id": "v2:/97184c42a0ed67c9cef3ca24cc3e01a3ad5bfda13f83e63dcf9db2a5c1f4771f",
-   "name": "Shugoki",
-   "kind": "glider",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-10",
-   "section": "SypherPK",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d22764932adcba97/renderimage_0.png",
-   "gap": 95,
-   "items": [
-    {
-     "id": "Glider_Headset",
-     "name": "Shugoki",
-     "type": "glider",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "SypherPK",
-     "appearances": 11
     }
    ]
   },
@@ -1269,6 +1183,29 @@
    ]
   },
   {
+   "id": "v2:/992901aaffae28529b805f7e2487dc042a03a2d26a96a3b8c4525fd1dd3cada2",
+   "name": "Crossrider",
+   "kind": "backpack",
+   "price": 200,
+   "regular": 200,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_iceretreat/featured.png",
+   "gap": 26,
+   "items": [
+    {
+     "id": "Backpack_IceRetreat",
+     "name": "Crossrider",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Summit's Idol",
+     "appearances": 8
+    }
+   ]
+  },
+  {
    "id": "v2:/1e521db9a9f17d10b16c59829d923f6cc97dc8e26f78ed2b973f831c88d3e25c",
    "name": "Wishing Well",
    "kind": "jamtrack",
@@ -1308,7 +1245,30 @@
      "rarity": "Uncommon",
      "series": null,
      "set": null,
-     "appearances": 1
+     "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/68ed7d9b012779189f9adf144ebaa9de1a0e9b6d3a68477943a8d539d358e25e",
+   "name": "UNSC Pelican",
+   "kind": "glider",
+   "price": 1200,
+   "regular": 1200,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Master Chief",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/411185b8cf4b83c8/renderimage_0.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "Glider_ID_258_JupiterMale_LB0TE",
+     "name": "UNSC Pelican",
+     "type": "glider",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 6
     }
    ]
   },
@@ -1442,29 +1402,6 @@
    ]
   },
   {
-   "id": "v2:/841cbe0362b1edf46de5f916472a2e2024bbadcfbfd059ccf8f70e03b7e630c8",
-   "name": "Flappy Flyer",
-   "kind": "glider",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Rizart's Locker",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/60fec18cf1dc70f7/renderimage_0.png",
-   "gap": 31,
-   "items": [
-    {
-     "id": "Glider_ID_097_Feathers",
-     "name": "Flappy Flyer",
-     "type": "glider",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Fowl Play",
-     "appearances": 7
-    }
-   ]
-  },
-  {
    "id": "v2:/9fe81306a322ae91d1786a021c3c2c3ffc0e13ef818ae13039169dab45cba406",
    "name": "No One Noticed",
    "kind": "jamtrack",
@@ -1530,6 +1467,50 @@
    ]
   },
   {
+   "id": "v2:/80dfd8923bfbe88a5ebc53baa7a6ff4f6fb9869d9637da36ca8bfbc4791ebb6b",
+   "name": "Battle Legend",
+   "kind": "backpack",
+   "price": 400,
+   "regular": 400,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/bid_665_jupiter_xd7ak/featured.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "BID_665_Jupiter_XD7AK",
+     "name": "Battle Legend",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 4
+    }
+   ]
+  },
+  {
+   "id": "v2:/5e87af6ea8fc551b516136b1ebfd07a269fa7f3baae12dc6084c68e33bf3e2e3",
+   "name": "Smells Like Teen Spirit",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/140c7a74f8a8ea0d.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_595",
+     "name": "Smells Like Teen Spirit",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Nirvana"
+    }
+   ]
+  },
+  {
    "id": "v2:/d41df059b2755b05815c8d47efea7d21f5306942c11c56ff1117a4233c823080",
    "name": "Crocs Classic Clog 'Varsity Red'",
    "kind": "kicks",
@@ -1549,27 +1530,6 @@
      "series": null,
      "set": "Crocs Shoes",
      "appearances": 2
-    }
-   ]
-  },
-  {
-   "id": "v2:/62f9be716589267bac1ba73ea74c6e666cf9b16da9f17245b9eb385f89a90b77",
-   "name": "Party Rock Anthem",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/312d8fd7df9aa082.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_10",
-     "name": "Party Rock Anthem",
-     "type": "jamtrack",
-     "series": null,
-     "set": "LMFAO ft. Lauren Bennett & GoonRock"
     }
    ]
   },
@@ -1595,23 +1555,23 @@
    ]
   },
   {
-   "id": "v2:/5e87af6ea8fc551b516136b1ebfd07a269fa7f3baae12dc6084c68e33bf3e2e3",
-   "name": "Smells Like Teen Spirit",
+   "id": "v2:/62f9be716589267bac1ba73ea74c6e666cf9b16da9f17245b9eb385f89a90b77",
+   "name": "Party Rock Anthem",
    "kind": "jamtrack",
    "price": 500,
    "regular": 500,
    "inDate": "2026-12-01",
    "outDate": "2026-12-31",
    "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/140c7a74f8a8ea0d.jpg",
+   "image": "https://cdn.fortnite-api.com/tracks/312d8fd7df9aa082.jpg",
    "gap": null,
    "items": [
     {
-     "id": "sid_placeholder_595",
-     "name": "Smells Like Teen Spirit",
+     "id": "sid_placeholder_10",
+     "name": "Party Rock Anthem",
      "type": "jamtrack",
      "series": null,
-     "set": "Nirvana"
+     "set": "LMFAO ft. Lauren Bennett & GoonRock"
     }
    ]
   },
@@ -1707,48 +1667,25 @@
    ]
   },
   {
-   "id": "v2:/10f48d940c269312182baef2bb6ea726bd60a96af693d702fccc81ec29379cc6",
-   "name": "Rockstar",
-   "kind": "emote",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-09",
-   "section": "LISA",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c09045ddf8095e15/renderimage_0.png",
-   "gap": 67,
-   "items": [
-    {
-     "id": "EID_ChimeCurlTell",
-     "name": "Rockstar",
-     "type": "emote",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 6
-    }
-   ]
-  },
-  {
-   "id": "v2:/68939ed5e9ed7993261b54001a8e330ec9e79ebf88c0ab319808ea19593a83df",
-   "name": "Westward Star",
-   "kind": "pickaxe",
+   "id": "v2:/0047e38c790e6d8a003d2abf4651fec38f19412680f890354d92ff26ae93c4ee",
+   "name": "Jonesy The First",
+   "kind": "outfit",
    "price": 800,
    "regular": 800,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/11e31b41f56953e2/renderimage_0.png",
-   "gap": 577,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2b679890ad379507/renderimage_0.png",
+   "gap": 21,
    "items": [
     {
-     "id": "Pickaxe_Sparrow",
-     "name": "Westward Star",
-     "type": "pickaxe",
-     "rarity": "Rare",
+     "id": "CID_883_Athena_Commando_M_ChOneJonesy",
+     "name": "Jonesy The First",
+     "type": "outfit",
+     "rarity": "Uncommon",
      "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 3
+     "set": "Origins",
+     "appearances": 5
     }
    ]
   },
@@ -1772,29 +1709,6 @@
      "series": "Icon Series",
      "set": "Drake",
      "appearances": 2
-    }
-   ]
-  },
-  {
-   "id": "v2:/ced6f268ca9f98778b90ae4f9fa68555932ac96c3766baae4718cf5163b53528",
-   "name": "Zany",
-   "kind": "emote",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Rizart's Locker",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8a0fb42deb82a505/renderimage_0.png",
-   "gap": 192,
-   "items": [
-    {
-     "id": "EID_Bendy",
-     "name": "Zany",
-     "type": "emote",
-     "rarity": "Rare",
-     "series": null,
-     "set": null,
-     "appearances": 8
     }
    ]
   },
@@ -1861,7 +1775,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "NIKE Shoes",
-     "appearances": 1
+     "appearances": 2
     }
    ]
   },
@@ -1920,6 +1834,47 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
+     "appearances": 7
+    }
+   ]
+  },
+  {
+   "id": "v2:/ebe2fe1e58255b4889d5a99da54f53ca006e6daaed7a78426764ce8bfe0964e4",
+   "name": "Summitseeker Evie Bundle",
+   "kind": "bundle",
+   "price": 1400,
+   "regular": 1700,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0e19321c89c680c6/renderimage_0.png",
+   "gap": 26,
+   "items": [
+    {
+     "id": "Character_IceRetreat",
+     "name": "Summitseeker Evie",
+     "type": "outfit",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Summit's Idol",
+     "appearances": 10
+    },
+    {
+     "id": "Backpack_IceRetreat",
+     "name": "Crossrider",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Summit's Idol",
+     "appearances": 8
+    },
+    {
+     "id": "Pickaxe_IceRetreat",
+     "name": "Icy Peace Axes",
+     "type": "pickaxe",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": "Summit's Idol",
      "appearances": 5
     }
    ]
@@ -1969,6 +1924,29 @@
    ]
   },
   {
+   "id": "v2:/c27f66c5803ea5f5a92f287d59ee28871c3aa2330bd8cebe95c3613dd7e451c7",
+   "name": "Icy Peace Axes",
+   "kind": "pickaxe",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/01e740974363a372/renderimage_0.png",
+   "gap": 158,
+   "items": [
+    {
+     "id": "Pickaxe_IceRetreat",
+     "name": "Icy Peace Axes",
+     "type": "pickaxe",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": "Summit's Idol",
+     "appearances": 5
+    }
+   ]
+  },
+  {
    "id": "v2:/b7d5a9be6ed0a5a91db3c8ae7282b450b848932c557c9b03e789883e24451880",
    "name": "Vision Board",
    "kind": "glider",
@@ -1987,30 +1965,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Focal Point",
-     "appearances": 11
-    }
-   ]
-  },
-  {
-   "id": "v2:/a68abc71da4b904de8a8598bc325ec53baeb2e29f6fa85f8cb2c74b7a149c400",
-   "name": "Rowena Rabbit",
-   "kind": "sidekick",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-21",
-   "section": "The Sidekick Squad",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/55a308feeaafd126/renderimage_0.png",
-   "gap": 54,
-   "items": [
-    {
-     "id": "Companion_EffigyPin",
-     "name": "Rowena Rabbit",
-     "type": "sidekick",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Vicious Little Rabbit",
-     "appearances": 2
+     "appearances": 13
     }
    ]
   },
@@ -2034,6 +1989,29 @@
      "series": null,
      "set": "O.X.R. Elite",
      "appearances": 3
+    }
+   ]
+  },
+  {
+   "id": "v2:/a68abc71da4b904de8a8598bc325ec53baeb2e29f6fa85f8cb2c74b7a149c400",
+   "name": "Rowena Rabbit",
+   "kind": "sidekick",
+   "price": 1200,
+   "regular": 1200,
+   "inDate": "2026-12-08",
+   "outDate": "2026-12-21",
+   "section": "The Sidekick Squad",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/55a308feeaafd126/renderimage_0.png",
+   "gap": 54,
+   "items": [
+    {
+     "id": "Companion_EffigyPin",
+     "name": "Rowena Rabbit",
+     "type": "sidekick",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": "Vicious Little Rabbit",
+     "appearances": 2
     }
    ]
   },
@@ -2139,6 +2117,29 @@
    "items": []
   },
   {
+   "id": "v2:/01e35b73c06057de9abbdaa7cabcc135b41ffaa596adec7afa108587348649dc",
+   "name": "Water Wand",
+   "kind": "pickaxe",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-11",
+   "section": "Locker Heat",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3346b1ef3a56122c/renderimage_0.png",
+   "gap": "unseen",
+   "items": [
+    {
+     "id": "Pickaxe_ID_472_TeriyakiFishPrincessFemale",
+     "name": "Water Wand",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 0
+    }
+   ]
+  },
+  {
    "id": "v2:/cf57a43047a481a28c5431872d1e668709b5d8941a07f137c5bc7ffc5e53af96",
    "name": "Galactic Carnival",
    "kind": "wrap",
@@ -2162,6 +2163,27 @@
    ]
   },
   {
+   "id": "v2:/c9d1a78899e5682ce53a529e38b8d66d3aea498762f0a814d9f490135df28738",
+   "name": "New Woman",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/fcd77d457a64ebfa.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_697",
+     "name": "New Woman",
+     "type": "jamtrack",
+     "series": null,
+     "set": "LISA ft. ROSALÍA"
+    }
+   ]
+  },
+  {
    "id": "v2:/cd6227b3b01722bad75335db38257b15966d27f99612eb87a7dd9c42730b87a4",
    "name": "Sharky Shawl",
    "kind": "backpack",
@@ -2180,28 +2202,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Feeding Frenzy",
-     "appearances": 8
-    }
-   ]
-  },
-  {
-   "id": "v2:/c9d1a78899e5682ce53a529e38b8d66d3aea498762f0a814d9f490135df28738",
-   "name": "New Woman",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/fcd77d457a64ebfa.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_697",
-     "name": "New Woman",
-     "type": "jamtrack",
-     "series": null,
-     "set": "LISA ft. ROSALÍA"
+     "appearances": 10
     }
    ]
   },
@@ -2248,6 +2249,88 @@
      "series": null,
      "set": "Venture",
      "appearances": 5
+    }
+   ]
+  },
+  {
+   "id": "v2:/c045897b30283b89c672e2e04ea79f96ed26eca0990b1080ef03e0d226d15481",
+   "name": "Master Chief Bundle",
+   "kind": "bundle",
+   "price": 2600,
+   "regular": 4000,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Master Chief",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/859cbf364d3a5b82/renderimage_0.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "CID_971_Athena_Commando_M_Jupiter_S0Z6M",
+     "name": "Master Chief",
+     "type": "outfit",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 7
+    },
+    {
+     "id": "BID_665_Jupiter_XD7AK",
+     "name": "Battle Legend",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 4
+    },
+    {
+     "id": "Pickaxe_ID_510_JupiterMale_G035V",
+     "name": "Gravity Hammer",
+     "type": "pickaxe",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 6
+    },
+    {
+     "id": "Glider_ID_258_JupiterMale_LB0TE",
+     "name": "UNSC Pelican",
+     "type": "glider",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 6
+    },
+    {
+     "id": "EID_Jupiter_7JZ9R",
+     "name": "Lil' Warthog",
+     "type": "emote",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 6
+    }
+   ]
+  },
+  {
+   "id": "v2:/105f0e347bcb272592f91e1230d0b81e9a6463a6b477affd48ed5f5833b75ac7",
+   "name": "Waddle Away",
+   "kind": "emote",
+   "price": 200,
+   "regular": 200,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/eadb0466bd35bb65/renderimage_0.png",
+   "gap": 79,
+   "items": [
+    {
+     "id": "EID_PenguinWalk",
+     "name": "Waddle Away",
+     "type": "emote",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": null,
+     "appearances": 4
     }
    ]
   },
@@ -2335,7 +2418,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     }
    ]
   },
@@ -2372,38 +2455,6 @@
      "series": null,
      "set": "Ouroboros",
      "appearances": 14
-    }
-   ]
-  },
-  {
-   "id": "v2:/ddc7512db7299a22eee9a0c5b3f270c514fb24158d0583b5a69e512f136075c1",
-   "name": "Serenade",
-   "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Rizart's Locker",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dbdbace3129633fa/renderimage_0.png",
-   "gap": 32,
-   "items": [
-    {
-     "id": "Character_MirageHike",
-     "name": "Serenade",
-     "type": "outfit",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Ethereal Song",
-     "appearances": 17
-    },
-    {
-     "id": "Backpack_MirageHike",
-     "name": "Fluttering Notes",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Ethereal Song",
-     "appearances": 15
     }
    ]
   },
@@ -2535,7 +2586,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     }
    ]
   },
@@ -2559,6 +2610,27 @@
      "series": "Icon Series",
      "set": "Drake",
      "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/597965b18c679b479f9ff8ff1fba1e7f641de89a0299c83c020d18e159b26205",
+   "name": "The Final Countdown",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/c13194793c0c8e2f.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_261",
+     "name": "The Final Countdown",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Europe"
     }
    ]
   },
@@ -2591,27 +2663,6 @@
      "series": "Icon Series",
      "set": "Shirakami Fubuki",
      "appearances": 2
-    }
-   ]
-  },
-  {
-   "id": "v2:/597965b18c679b479f9ff8ff1fba1e7f641de89a0299c83c020d18e159b26205",
-   "name": "The Final Countdown",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/c13194793c0c8e2f.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_261",
-     "name": "The Final Countdown",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Europe"
     }
    ]
   },
@@ -2754,7 +2805,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     }
    ]
   },
@@ -2787,38 +2838,6 @@
      "series": null,
      "set": "Star Walker",
      "appearances": 6
-    }
-   ]
-  },
-  {
-   "id": "v2:/19a9fe0771a19ea4d162d32ca0d86cdfd4b71949cc4a22ea445027b1f38639b7",
-   "name": "Lace",
-   "kind": "outfit",
-   "price": 1500,
-   "regular": 1500,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-14",
-   "section": "No Sweat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7e39c504f8e3a3b4/renderimage_0.png",
-   "gap": 65,
-   "items": [
-    {
-     "id": "CID_310_Athena_Commando_F_StreetGoth",
-     "name": "Lace",
-     "type": "outfit",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Ouroboros",
-     "appearances": 13
-    },
-    {
-     "id": "BID_190_StreetGothFemale",
-     "name": "Stitches",
-     "type": "backpack",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Ouroboros",
-     "appearances": 12
     }
    ]
   },
@@ -2898,52 +2917,34 @@
    ]
   },
   {
-   "id": "v2:/f74420526785f1e3329314fdab34a6e9c0d23a03ced04dd9b452131f6ffd7f4f",
-   "name": "Memento Mori Bundle",
-   "kind": "bundle",
+   "id": "v2:/19a9fe0771a19ea4d162d32ca0d86cdfd4b71949cc4a22ea445027b1f38639b7",
+   "name": "Lace",
+   "kind": "outfit",
    "price": 1500,
-   "regular": 2000,
-   "inDate": "2026-12-09",
-   "outDate": "2026-12-10",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4c29d005756b099d/renderimage_0.png",
-   "gap": 32,
+   "regular": 1500,
+   "inDate": "2026-12-08",
+   "outDate": "2026-12-14",
+   "section": "No Sweat",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7e39c504f8e3a3b4/renderimage_0.png",
+   "gap": 65,
    "items": [
     {
-     "id": "Character_Virtuous",
-     "name": "Graveheart",
+     "id": "CID_310_Athena_Commando_F_StreetGoth",
+     "name": "Lace",
      "type": "outfit",
-     "rarity": "Rare",
+     "rarity": "Epic",
      "series": null,
-     "set": "Memento Mori",
-     "appearances": 8
+     "set": "Ouroboros",
+     "appearances": 13
     },
     {
-     "id": "Backpack_Virtuous",
-     "name": "Wings of Woe",
+     "id": "BID_190_StreetGothFemale",
+     "name": "Stitches",
      "type": "backpack",
-     "rarity": "Rare",
+     "rarity": "Epic",
      "series": null,
-     "set": "Memento Mori",
-     "appearances": 8
-    },
-    {
-     "id": "PIckaxe_Virtuous",
-     "name": "Plumed Talon",
-     "type": "pickaxe",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Memento Mori",
-     "appearances": 3
-    },
-    {
-     "id": "Wrap_Virtuous",
-     "name": "Silver Dirge",
-     "type": "wrap",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Memento Mori",
-     "appearances": 3
+     "set": "Ouroboros",
+     "appearances": 12
     }
    ]
   },
@@ -2965,6 +2966,56 @@
      "type": "jamtrack",
      "series": null,
      "set": "Kendrick Lamar ft. SZA"
+    }
+   ]
+  },
+  {
+   "id": "v2:/f74420526785f1e3329314fdab34a6e9c0d23a03ced04dd9b452131f6ffd7f4f",
+   "name": "Memento Mori Bundle",
+   "kind": "bundle",
+   "price": 1500,
+   "regular": 2000,
+   "inDate": "2026-12-09",
+   "outDate": "2026-12-10",
+   "section": "Locker Heat",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4c29d005756b099d/renderimage_0.png",
+   "gap": 32,
+   "items": [
+    {
+     "id": "Character_Virtuous",
+     "name": "Graveheart",
+     "type": "outfit",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Memento Mori",
+     "appearances": 10
+    },
+    {
+     "id": "Backpack_Virtuous",
+     "name": "Wings of Woe",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Memento Mori",
+     "appearances": 11
+    },
+    {
+     "id": "PIckaxe_Virtuous",
+     "name": "Plumed Talon",
+     "type": "pickaxe",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": "Memento Mori",
+     "appearances": 5
+    },
+    {
+     "id": "Wrap_Virtuous",
+     "name": "Silver Dirge",
+     "type": "wrap",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": "Memento Mori",
+     "appearances": 5
     }
    ]
   },
@@ -2992,27 +3043,6 @@
    ]
   },
   {
-   "id": "v2:/6970f64d87f5f1b9452ad26d3ad3c1625abe473121e8db6e6c966cc69681b2a7",
-   "name": "NOKIA",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-05",
-   "outDate": "2026-12-26",
-   "section": "Drake",
-   "image": "https://cdn.fortnite-api.com/tracks/cf6366cbbaf9dd77.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_978",
-     "name": "NOKIA",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Drake"
-    }
-   ]
-  },
-  {
    "id": "v2:/69dcbd2a791cb9d7beb30e550cc3b3f24a76057263842a4411d1708c1e3ba598",
    "name": "AMP",
    "kind": "wrap",
@@ -3031,7 +3061,28 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
+    }
+   ]
+  },
+  {
+   "id": "v2:/6970f64d87f5f1b9452ad26d3ad3c1625abe473121e8db6e6c966cc69681b2a7",
+   "name": "NOKIA",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-05",
+   "outDate": "2026-12-26",
+   "section": "Drake",
+   "image": "https://cdn.fortnite-api.com/tracks/cf6366cbbaf9dd77.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_978",
+     "name": "NOKIA",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Drake"
     }
    ]
   },
@@ -3122,7 +3173,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Let Them Know",
-     "appearances": 3
+     "appearances": 5
     }
    ]
   },
@@ -3249,29 +3300,6 @@
    ]
   },
   {
-   "id": "v2:/527e4805ed59d2cb2a61d8c6161a7f7f5eebba0b7de3d2265e76d31eef7c899e",
-   "name": "Sayori",
-   "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-11-28",
-   "outDate": "2026-12-09",
-   "section": "Doki Doki Literature Club! ",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a0badc7591bf237e/renderimage_0.png",
-   "gap": "unseen",
-   "items": [
-    {
-     "id": "Character_MileAhoy",
-     "name": "Sayori",
-     "type": "outfit",
-     "rarity": "Gaming Legends Series",
-     "series": "Gaming Legends Series",
-     "set": "Doki Doki Literature Club!",
-     "appearances": 2
-    }
-   ]
-  },
-  {
    "id": "v2:/ed615e2e10d606afc7875d0672d20b6f2e20e0eddf8e83a47e60acd4e00bb966",
    "name": "Pumped Up Kicks",
    "kind": "jamtrack",
@@ -3325,27 +3353,6 @@
    ]
   },
   {
-   "id": "v2:/1f9e89e8cbe8708aa86f043cda1e73a60b3da6293113a46455b3aa1a0182d961",
-   "name": "Ella Baila Sola",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-04",
-   "outDate": "2026-12-10",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/c427d60e31a4f1a4.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_190",
-     "name": "Ella Baila Sola",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Eslabon Armado, Peso Pluma"
-    }
-   ]
-  },
-  {
    "id": "v2:/cce62e7642a050639620b580cb98f0c8ea8af79e6550f4c722ab6cfb9d99a1ef",
    "name": "Pingwin's Ski Pack",
    "kind": "backpack",
@@ -3364,39 +3371,28 @@
      "rarity": "Rare",
      "series": null,
      "set": "Pingwin's Last Resort",
-     "appearances": 4
+     "appearances": 6
     }
    ]
   },
   {
-   "id": "v2:/54adfcd32b2dac4068c751a7bc068aaba61cbf7f0b8be58ad2dad753159c1a89",
-   "name": "Monks",
-   "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-12-09",
-   "outDate": "2026-12-11",
-   "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1bb4fc9cd1cc222e/renderimage_1.png",
-   "gap": 114,
+   "id": "v2:/1f9e89e8cbe8708aa86f043cda1e73a60b3da6293113a46455b3aa1a0182d961",
+   "name": "Ella Baila Sola",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-04",
+   "outDate": "2026-12-10",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/c427d60e31a4f1a4.jpg",
+   "gap": null,
    "items": [
     {
-     "id": "CID_658_Athena_Commando_F_ToyMonkey",
-     "name": "Monks",
-     "type": "outfit",
-     "rarity": "Rare",
+     "id": "sid_placeholder_190",
+     "name": "Ella Baila Sola",
+     "type": "jamtrack",
      "series": null,
-     "set": "Sock 'em",
-     "appearances": 18
-    },
-    {
-     "id": "BID_447_ToyMonkey",
-     "name": "Peel Pack",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Sock 'em",
-     "appearances": 13
+     "set": "Eslabon Armado, Peso Pluma"
     }
    ]
   },
@@ -3419,7 +3415,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "Backpack_OutlineLove",
@@ -3428,7 +3424,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Pickaxe_OutlineLove",
@@ -3437,7 +3433,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Character_CurbRestore",
@@ -3446,7 +3442,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "Backpack_CurbRestore",
@@ -3455,7 +3451,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Pickaxe_CurbRestore",
@@ -3464,7 +3460,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 4
+     "appearances": 6
     },
     {
      "id": "Character_FamilyPoll",
@@ -3473,7 +3469,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "Pickaxe_FamilyPoll",
@@ -3482,7 +3478,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Backpack_FamilyPoll",
@@ -3491,7 +3487,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Glider_OutlineLove",
@@ -3500,7 +3496,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "EID_OutlineLove",
@@ -3509,7 +3505,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "EID_CurbRestore",
@@ -3518,7 +3514,39 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
+    }
+   ]
+  },
+  {
+   "id": "v2:/54adfcd32b2dac4068c751a7bc068aaba61cbf7f0b8be58ad2dad753159c1a89",
+   "name": "Monks",
+   "kind": "outfit",
+   "price": 1200,
+   "regular": 1200,
+   "inDate": "2026-12-09",
+   "outDate": "2026-12-11",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1bb4fc9cd1cc222e/renderimage_1.png",
+   "gap": 114,
+   "items": [
+    {
+     "id": "CID_658_Athena_Commando_F_ToyMonkey",
+     "name": "Monks",
+     "type": "outfit",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Sock 'em",
+     "appearances": 19
+    },
+    {
+     "id": "BID_447_ToyMonkey",
+     "name": "Peel Pack",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Sock 'em",
+     "appearances": 15
     }
    ]
   },
@@ -3541,7 +3569,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     }
    ]
   },
@@ -3629,7 +3657,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": null,
-     "appearances": 5
+     "appearances": 6
     }
    ]
   },
@@ -3765,7 +3793,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     }
    ]
   },
@@ -3787,29 +3815,6 @@
      "type": "jamtrack",
      "series": null,
      "set": "Laufey"
-    }
-   ]
-  },
-  {
-   "id": "v2:/22444a1bce6c41248085d941b7cf61e041458280798e5f3f03fb0bf560b7422d",
-   "name": "Shackled Stone",
-   "kind": "backpack",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/bid_137_evilcowboy/featured.png",
-   "gap": 230,
-   "items": [
-    {
-     "id": "BID_137_EvilCowboy",
-     "name": "Shackled Stone",
-     "type": "backpack",
-     "rarity": "Legendary",
-     "series": null,
-     "set": "Western Wilds",
-     "appearances": 3
     }
    ]
   },
@@ -3900,6 +3905,19 @@
    ]
   },
   {
+   "id": "v2:/658b050583796ba0eec2122023e86d7c9169e930ceb594d5354b731b514f7990",
+   "name": "The Incredibile",
+   "kind": "bundle",
+   "price": 1800,
+   "regular": 1800,
+   "inDate": "2026-12-08",
+   "outDate": "2026-12-11",
+   "section": "The Incredibles",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e03e80127a3496f2/renderimage_0.png",
+   "gap": null,
+   "items": []
+  },
+  {
    "id": "v2:/ffa58f604cca1b71428430db2799d2df10c323ccedc60fcb589059348e32165e",
    "name": "Mrs. Incredible",
    "kind": "outfit",
@@ -3932,19 +3950,6 @@
    ]
   },
   {
-   "id": "v2:/658b050583796ba0eec2122023e86d7c9169e930ceb594d5354b731b514f7990",
-   "name": "The Incredibile",
-   "kind": "bundle",
-   "price": 1800,
-   "regular": 1800,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-11",
-   "section": "The Incredibles",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e03e80127a3496f2/renderimage_0.png",
-   "gap": null,
-   "items": []
-  },
-  {
    "id": "v2:/0bd0969951a28d15362a320b6300a6a877b7c3e96dcf189c41b89626993c914d",
    "name": "Care Package",
    "kind": "backpack",
@@ -3968,65 +3973,6 @@
    ]
   },
   {
-   "id": "v2:/c8c5fc3ea810a139d1e45211a54e2ae455ed1252138ccc8263db50fd33717a84",
-   "name": "Lucien West Bundle",
-   "kind": "bundle",
-   "price": 1700,
-   "regular": 2300,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c0901943d4ec3e69/renderimage_0.png",
-   "gap": 14,
-   "items": [
-    {
-     "id": "Character_Sparrow",
-     "name": "Lucien West",
-     "type": "outfit",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 7
-    },
-    {
-     "id": "Backpack_Sparrow",
-     "name": "Lil Louie",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 5
-    },
-    {
-     "id": "Pickaxe_Sparrow",
-     "name": "Westward Star",
-     "type": "pickaxe",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 3
-    },
-    {
-     "id": "Wrap_Sparrow",
-     "name": "High Stakes Protector",
-     "type": "wrap",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 4
-    },
-    {
-     "id": "LoadingScreen_Sparrow",
-     "name": "High Stakes Club Reunited",
-     "type": "loadingscreen",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 1
-    }
-   ]
-  },
-  {
    "id": "v2:/4d251001452a11f6e8f9911a7fdbf6a21f751be82fb77b286854c8006ded0fe1",
    "name": "Redline",
    "kind": "bundle",
@@ -4038,29 +3984,6 @@
    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d27c4c6a8fa48fe1/renderimage_0.png",
    "gap": null,
    "items": []
-  },
-  {
-   "id": "v2:/22485faf3c067899f183694b35b7cd235b6aa7132202d1de32c281b02b32c44c",
-   "name": "Hot Dawgs",
-   "kind": "kicks",
-   "price": 600,
-   "regular": 600,
-   "inDate": "2026-12-09",
-   "outDate": "2026-12-11",
-   "section": "Jivi's Locker ",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f7d0cb411770275e/renderimage_0.png",
-   "gap": 19,
-   "items": [
-    {
-     "id": "Shoes_BarkBanquet",
-     "name": "Hot Dawgs",
-     "type": "shoe",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": null,
-     "appearances": 3
-    }
-   ]
   },
   {
    "id": "v2:/de63eeb9a43b0409a6b220ab6192e337fcebda51a395fccc819fbd80442b1b6d",
@@ -4084,6 +4007,52 @@
    ]
   },
   {
+   "id": "v2:/22485faf3c067899f183694b35b7cd235b6aa7132202d1de32c281b02b32c44c",
+   "name": "Hot Dawgs",
+   "kind": "kicks",
+   "price": 600,
+   "regular": 600,
+   "inDate": "2026-12-09",
+   "outDate": "2026-12-11",
+   "section": "Jivi's Locker ",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f7d0cb411770275e/renderimage_0.png",
+   "gap": 19,
+   "items": [
+    {
+     "id": "Shoes_BarkBanquet",
+     "name": "Hot Dawgs",
+     "type": "shoe",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": null,
+     "appearances": 5
+    }
+   ]
+  },
+  {
+   "id": "v2:/bfce21a270fb583628b9c96029ee2eee6e33ea8319e6e34e53232295e568122d",
+   "name": "Snowcarver",
+   "kind": "outfit",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/de11dd9418eb923e/renderimage_0.png",
+   "gap": 346,
+   "items": [
+    {
+     "id": "Character_MetroPunk",
+     "name": "Snowcarver",
+     "type": "outfit",
+     "rarity": "Epic",
+     "series": null,
+     "set": "Winter Warrior",
+     "appearances": 2
+    }
+   ]
+  },
+  {
    "id": "v2:/a1b247d5372325b6147f31d990a0820d914425254bfc12c34ff9d0fdc75e7acb",
    "name": "Night King's Falx",
    "kind": "pickaxe",
@@ -4102,7 +4071,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Backpack_FamilyPoll",
@@ -4111,30 +4080,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
-    }
-   ]
-  },
-  {
-   "id": "v2:/ea42a4cb73381680bc313c819bd98b677c86a5a43c1cc1ab4d6de4eaceb40ceb",
-   "name": "Agent Blanc",
-   "kind": "outfit",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-10",
-   "section": "Infinite",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8abc850d37063f50/renderimage_0.png",
-   "gap": 24,
-   "items": [
-    {
-     "id": "Character_ArcticBreeze",
-     "name": "Agent Blanc",
-     "type": "outfit",
-     "rarity": "Epic",
-     "series": null,
-     "set": null,
-     "appearances": 7
+     "appearances": 10
     }
    ]
   },
@@ -4171,6 +4117,29 @@
    ]
   },
   {
+   "id": "v2:/ea42a4cb73381680bc313c819bd98b677c86a5a43c1cc1ab4d6de4eaceb40ceb",
+   "name": "Agent Blanc",
+   "kind": "outfit",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-06",
+   "outDate": "2026-12-10",
+   "section": "Infinite",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8abc850d37063f50/renderimage_0.png",
+   "gap": 24,
+   "items": [
+    {
+     "id": "Character_ArcticBreeze",
+     "name": "Agent Blanc",
+     "type": "outfit",
+     "rarity": "Epic",
+     "series": null,
+     "set": null,
+     "appearances": 7
+    }
+   ]
+  },
+  {
    "id": "v2:/55d3b777269db0a97e9512cd28647646b8ab844e22bd4059256333fbc4bfa620",
    "name": "Me Rehúso",
    "kind": "emote",
@@ -4189,7 +4158,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": null,
-     "appearances": 0
+     "appearances": 1
     }
    ]
   },
@@ -4238,6 +4207,29 @@
    ]
   },
   {
+   "id": "v2:/19f917804bda8c56de7b8f7727e83c749d740f8ba3143ccf74b0d89a00e8e9f8",
+   "name": "Fire Hazard",
+   "kind": "backpack",
+   "price": 600,
+   "regular": 600,
+   "inDate": "2026-12-09",
+   "outDate": "2026-12-12",
+   "section": "Kai Cenat",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2d73601f451105b9/renderimage_0.png",
+   "gap": 96,
+   "items": [
+    {
+     "id": "Backpack_EssayViewPier",
+     "name": "Fire Hazard",
+     "type": "backpack",
+     "rarity": "Icon Series",
+     "series": "Icon Series",
+     "set": "Kai Cenat",
+     "appearances": 10
+    }
+   ]
+  },
+  {
    "id": "v2:/ba4ea9ac456811298f1b682a776f4adcbdf0ff83fdb3c6d1976bdd3344211161",
    "name": "The Unforgiven",
    "kind": "jamtrack",
@@ -4259,46 +4251,25 @@
    ]
   },
   {
-   "id": "v2:/19f917804bda8c56de7b8f7727e83c749d740f8ba3143ccf74b0d89a00e8e9f8",
-   "name": "Fire Hazard",
-   "kind": "backpack",
-   "price": 600,
-   "regular": 600,
-   "inDate": "2026-12-09",
+   "id": "v2:/c25216c860b6efdd843b36a9edc5348f073c34ef97dac06a95f452fd9eefe7a0",
+   "name": "Siege Axe",
+   "kind": "pickaxe",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-08",
    "outDate": "2026-12-12",
-   "section": "Kai Cenat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2d73601f451105b9/renderimage_0.png",
-   "gap": 96,
+   "section": "Locker Heat",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/10df690c4c6a8521/renderimage_0.png",
+   "gap": "unseen",
    "items": [
     {
-     "id": "Backpack_EssayViewPier",
-     "name": "Fire Hazard",
-     "type": "backpack",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "Kai Cenat",
-     "appearances": 8
-    }
-   ]
-  },
-  {
-   "id": "v2:/be598bb3c6aa7380cabef9f2c1d2bb17b8976fd9db2d571d97ade81ee12a1eb1",
-   "name": "The Way I Are",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/5722b472c905edc5.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_508",
-     "name": "The Way I Are",
-     "type": "jamtrack",
+     "id": "Pickaxe_RankedPhantom",
+     "name": "Siege Axe",
+     "type": "pickaxe",
+     "rarity": "Rare",
      "series": null,
-     "set": "Timbaland ft. Keri Hilson & D.O.E."
+     "set": "Brutal Defender",
+     "appearances": 2
     }
    ]
   },
@@ -4335,25 +4306,23 @@
    ]
   },
   {
-   "id": "v2:/c25216c860b6efdd843b36a9edc5348f073c34ef97dac06a95f452fd9eefe7a0",
-   "name": "Siege Axe",
-   "kind": "pickaxe",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-12",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/10df690c4c6a8521/renderimage_0.png",
-   "gap": "unseen",
+   "id": "v2:/be598bb3c6aa7380cabef9f2c1d2bb17b8976fd9db2d571d97ade81ee12a1eb1",
+   "name": "The Way I Are",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/5722b472c905edc5.jpg",
+   "gap": null,
    "items": [
     {
-     "id": "Pickaxe_RankedPhantom",
-     "name": "Siege Axe",
-     "type": "pickaxe",
-     "rarity": "Rare",
+     "id": "sid_placeholder_508",
+     "name": "The Way I Are",
+     "type": "jamtrack",
      "series": null,
-     "set": "Brutal Defender",
-     "appearances": 2
+     "set": "Timbaland ft. Keri Hilson & D.O.E."
     }
    ]
   },
@@ -4400,27 +4369,6 @@
    ]
   },
   {
-   "id": "v2:/696811284e74ffa61c9c9250b75046299fa3510fb1793a1c94ea7a6b9d044350",
-   "name": "Give Me Everything",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/b7b816cd06f8864a.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_249",
-     "name": "Give Me Everything",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Pitbull ft. Ne-Yo, Afrojack & Nayer"
-    }
-   ]
-  },
-  {
    "id": "v2:/b0469d7d4bbe15ccea18e1a4b0d79b3c33c6286a8cc36a19e7e8165311f05fb0",
    "name": "Triumph",
    "kind": "glider",
@@ -4440,6 +4388,27 @@
      "series": null,
      "set": "Venture",
      "appearances": 6
+    }
+   ]
+  },
+  {
+   "id": "v2:/696811284e74ffa61c9c9250b75046299fa3510fb1793a1c94ea7a6b9d044350",
+   "name": "Give Me Everything",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/b7b816cd06f8864a.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_249",
+     "name": "Give Me Everything",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Pitbull ft. Ne-Yo, Afrojack & Nayer"
     }
    ]
   },
@@ -4580,7 +4549,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Snow & Storm",
-     "appearances": 5
+     "appearances": 7
     }
    ]
   },
@@ -4623,6 +4592,56 @@
      "type": "jamtrack",
      "series": null,
      "set": "Mac Miller, Empire of the Sun"
+    }
+   ]
+  },
+  {
+   "id": "v2:/e0531bf56e4a16a6582620f811a81abd541b91d582b41d7cbf0db65a572be3d8",
+   "name": "PRINCESS FELICITY BUNDLE",
+   "kind": "bundle",
+   "price": 1800,
+   "regular": 2500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-11",
+   "section": "Locker Heat",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c4415aee7c747ab7/renderimage_0.png",
+   "gap": 20,
+   "items": [
+    {
+     "id": "CID_872_Athena_Commando_F_TeriyakiFishPrincess",
+     "name": "Princess Felicity Fish",
+     "type": "outfit",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 4
+    },
+    {
+     "id": "BID_620_TeriyakiFishPrincess",
+     "name": "Flutterfish",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 2
+    },
+    {
+     "id": "Pickaxe_ID_472_TeriyakiFishPrincessFemale",
+     "name": "Water Wand",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 0
+    },
+    {
+     "id": "Wrap_347_TeriyakiFishPrincess",
+     "name": "Aqua Royal",
+     "type": "wrap",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 0
     }
    ]
   },
@@ -4754,6 +4773,38 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "NIKE Shoes",
+     "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/8d7f86051c6c0af6d1b83b81dd1e0df45c7d3bdedc2fc1bd786dfada28ac8180",
+   "name": "Sanguine",
+   "kind": "pickaxe",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/02db3b12a54793d3/renderimage_0.png",
+   "gap": 35,
+   "items": [
+    {
+     "id": "Pickaxe_SubtleSilly",
+     "name": "Sanguine",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Phantom Blade Zero",
+     "appearances": 2
+    },
+    {
+     "id": "Backpack_SubtleSilly",
+     "name": "Sanguine",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Phantom Blade Zero",
      "appearances": 2
     }
    ]
@@ -4972,6 +5023,29 @@
    ]
   },
   {
+   "id": "v2:/e7bea8be6d1c138f35ef09f28fdeeae3e6a95b71f60aa5d35b34478e212bf3ab",
+   "name": "Hiroshi Jackson",
+   "kind": "outfit",
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6c5440268c0ee15e/renderimage_0.png",
+   "gap": 79,
+   "items": [
+    {
+     "id": "Character_BentCarpet",
+     "name": "Hiroshi Jackson",
+     "type": "outfit",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Screamer",
+     "appearances": 1
+    }
+   ]
+  },
+  {
    "id": "v2:/b2e01c6cca5253b6972fa295c58296d53d93bc9d9c0c214d292bc0d756ff4bd1",
    "name": "SexyBack",
    "kind": "jamtrack",
@@ -5037,38 +5111,6 @@
    ]
   },
   {
-   "id": "v2:/0c5a57836b59a83c45f7bec091f9776d3732439553031a6f463a83be0c759697",
-   "name": "Lucien West",
-   "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8d0cacca810e71a5/renderimage_0.png",
-   "gap": 14,
-   "items": [
-    {
-     "id": "Character_Sparrow",
-     "name": "Lucien West",
-     "type": "outfit",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 7
-    },
-    {
-     "id": "Backpack_Sparrow",
-     "name": "Lil Louie",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 5
-    }
-   ]
-  },
-  {
    "id": "v2:/9d1e03c79c69f7f4208151e196062c01831406400db65e0ee957e999a2099028",
    "name": "Spiked Shell",
    "kind": "backpack",
@@ -5109,6 +5151,29 @@
      "type": "jamtrack",
      "series": null,
      "set": "DragonForce"
+    }
+   ]
+  },
+  {
+   "id": "v2:/2bdfa011b8cddac56775782d29bb9b4ce96877ace316f685ba2fab0177440b9c",
+   "name": "Halo Ring",
+   "kind": "emote",
+   "price": 400,
+   "regular": 400,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Master Chief",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/03be807c31806d57/renderimage_0.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "EID_ClaimReflect_Barn",
+     "name": "Halo Ring",
+     "type": "emote",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Spartan Operations",
+     "appearances": 3
     }
    ]
   },
@@ -5173,7 +5238,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Memento Mori",
-     "appearances": 3
+     "appearances": 5
     }
    ]
   },
@@ -5209,7 +5274,7 @@
    "inDate": "2026-12-09",
    "outDate": "2026-12-11",
    "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_lunargum/featured.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a10912ac26ae47f6/renderimage_0.png",
    "gap": 206,
    "items": [
     {
@@ -5219,7 +5284,30 @@
      "rarity": "Rare",
      "series": null,
      "set": "Snow & Storm",
-     "appearances": 1
+     "appearances": 3
+    }
+   ]
+  },
+  {
+   "id": "v2:/6c7a58870750b53b1d786ca80f45a28932fce091b3fb752e632d5f8dcd4b43e1",
+   "name": "Peko Rap",
+   "kind": "emote",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-07",
+   "outDate": "2026-12-20",
+   "section": "Hololive",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bdc0d0f74ff6bf3b/renderimage_0.png",
+   "gap": "unseen",
+   "items": [
+    {
+     "id": "EID_DryerPawn",
+     "name": "Peko Rap",
+     "type": "emote",
+     "rarity": "Icon Series",
+     "series": "Icon Series",
+     "set": "Usada Pekora",
+     "appearances": 2
     }
    ]
   },
@@ -5262,29 +5350,6 @@
      "type": "jamtrack",
      "series": null,
      "set": "Usada Pekora"
-    }
-   ]
-  },
-  {
-   "id": "v2:/6c7a58870750b53b1d786ca80f45a28932fce091b3fb752e632d5f8dcd4b43e1",
-   "name": "Peko Rap",
-   "kind": "emote",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-20",
-   "section": "Hololive",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bdc0d0f74ff6bf3b/renderimage_0.png",
-   "gap": "unseen",
-   "items": [
-    {
-     "id": "EID_DryerPawn",
-     "name": "Peko Rap",
-     "type": "emote",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "Usada Pekora",
-     "appearances": 2
     }
    ]
   },
@@ -5360,7 +5425,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Undercover Summer",
-     "appearances": 6
+     "appearances": 8
     }
    ]
   },
@@ -5382,29 +5447,6 @@
      "type": "jamtrack",
      "series": null,
      "set": "YOASOBI"
-    }
-   ]
-  },
-  {
-   "id": "v2:/2b03290010d6bcb073b2741d8cc5b0258dc9a0241298d8f0bd0b7e969111d396",
-   "name": "FUTW",
-   "kind": "emote",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-09",
-   "section": "LISA",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5b6b7541d5733f8f/renderimage_0.png",
-   "gap": 67,
-   "items": [
-    {
-     "id": "EID_ChimeCurlCorn",
-     "name": "FUTW",
-     "type": "emote",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 6
     }
    ]
   },
@@ -5440,30 +5482,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": null,
-     "appearances": 4
-    }
-   ]
-  },
-  {
-   "id": "v2:/e3db40939ad8d7dd98d46375b563ec16a8daa97a519a05554cef4d96e9d26aa0",
-   "name": "Side Stride",
-   "kind": "emote",
-   "price": 200,
-   "regular": 200,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e713ea5e0ffd98b6/renderimage_0.png",
-   "gap": 355,
-   "items": [
-    {
-     "id": "EID_Bass_SideKicks",
-     "name": "Side Stride",
-     "type": "emote",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": null,
-     "appearances": 4
+     "appearances": 6
     }
    ]
   },
@@ -5486,7 +5505,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     }
    ]
   },
@@ -5553,7 +5572,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Shoes_BalletChockOstrich",
@@ -5562,7 +5581,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Jordan Shoes",
-     "appearances": 10
+     "appearances": 13
     }
    ]
   },
@@ -5620,6 +5639,27 @@
    ]
   },
   {
+   "id": "v2:/0d7a5e94fcc9adcce3b8d5910ca381b8ec25de1153e029a2a8f75007eea507e3",
+   "name": "Blinding Lights",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/d543cc293b4b49f3.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_93",
+     "name": "Blinding Lights",
+     "type": "jamtrack",
+     "series": null,
+     "set": "The Weeknd"
+    }
+   ]
+  },
+  {
    "id": "v2:/c8661745df94c3760cf7b956803cd2e5965f6f534837b8c2bf399ac3a4b7bbf6",
    "name": "Great White Sword",
    "kind": "pickaxe",
@@ -5639,27 +5679,6 @@
      "series": "Icon Series",
      "set": "Shirakami Fubuki",
      "appearances": 2
-    }
-   ]
-  },
-  {
-   "id": "v2:/0d7a5e94fcc9adcce3b8d5910ca381b8ec25de1153e029a2a8f75007eea507e3",
-   "name": "Blinding Lights",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/d543cc293b4b49f3.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_93",
-     "name": "Blinding Lights",
-     "type": "jamtrack",
-     "series": null,
-     "set": "The Weeknd"
     }
    ]
   },
@@ -5710,6 +5729,29 @@
    ]
   },
   {
+   "id": "v2:/4af2bdda6dda8bf4d70def754e24d0caa0b382160054074e5b82ab8fc04b4f34",
+   "name": "Aqua Royal",
+   "kind": "wrap",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-11",
+   "section": "Locker Heat",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ed81af560deb5b55/renderimage_0.png",
+   "gap": "unseen",
+   "items": [
+    {
+     "id": "Wrap_347_TeriyakiFishPrincess",
+     "name": "Aqua Royal",
+     "type": "wrap",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 0
+    }
+   ]
+  },
+  {
    "id": "v2:/7c1056e26fe6ab815830d0c004013cafc0936636bc40230c8e87731fec993e4e",
    "name": "Night King",
    "kind": "bundle",
@@ -5728,7 +5770,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "Pickaxe_FamilyPoll",
@@ -5737,7 +5779,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Backpack_FamilyPoll",
@@ -5746,7 +5788,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     }
    ]
   },
@@ -5846,6 +5888,29 @@
    ]
   },
   {
+   "id": "v2:/159d63c126f05981e5a19fd46cbda976b5db5119093ebe74b1caa51b01202b70",
+   "name": "Arctic Cutter",
+   "kind": "pickaxe",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f5d3a4ae3ebde286/renderimage_0.png",
+   "gap": 577,
+   "items": [
+    {
+     "id": "Pickaxe_MetroPunk",
+     "name": "Arctic Cutter",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Winter Warrior",
+     "appearances": 1
+    }
+   ]
+  },
+  {
    "id": "v2:/cd96c7736e81214ac40f1e7faef5d5b4b754be7061d56b064ec261249992d20c",
    "name": "I'll Believe in Anything",
    "kind": "jamtrack",
@@ -5913,34 +5978,46 @@
    ]
   },
   {
-   "id": "v2:/812bf46e15c0a7cedd87f398d0ed55046dec93b9a1c3307b0cbab820834af1a5",
-   "name": "Arctica",
+   "id": "v2:/cdf43278597421a086cdd2248bbeb6a6b978e365178c55b2ffb3262bb27afc87",
+   "name": "Excalibur",
    "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/62a9348e89c1d158/renderimage_0.png",
-   "gap": 198,
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b5168a07bc99a813/renderimage_0.png",
+   "gap": 93,
    "items": [
     {
-     "id": "CID_648_Athena_Commando_F_MsAlpine",
-     "name": "Arctica",
+     "id": "Character_ToffeeMood",
+     "name": "Excalibur",
      "type": "outfit",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Polar Ace",
-     "appearances": 7
-    },
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Warframe",
+     "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/8560a596c58bb6151c9a07344b414215850de6c916ffe0dd1050ef402740846c",
+   "name": "I'm So ATL",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/5fd87f8af8748490.jpg",
+   "gap": null,
+   "items": [
     {
-     "id": "BID_440_MsAlpine",
-     "name": "Modern Summit",
-     "type": "backpack",
-     "rarity": "Rare",
+     "id": "sid_placeholder_789",
+     "name": "I'm So ATL",
+     "type": "jamtrack",
      "series": null,
-     "set": "Polar Ace",
-     "appearances": 5
+     "set": "Bankroll Ni"
     }
    ]
   },
@@ -5963,28 +6040,7 @@
      "rarity": "Epic",
      "series": null,
      "set": null,
-     "appearances": 5
-    }
-   ]
-  },
-  {
-   "id": "v2:/8560a596c58bb6151c9a07344b414215850de6c916ffe0dd1050ef402740846c",
-   "name": "I'm So ATL",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/5fd87f8af8748490.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_789",
-     "name": "I'm So ATL",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Bankroll Ni"
+     "appearances": 7
     }
    ]
   },
@@ -6076,6 +6132,47 @@
    ]
   },
   {
+   "id": "v2:/34bb226eb07fd44ead1286b1cb701de3aa16b50d9be73fe480ee666a809793f7",
+   "name": "Snowcarver Bundle",
+   "kind": "bundle",
+   "price": 1100,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/93ae0816cc6e8c54/renderimage_0.png",
+   "gap": 346,
+   "items": [
+    {
+     "id": "Character_MetroPunk",
+     "name": "Snowcarver",
+     "type": "outfit",
+     "rarity": "Epic",
+     "series": null,
+     "set": "Winter Warrior",
+     "appearances": 2
+    },
+    {
+     "id": "Pickaxe_MetroPunk",
+     "name": "Arctic Cutter",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Winter Warrior",
+     "appearances": 1
+    },
+    {
+     "id": "Backpack_MetroPunk",
+     "name": "Arctic Hardcase",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Winter Warrior",
+     "appearances": 1
+    }
+   ]
+  },
+  {
    "id": "v2:/9fc07b90a6c2d0d091f33ac62920bc3aed588b15082752d3f7460134793e455d",
    "name": "Cartman's Frog",
    "kind": "backpack",
@@ -6095,29 +6192,6 @@
      "series": null,
      "set": "Gonna Have Myself A Time",
      "appearances": 7
-    }
-   ]
-  },
-  {
-   "id": "v2:/859d9be09695dc86e0ec452a4f82099c4dd0a054a8652f9f0ac2fe2279f7caf1",
-   "name": "Modern Summit",
-   "kind": "backpack",
-   "price": 300,
-   "regular": 300,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/bid_440_msalpine/featured.png",
-   "gap": 198,
-   "items": [
-    {
-     "id": "BID_440_MsAlpine",
-     "name": "Modern Summit",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Polar Ace",
-     "appearances": 5
     }
    ]
   },
@@ -6208,6 +6282,29 @@
    ]
   },
   {
+   "id": "v2:/2712047dc4e031394f78d763b2275b3929100b8a35e1af7c28e70e167c9ee8af",
+   "name": "Gravity Hammer",
+   "kind": "pickaxe",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Master Chief",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/98f7bb42996223fe/renderimage_0.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "Pickaxe_ID_510_JupiterMale_G035V",
+     "name": "Gravity Hammer",
+     "type": "pickaxe",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 6
+    }
+   ]
+  },
+  {
    "id": "v2:/d2baf9249f949a01d6e607b6cd7361b9a2ac0e03142df81cf1a629a59980418c",
    "name": "Red Shield",
    "kind": "backpack",
@@ -6288,29 +6385,6 @@
    ]
   },
   {
-   "id": "v2:/a1ad37b7a59f57d8e49503ee1f27d20fd00db48a3bc553a39286e6c257a89aa0",
-   "name": "Chew Toy",
-   "kind": "pickaxe",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Rizart's Locker",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2f7a6185d26db8f9/renderimage_0.png",
-   "gap": 201,
-   "items": [
-    {
-     "id": "Pickaxe_ID_215_Pug",
-     "name": "Chew Toy",
-     "type": "pickaxe",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Grumble Gang",
-     "appearances": 8
-    }
-   ]
-  },
-  {
    "id": "v2:/c32b13f3799f59e6b00b0a51e34fb9475411dac864799e4f4a4cf26289f1df10",
    "name": "VENTURE BUNDLE",
    "kind": "bundle",
@@ -6379,29 +6453,6 @@
    ]
   },
   {
-   "id": "v2:/7ce6fe18be1d5f0cc5afa541a19ae99e0b9125fca9159c49b71b6ee787925e99",
-   "name": "Sypher's Strut",
-   "kind": "emote",
-   "price": 300,
-   "regular": 300,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-10",
-   "section": "SypherPK",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a1f17751827d1a74/renderimage_0.png",
-   "gap": 95,
-   "items": [
-    {
-     "id": "EID_Headset",
-     "name": "Sypher's Strut",
-     "type": "emote",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "SypherPK",
-     "appearances": 11
-    }
-   ]
-  },
-  {
    "id": "v2:/4be59c5f9ceab57540e0dad942aa920a747575967898879881a19ea62e7f7efb",
    "name": "OIIA OIIA (Spinning Cat)",
    "kind": "jamtrack",
@@ -6423,25 +6474,25 @@
    ]
   },
   {
-   "id": "v2:/d33d12d9177a37c0abb98427dc39b2e23fe390817a02ad60a39421e8dee629c4",
-   "name": "Dark Shard",
-   "kind": "pickaxe",
-   "price": 1200,
-   "regular": 1200,
+   "id": "v2:/7ce6fe18be1d5f0cc5afa541a19ae99e0b9125fca9159c49b71b6ee787925e99",
+   "name": "Sypher's Strut",
+   "kind": "emote",
+   "price": 300,
+   "regular": 300,
    "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6ff887fc2de82943/renderimage_0.png",
-   "gap": 230,
+   "outDate": "2026-12-10",
+   "section": "SypherPK",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a1f17751827d1a74/renderimage_0.png",
+   "gap": 95,
    "items": [
     {
-     "id": "Pickaxe_ID_115_EvilCowboy",
-     "name": "Dark Shard",
-     "type": "pickaxe",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Western Wilds",
-     "appearances": 4
+     "id": "EID_Headset",
+     "name": "Sypher's Strut",
+     "type": "emote",
+     "rarity": "Icon Series",
+     "series": "Icon Series",
+     "set": "SypherPK",
+     "appearances": 11
     }
    ]
   },
@@ -6513,27 +6564,6 @@
    ]
   },
   {
-   "id": "v2:/08c8b77fb6690dfcd4921327b4264fdbbb1cf306ca6f6b227d3529c1a3ab8c26",
-   "name": "Just Dance",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/cae52be0b08263c6.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_80",
-     "name": "Just Dance",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Lady Gaga ft. Colby O'Donis"
-    }
-   ]
-  },
-  {
    "id": "v2:/a2575e3c3c0ef63d630f1dc580414ca6512bd102e896720a1c3df33739414838",
    "name": "Kyle's Cardboard Sword",
    "kind": "pickaxe",
@@ -6553,6 +6583,27 @@
      "series": null,
      "set": "Gonna Have Myself A Time",
      "appearances": 5
+    }
+   ]
+  },
+  {
+   "id": "v2:/08c8b77fb6690dfcd4921327b4264fdbbb1cf306ca6f6b227d3529c1a3ab8c26",
+   "name": "Just Dance",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/cae52be0b08263c6.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_80",
+     "name": "Just Dance",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Lady Gaga ft. Colby O'Donis"
     }
    ]
   },
@@ -6598,7 +6649,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Pingwin's Last Resort",
-     "appearances": 4
+     "appearances": 6
     },
     {
      "id": "Backpack_FlakeSlide",
@@ -6607,7 +6658,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Pingwin's Last Resort",
-     "appearances": 4
+     "appearances": 6
     },
     {
      "id": "Pickaxe_FlakeSlide",
@@ -6616,7 +6667,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Pingwin's Last Resort",
-     "appearances": 4
+     "appearances": 6
     },
     {
      "id": "Wrap_FlakeSlide",
@@ -6625,28 +6676,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Pingwin's Last Resort",
-     "appearances": 3
-    }
-   ]
-  },
-  {
-   "id": "v2:/b2a669b66f209034a02c1a1a656fa075bb412f03a7818c1ab70b95a6bed7d993",
-   "name": "Say! Fanfare! (ファンファーレ!/白上フブキ [オリジナル曲])",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-20",
-   "section": "Hololive",
-   "image": "https://cdn.fortnite-api.com/tracks/85d2b30e659b1681.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_889",
-     "name": "Say! Fanfare! (ファンファーレ!/白上フブキ [オリジナル曲])",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Shirakami Fubuki"
+     "appearances": 5
     }
    ]
   },
@@ -6670,6 +6700,27 @@
      "series": "Icon Series",
      "set": "Lil Uzi Vert",
      "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/b2a669b66f209034a02c1a1a656fa075bb412f03a7818c1ab70b95a6bed7d993",
+   "name": "Say! Fanfare! (ファンファーレ!/白上フブキ [オリジナル曲])",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-07",
+   "outDate": "2026-12-20",
+   "section": "Hololive",
+   "image": "https://cdn.fortnite-api.com/tracks/85d2b30e659b1681.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_889",
+     "name": "Say! Fanfare! (ファンファーレ!/白上フブキ [オリジナル曲])",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Shirakami Fubuki"
     }
    ]
   },
@@ -6783,7 +6834,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": null,
-     "appearances": 5
+     "appearances": 6
     }
    ]
   },
@@ -6827,7 +6878,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Snow & Storm",
-     "appearances": 2
+     "appearances": 4
     }
    ]
   },
@@ -6850,7 +6901,7 @@
      "rarity": "Frozen Series",
      "series": "Frozen Series",
      "set": "Frozen Legends",
-     "appearances": 0
+     "appearances": 2
     }
    ]
   },
@@ -6899,6 +6950,29 @@
    ]
   },
   {
+   "id": "v2:/ba8315d99873e892580764ff3b702546cbb3f348569260e3d6ddfd2bf705b7b2",
+   "name": "The Knight",
+   "kind": "sidekick",
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Hollow Knight ",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f080afaa1b897853/renderimage_0.png",
+   "gap": 57,
+   "items": [
+    {
+     "id": "Companion_PinkySight",
+     "name": "The Knight",
+     "type": "sidekick",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Hollow Knight",
+     "appearances": 2
+    }
+   ]
+  },
+  {
    "id": "v2:/c412f35e805047ffcb955aec492bf0849008d967015cbf0c249d7c990defe2bd",
    "name": "Stan Marsh",
    "kind": "bundle",
@@ -6927,29 +7001,6 @@
      "series": null,
      "set": "Gonna Have Myself A Time",
      "appearances": 7
-    }
-   ]
-  },
-  {
-   "id": "v2:/780211c96fdf4e433c3815317af8ba0d65fea79d910ac372e9ff2ee4e72e37e9",
-   "name": "Fishicles",
-   "kind": "pickaxe",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2c97d8cf4e9f8c87/renderimage_0.png",
-   "gap": 280,
-   "items": [
-    {
-     "id": "Pickaxe_ID_335_TacticalBearMale1H",
-     "name": "Fishicles",
-     "type": "pickaxe",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Bear Brigade",
-     "appearances": 2
     }
    ]
   },
@@ -7082,6 +7133,47 @@
    ]
   },
   {
+   "id": "v2:/af49f8afce9f16385443beeec170d9ed70eac8db8f574f40ee8a7470763b5351",
+   "name": "Soul",
+   "kind": "outfit",
+   "price": 1600,
+   "regular": 1600,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5259eb5824a7ff2a/renderimage_0.png",
+   "gap": 35,
+   "items": [
+    {
+     "id": "Character_SubtleSilly",
+     "name": "Soul",
+     "type": "outfit",
+     "rarity": "Epic",
+     "series": null,
+     "set": "Phantom Blade Zero",
+     "appearances": 1
+    },
+    {
+     "id": "Pickaxe_SubtleSilly",
+     "name": "Sanguine",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Phantom Blade Zero",
+     "appearances": 2
+    },
+    {
+     "id": "Backpack_SubtleSilly",
+     "name": "Sanguine",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Phantom Blade Zero",
+     "appearances": 2
+    }
+   ]
+  },
+  {
    "id": "v2:/9966bc340528cac9419c9f8198ccc933d4babc11ab2ffa4239aa03c5edf8438b",
    "name": "No Scrubs",
    "kind": "jamtrack",
@@ -7103,25 +7195,25 @@
    ]
   },
   {
-   "id": "v2:/a748febd6fe2b529360c26945fa2605b953b89aac80319fe40c4ca8ab5a8c138",
-   "name": "Monika",
-   "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-11-28",
-   "outDate": "2026-12-09",
-   "section": "Doki Doki Literature Club! ",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6155f112bdef1f2a/renderimage_0.png",
-   "gap": "unseen",
+   "id": "v2:/4a6f0eff8743e11897749dd00c18457e7f474a512ff6b59432cc1bd85eece8f9",
+   "name": "Kliff's Sword",
+   "kind": "pickaxe",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/252d41ea635488da/renderimage_0.png",
+   "gap": 74,
    "items": [
     {
-     "id": "Character_PlayfulAero",
-     "name": "Monika",
-     "type": "outfit",
+     "id": "Pickaxe_SolveSolid",
+     "name": "Kliff's Sword",
+     "type": "pickaxe",
      "rarity": "Gaming Legends Series",
      "series": "Gaming Legends Series",
-     "set": "Doki Doki Literature Club!",
-     "appearances": 1
+     "set": "Kliff the Greymane",
+     "appearances": 4
     }
    ]
   },
@@ -7188,7 +7280,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     }
    ]
   },
@@ -7204,6 +7296,27 @@
    "image": null,
    "gap": null,
    "items": []
+  },
+  {
+   "id": "v2:/0c1d94932b461c04951366b3ead999ed16a8d825c1389cdf2b262121393537a5",
+   "name": "MONTERO (Call Me By Your Name)",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/adea29b0b3499fef.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_286",
+     "name": "MONTERO (Call Me By Your Name)",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Lil Nas X"
+    }
+   ]
   },
   {
    "id": "v2:/88d5ac4f9cc607f5e63e60def96802c7231c13320d059237ff3207aa21109b50",
@@ -7224,28 +7337,30 @@
      "rarity": "Rare",
      "series": null,
      "set": null,
-     "appearances": 9
+     "appearances": 11
     }
    ]
   },
   {
-   "id": "v2:/0c1d94932b461c04951366b3ead999ed16a8d825c1389cdf2b262121393537a5",
-   "name": "MONTERO (Call Me By Your Name)",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/adea29b0b3499fef.jpg",
-   "gap": null,
+   "id": "v2:/78120ea681d89e925c502ccf21899388a6c81c9837412e45ba42c482c81ce41c",
+   "name": "Perlica",
+   "kind": "outfit",
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/04f64976e70d1fe7/renderimage_0.png",
+   "gap": 34,
    "items": [
     {
-     "id": "sid_placeholder_286",
-     "name": "MONTERO (Call Me By Your Name)",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Lil Nas X"
+     "id": "Character_GraphShook",
+     "name": "Perlica",
+     "type": "outfit",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Arknights: Endfield",
+     "appearances": 3
     }
    ]
   },
@@ -7282,27 +7397,6 @@
    ]
   },
   {
-   "id": "v2:/26c7a24c10aa361757ed199527bebb7a99353b15b42e528d75808e4878126e01",
-   "name": "Espresso",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-04",
-   "outDate": "2026-12-10",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/3e0d7465fdb7170b.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_307",
-     "name": "Espresso",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Sabrina Carpenter"
-    }
-   ]
-  },
-  {
    "id": "v2:/8833880165daaa49e7dd712186506cfc2a209381fbebdba6ef0085476f14cce9",
    "name": "Shirakami Fubuki",
    "kind": "outfit",
@@ -7331,6 +7425,27 @@
      "series": "Icon Series",
      "set": "Shirakami Fubuki",
      "appearances": 3
+    }
+   ]
+  },
+  {
+   "id": "v2:/26c7a24c10aa361757ed199527bebb7a99353b15b42e528d75808e4878126e01",
+   "name": "Espresso",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-04",
+   "outDate": "2026-12-10",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/3e0d7465fdb7170b.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_307",
+     "name": "Espresso",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Sabrina Carpenter"
     }
    ]
   },
@@ -7406,7 +7521,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Converse Shoes",
-     "appearances": 3
+     "appearances": 4
     }
    ]
   },
@@ -7473,7 +7588,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Memento Mori",
-     "appearances": 3
+     "appearances": 5
     }
    ]
   },
@@ -7496,7 +7611,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     }
    ]
   },
@@ -7553,7 +7668,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "Backpack_CurbRestore",
@@ -7562,7 +7677,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Pickaxe_CurbRestore",
@@ -7571,7 +7686,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 4
+     "appearances": 6
     }
    ]
   },
@@ -7665,6 +7780,52 @@
    "items": []
   },
   {
+   "id": "v2:/f2a3120b9d25b44292256086c10bd7b9850bb7c30dea3cd0d2d3293b67b0360c",
+   "name": "You're a Guinner!",
+   "kind": "wrap",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-09",
+   "outDate": "2026-12-11",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/09ab5840bb9b7113/renderimage_0.png",
+   "gap": 147,
+   "items": [
+    {
+     "id": "Wrap_FlakeSlide",
+     "name": "You're a Guinner!",
+     "type": "wrap",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Pingwin's Last Resort",
+     "appearances": 5
+    }
+   ]
+  },
+  {
+   "id": "v2:/ab8ef3532b51ca463b48fa70fdd69b987859d2805915186faf3a2804a57eca48",
+   "name": "Pekora Cuties",
+   "kind": "kicks",
+   "price": 1000,
+   "regular": 1000,
+   "inDate": "2026-12-07",
+   "outDate": "2026-12-20",
+   "section": "Hololive",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/adeaf18788bece5e/renderimage_0.png",
+   "gap": "unseen",
+   "items": [
+    {
+     "id": "Shoes_DryerPawn",
+     "name": "Pekora Cuties",
+     "type": "shoe",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": "Usada Pekora",
+     "appearances": 2
+    }
+   ]
+  },
+  {
    "id": "v2:/272eac1e2e4d4b535307950953f572ee9271bea65da13315179494bb4d16ee6f",
    "name": "Eric Cartman",
    "kind": "bundle",
@@ -7697,52 +7858,6 @@
    ]
   },
   {
-   "id": "v2:/ab8ef3532b51ca463b48fa70fdd69b987859d2805915186faf3a2804a57eca48",
-   "name": "Pekora Cuties",
-   "kind": "kicks",
-   "price": 1000,
-   "regular": 1000,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-20",
-   "section": "Hololive",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/adeaf18788bece5e/renderimage_0.png",
-   "gap": "unseen",
-   "items": [
-    {
-     "id": "Shoes_DryerPawn",
-     "name": "Pekora Cuties",
-     "type": "shoe",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Usada Pekora",
-     "appearances": 2
-    }
-   ]
-  },
-  {
-   "id": "v2:/f2a3120b9d25b44292256086c10bd7b9850bb7c30dea3cd0d2d3293b67b0360c",
-   "name": "You're a Guinner!",
-   "kind": "wrap",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-09",
-   "outDate": "2026-12-11",
-   "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/09ab5840bb9b7113/renderimage_0.png",
-   "gap": 147,
-   "items": [
-    {
-     "id": "Wrap_FlakeSlide",
-     "name": "You're a Guinner!",
-     "type": "wrap",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Pingwin's Last Resort",
-     "appearances": 3
-    }
-   ]
-  },
-  {
    "id": "v2:/b5235344164cdd0c2fffc295a470b16cfa7f4cf45f16618dcd3690b30c56e7b6",
    "name": "AMP Zap",
    "kind": "pickaxe",
@@ -7761,80 +7876,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
-    }
-   ]
-  },
-  {
-   "id": "v2:/f9dfaabb79ffe87e5e9e1df99aacb3db6b811636d84f0d538fa8aad35b6d0c35",
-   "name": "Deadfire",
-   "kind": "outfit",
-   "price": 2000,
-   "regular": 2000,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9bfeb074e48999ff/renderimage_0.png",
-   "gap": 230,
-   "items": [
-    {
-     "id": "CID_250_Athena_Commando_M_EvilCowboy",
-     "name": "Deadfire",
-     "type": "outfit",
-     "rarity": "Legendary",
-     "series": null,
-     "set": "Western Wilds",
-     "appearances": 8
-    },
-    {
-     "id": "BID_137_EvilCowboy",
-     "name": "Shackled Stone",
-     "type": "backpack",
-     "rarity": "Legendary",
-     "series": null,
-     "set": "Western Wilds",
-     "appearances": 3
-    }
-   ]
-  },
-  {
-   "id": "v2:/1ab17a8dcbf2fbf8e946295654d5856bb1389e706e6161f50b9cb3fc1e61437c",
-   "name": "Froststorm Bomber Bundle",
-   "kind": "bundle",
-   "price": 1100,
-   "regular": 1500,
-   "inDate": "2026-12-09",
-   "outDate": "2026-12-11",
-   "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e3dd41c8da0a2303/renderimage_0.png",
-   "gap": 162,
-   "items": [
-    {
-     "id": "Character_LunarGum",
-     "name": "Froststorm Bomber",
-     "type": "outfit",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Snow & Storm",
-     "appearances": 5
-    },
-    {
-     "id": "Pickaxe_LunarGum",
-     "name": "Curling Broom Basher",
-     "type": "pickaxe",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Snow & Storm",
-     "appearances": 2
-    },
-    {
-     "id": "Backpack_LunarGum",
-     "name": "Shot Rock Tote",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Snow & Storm",
-     "appearances": 1
+     "appearances": 10
     }
    ]
   },
@@ -7860,80 +7902,75 @@
    ]
   },
   {
-   "id": "v2:/5a5a1b8713219c2516531d872a40aa2cd87ae7bd6d47ab5231b22f050f638dfb",
-   "name": "Louis Plushie",
-   "kind": "backpack",
-   "price": 400,
-   "regular": 400,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-09",
-   "section": "LISA",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ba9e3df7e15cc94e/renderimage_0.png",
-   "gap": 67,
-   "items": [
-    {
-     "id": "Backpack_ChimeCurlCorn",
-     "name": "Louis Plushie",
-     "type": "backpack",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 9
-    }
-   ]
-  },
-  {
-   "id": "v2:/072c545f3b7239d5fb70faf128e8e4d0a4df38de4bf3982e18548fd1e412f6c3",
-   "name": "Fluttering Notes",
-   "kind": "backpack",
-   "price": 200,
-   "regular": 200,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_miragehike/featured.png",
-   "gap": 32,
-   "items": [
-    {
-     "id": "Backpack_MirageHike",
-     "name": "Fluttering Notes",
-     "type": "backpack",
-     "rarity": "Rare",
-     "series": null,
-     "set": "Ethereal Song",
-     "appearances": 15
-    }
-   ]
-  },
-  {
-   "id": "v2:/faf89272cf3b09529385c1184aef9301af80fa9255ff8a51c20257044f2124e3",
-   "name": "LISA",
+   "id": "v2:/1ab17a8dcbf2fbf8e946295654d5856bb1389e706e6161f50b9cb3fc1e61437c",
+   "name": "Froststorm Bomber Bundle",
    "kind": "bundle",
-   "price": 1500,
+   "price": 1100,
    "regular": 1500,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-09",
-   "section": "LISA",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8db7eb0a649d1fd3/renderimage_0.png",
-   "gap": 67,
+   "inDate": "2026-12-09",
+   "outDate": "2026-12-11",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e3dd41c8da0a2303/renderimage_0.png",
+   "gap": 162,
    "items": [
     {
-     "id": "Character_ChimeCurlCorn",
-     "name": "LISA",
+     "id": "Character_LunarGum",
+     "name": "Froststorm Bomber",
      "type": "outfit",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
+     "rarity": "Epic",
+     "series": null,
+     "set": "Snow & Storm",
      "appearances": 7
     },
     {
-     "id": "Backpack_ChimeCurlCorn",
-     "name": "Louis Plushie",
+     "id": "Pickaxe_LunarGum",
+     "name": "Curling Broom Basher",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Snow & Storm",
+     "appearances": 4
+    },
+    {
+     "id": "Backpack_LunarGum",
+     "name": "Shot Rock Tote",
      "type": "backpack",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 9
+     "rarity": "Rare",
+     "series": null,
+     "set": "Snow & Storm",
+     "appearances": 3
+    }
+   ]
+  },
+  {
+   "id": "v2:/cb170c14df3a23c5a57efaf7960ba52271d904e70ddf8ac8e3a60b6a7237a503",
+   "name": "Summitseeker Evie",
+   "kind": "outfit",
+   "price": 1200,
+   "regular": 1200,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-12",
+   "section": "Winter Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4708c7b178c21949/renderimage_0.png",
+   "gap": 26,
+   "items": [
+    {
+     "id": "Character_IceRetreat",
+     "name": "Summitseeker Evie",
+     "type": "outfit",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Summit's Idol",
+     "appearances": 10
+    },
+    {
+     "id": "Backpack_IceRetreat",
+     "name": "Crossrider",
+     "type": "backpack",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Summit's Idol",
+     "appearances": 8
     }
    ]
   },
@@ -7956,7 +7993,7 @@
      "rarity": "Frozen Series",
      "series": "Frozen Series",
      "set": "Frozen Legends",
-     "appearances": 0
+     "appearances": 2
     },
     {
      "id": "Pickaxe_ID_156_RavenQuillFrozen",
@@ -7965,7 +8002,7 @@
      "rarity": "Frozen Series",
      "series": "Frozen Series",
      "set": "Frozen Legends",
-     "appearances": 0
+     "appearances": 2
     },
     {
      "id": "Glider_ID_119_ReaperFrozen",
@@ -7974,7 +8011,7 @@
      "rarity": "Frozen Series",
      "series": "Frozen Series",
      "set": "Frozen Legends",
-     "appearances": 0
+     "appearances": 2
     }
    ]
   },
@@ -8019,6 +8056,29 @@
      "type": "jamtrack",
      "series": null,
      "set": "Drake"
+    }
+   ]
+  },
+  {
+   "id": "v2:/12aed46d93edede46a1043dbd68e4db25f5a9042f2d883724592e07c799662de",
+   "name": "Dylan Faden",
+   "kind": "outfit",
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1dc16acd13f16b51/renderimage_0.png",
+   "gap": 70,
+   "items": [
+    {
+     "id": "Character_NoonDoctor",
+     "name": "Dylan Faden",
+     "type": "outfit",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "CONTROL Resonant",
+     "appearances": 1
     }
    ]
   },
@@ -8145,34 +8205,52 @@
    ]
   },
   {
-   "id": "v2:/6b208972523f678a162890ca18666d9a1b66f92e071d75e3a42b88a22862285e",
-   "name": "LISA's Classic Mic",
-   "kind": "backpack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-09",
-   "section": "LISA",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c095d21a667a7250/renderimage_0.png",
-   "gap": 175,
+   "id": "v2:/e0fc1ea83fc93b05ffb1b85f9e49793882fcc4323d8d53068da4b507bfe81592",
+   "name": "Kliff's Sword & Shield Bundle",
+   "kind": "bundle",
+   "price": 600,
+   "regular": 800,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/83ccbef0aadd363e/renderimage_0.png",
+   "gap": 74,
    "items": [
     {
-     "id": "Backpack_ChimeCurlCorn_Mic",
-     "name": "LISA's Classic Mic",
-     "type": "backpack",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 5
+     "id": "Pickaxe_SolveSolid",
+     "name": "Kliff's Sword",
+     "type": "pickaxe",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Kliff the Greymane",
+     "appearances": 4
     },
     {
-     "id": "Pickaxe_ChimeCurlCorn_Mic",
-     "name": "LISA's Classic Mic",
-     "type": "pickaxe",
-     "rarity": "Icon Series",
-     "series": "Icon Series",
-     "set": "LISA",
-     "appearances": 5
+     "id": "Backpack_SolveSolid",
+     "name": "Kliff's Shield",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Kliff the Greymane",
+     "appearances": 4
+    },
+    {
+     "id": "Spray_SolveSolid",
+     "name": "Force Palm",
+     "type": "spray",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Kliff the Greymane",
+     "appearances": 2
+    },
+    {
+     "id": "Emoticon_SolveSolid",
+     "name": "Kliff's Focus",
+     "type": "emoji",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Kliff the Greymane",
+     "appearances": 2
     }
    ]
   },
@@ -8209,27 +8287,6 @@
    ]
   },
   {
-   "id": "v2:/6d26d409e990b36336fcec9fd5cd7a766e3655038a355b855f80477f24f7d973",
-   "name": "CONNECT:COMMUNE",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-11-15",
-   "outDate": "2026-12-14",
-   "section": "Hatsune Miku",
-   "image": "https://cdn.fortnite-api.com/tracks/b0a043a9cc2b61f9.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_991",
-     "name": "CONNECT:COMMUNE",
-     "type": "jamtrack",
-     "series": null,
-     "set": "FLAVOR FOLEY ft. Hatsune Miku"
-    }
-   ]
-  },
-  {
    "id": "v2:/db5b0f2b064612fca10f3256683c8b3100dbd4745dbfb8813054a374c8c22e55",
    "name": "Stan's Bus Stop Sign",
    "kind": "pickaxe",
@@ -8253,6 +8310,27 @@
    ]
   },
   {
+   "id": "v2:/6d26d409e990b36336fcec9fd5cd7a766e3655038a355b855f80477f24f7d973",
+   "name": "CONNECT:COMMUNE",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-11-15",
+   "outDate": "2026-12-14",
+   "section": "Hatsune Miku",
+   "image": "https://cdn.fortnite-api.com/tracks/b0a043a9cc2b61f9.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_991",
+     "name": "CONNECT:COMMUNE",
+     "type": "jamtrack",
+     "series": null,
+     "set": "FLAVOR FOLEY ft. Hatsune Miku"
+    }
+   ]
+  },
+  {
    "id": "v2:/e8e853e2d7cf55ad51e0fa7124e17cf7ffa9669575b1b9f3ac63adeb0484258b",
    "name": "Converse Chuck 70 'Day Of The Dead'",
    "kind": "kicks",
@@ -8271,7 +8349,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Converse Shoes",
-     "appearances": 1
+     "appearances": 2
     }
    ]
   },
@@ -8299,27 +8377,6 @@
    ]
   },
   {
-   "id": "v2:/a36c47240cbf18a41cf357fe92b0967b2970599c7dae80d3bb429f20392f8ae6",
-   "name": "Happier Than Ever - Edit",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/f60e3c74435dcb40.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_171",
-     "name": "Happier Than Ever - Edit",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Billie Eilish"
-    }
-   ]
-  },
-  {
    "id": "v2:/eecd71ee5b538d64658449a2f5545961c66e79002b4163c71d9f2c8ea4638caa",
    "name": "Dance Monkey",
    "kind": "emote",
@@ -8338,7 +8395,28 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": null,
-     "appearances": 4
+     "appearances": 5
+    }
+   ]
+  },
+  {
+   "id": "v2:/a36c47240cbf18a41cf357fe92b0967b2970599c7dae80d3bb429f20392f8ae6",
+   "name": "Happier Than Ever - Edit",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/f60e3c74435dcb40.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_171",
+     "name": "Happier Than Ever - Edit",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Billie Eilish"
     }
    ]
   },
@@ -8407,29 +8485,6 @@
      "series": "Icon Series",
      "set": "SypherPK",
      "appearances": 11
-    }
-   ]
-  },
-  {
-   "id": "v2:/b4b1397ed4ddca802715da6fde9ba78aff89bc9c0adf53e2b84a2ca0dca054cf",
-   "name": "Moon Punk Ione",
-   "kind": "outfit",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe0560d938307337/renderimage_0.png",
-   "gap": 22,
-   "items": [
-    {
-     "id": "Character_MeekCrow",
-     "name": "Moon Punk Ione",
-     "type": "outfit",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Moon Wolf",
-     "appearances": 7
     }
    ]
   },
@@ -8557,6 +8612,52 @@
    "items": []
   },
   {
+   "id": "v2:/a6a97f1711dd63623e2381f6665afd3db2566aa364e90f4771dd7c6b38013415",
+   "name": "Kliff",
+   "kind": "outfit",
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c746292e2e2184ce/renderimage_0.png",
+   "gap": 74,
+   "items": [
+    {
+     "id": "Character_SolveSolid",
+     "name": "Kliff",
+     "type": "outfit",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Kliff the Greymane",
+     "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/a076c5767c5ffd87b76027c2d55def5bfdb5bcf43605e5d0e98737cf43400ce4",
+   "name": "Grace Ashcroft",
+   "kind": "outfit",
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Gaming Legends",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a8c0860e4582bc2b/renderimage_0.png",
+   "gap": 68,
+   "items": [
+    {
+     "id": "Character_GongFiddle",
+     "name": "Grace Ashcroft",
+     "type": "outfit",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Requiem for the Past",
+     "appearances": 2
+    }
+   ]
+  },
+  {
    "id": "v2:/1af446845885a17fec28781b1c7569d7b66e93854c1c006adac79d07e2803af1",
    "name": "X Gon' Give It To Ya",
    "kind": "jamtrack",
@@ -8578,46 +8679,34 @@
    ]
   },
   {
-   "id": "v2:/275a4885202adb90563bfbec086922b6c1919fb1dc706eb25e41c332b6d0b0e5",
-   "name": "Lil Louie",
-   "kind": "backpack",
-   "price": 400,
-   "regular": 400,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
+   "id": "v2:/97515f201d71ea8889570bba75d2fd1ee1cc2f5ac162ea05bb3d48bbdfe48456",
+   "name": "Princess Felicity Fish",
+   "kind": "outfit",
+   "price": 1200,
+   "regular": 1200,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-11",
    "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1d932da72741897c/renderimage_0.png",
-   "gap": 14,
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/68d1cc1b6735d3f5/renderimage_0.png",
+   "gap": 20,
    "items": [
     {
-     "id": "Backpack_Sparrow",
-     "name": "Lil Louie",
+     "id": "CID_872_Athena_Commando_F_TeriyakiFishPrincess",
+     "name": "Princess Felicity Fish",
+     "type": "outfit",
+     "rarity": "Rare",
+     "series": null,
+     "set": "Fishy Kingdom",
+     "appearances": 4
+    },
+    {
+     "id": "BID_620_TeriyakiFishPrincess",
+     "name": "Flutterfish",
      "type": "backpack",
      "rarity": "Rare",
      "series": null,
-     "set": "Let's Hunt Vampires",
-     "appearances": 5
-    }
-   ]
-  },
-  {
-   "id": "v2:/16a3fb3e0cf264f1ecd65dfd4c1d9f777fcd4fd16459e323ed78a859aca480f3",
-   "name": "Wolves",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://cdn.fortnite-api.com/tracks/3b2d1f0ba5b25a97.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_77",
-     "name": "Wolves",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Selena Gomez w/ Marshmello"
+     "set": "Fishy Kingdom",
+     "appearances": 2
     }
    ]
   },
@@ -8672,7 +8761,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Sock 'em",
-     "appearances": 13
+     "appearances": 15
     }
    ]
   },
@@ -8696,38 +8785,6 @@
      "series": null,
      "set": "Dreamy Days",
      "appearances": 2
-    }
-   ]
-  },
-  {
-   "id": "v2:/583a2559a1ad96b0b33773cbad08a21c84df2943cee395e490e0b5478d2eb154",
-   "name": "Polar Patroller",
-   "kind": "outfit",
-   "price": 1500,
-   "regular": 1500,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f67928f207e08f04/renderimage_0.png",
-   "gap": 168,
-   "items": [
-    {
-     "id": "CID_640_Athena_Commando_M_TacticalBear",
-     "name": "Polar Patroller",
-     "type": "outfit",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Bear Brigade",
-     "appearances": 6
-    },
-    {
-     "id": "BID_436_TacticalBear",
-     "name": "Ice Fisher",
-     "type": "backpack",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Bear Brigade",
-     "appearances": 6
     }
    ]
   },
@@ -8824,25 +8881,66 @@
    ]
   },
   {
-   "id": "v2:/f42c922c6d599628e912f8325f2c495dd2d606c43143bc9b5394f1f25e2e0e05",
-   "name": "ELFCALIBUR",
-   "kind": "pickaxe",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-10",
-   "section": "The Elf on the Shelf",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3ec987501b160b76/renderimage_0.png",
-   "gap": "unseen",
+   "id": "v2:/d4dc288c56777c2bb938663aaba509f4fee49b8c33374d1c52d08d8ce81a3583",
+   "name": "Kliff's Shield",
+   "kind": "backpack",
+   "price": 300,
+   "regular": 300,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/32453cfb85f09e1a/renderimage_0.png",
+   "gap": 74,
    "items": [
     {
-     "id": "Pickaxe_PrankCarbon",
-     "name": "ELFCALIBUR",
+     "id": "Backpack_SolveSolid",
+     "name": "Kliff's Shield",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Kliff the Greymane",
+     "appearances": 4
+    }
+   ]
+  },
+  {
+   "id": "v2:/7693d98c2d238f97c9350aaf3edca24df5f977753fbcfa0939edaba8884cb9a1",
+   "name": "Hollow Knight Bundle",
+   "kind": "bundle",
+   "price": 2000,
+   "regular": 2700,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Hollow Knight ",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c9733f09315a5a05/renderimage_0.png",
+   "gap": 57,
+   "items": [
+    {
+     "id": "Companion_PinkySight",
+     "name": "The Knight",
+     "type": "sidekick",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Hollow Knight",
+     "appearances": 2
+    },
+    {
+     "id": "Backpack_PinkySight",
+     "name": "Hallownest Grub",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Hollow Knight",
+     "appearances": 2
+    },
+    {
+     "id": "Pickaxe_PinkySight",
+     "name": "The Knight's Nail",
      "type": "pickaxe",
-     "rarity": "Rare",
-     "series": null,
-     "set": "The Elf on the Shelf",
-     "appearances": 1
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Hollow Knight",
+     "appearances": 2
     }
    ]
   },
@@ -8865,6 +8963,29 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Jordan Shoes",
+     "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/f42c922c6d599628e912f8325f2c495dd2d606c43143bc9b5394f1f25e2e0e05",
+   "name": "ELFCALIBUR",
+   "kind": "pickaxe",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-06",
+   "outDate": "2026-12-10",
+   "section": "The Elf on the Shelf",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3ec987501b160b76/renderimage_0.png",
+   "gap": "unseen",
+   "items": [
+    {
+     "id": "Pickaxe_PrankCarbon",
+     "name": "ELFCALIBUR",
+     "type": "pickaxe",
+     "rarity": "Rare",
+     "series": null,
+     "set": "The Elf on the Shelf",
      "appearances": 1
     }
    ]
@@ -9098,29 +9219,6 @@
    ]
   },
   {
-   "id": "v2:/c7c9addb9024faf715e76addf87ecbf68a80d0aaf63bf828204074ee84757109",
-   "name": "Natsuki",
-   "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-11-28",
-   "outDate": "2026-12-09",
-   "section": "Doki Doki Literature Club! ",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/154c45fe7fc74948/renderimage_0.png",
-   "gap": "unseen",
-   "items": [
-    {
-     "id": "Character_SolveBade",
-     "name": "Natsuki",
-     "type": "outfit",
-     "rarity": "Gaming Legends Series",
-     "series": "Gaming Legends Series",
-     "set": "Doki Doki Literature Club!",
-     "appearances": 2
-    }
-   ]
-  },
-  {
    "id": "v2:/79ca06682198bd9040fe2389dd46703fbb97c7e1662e25a28608adf4ce6a4a2a",
    "name": "Closer",
    "kind": "jamtrack",
@@ -9248,30 +9346,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
-    }
-   ]
-  },
-  {
-   "id": "v2:/88807f9f8b0f08f456423d69bbbbefad47011c42be4009df36ab335fc09a633a",
-   "name": "Yuri",
-   "kind": "outfit",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-11-28",
-   "outDate": "2026-12-09",
-   "section": "Doki Doki Literature Club! ",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9c5ddd0e4df3328a/renderimage_0.png",
-   "gap": "unseen",
-   "items": [
-    {
-     "id": "Character_BeepPrime",
-     "name": "Yuri",
-     "type": "outfit",
-     "rarity": "Gaming Legends Series",
-     "series": "Gaming Legends Series",
-     "set": "Doki Doki Literature Club!",
-     "appearances": 2
+     "appearances": 10
     }
    ]
   },
@@ -9294,7 +9369,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Shoes_BalletChockOstrich",
@@ -9303,7 +9378,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": "Jordan Shoes",
-     "appearances": 10
+     "appearances": 13
     },
     {
      "id": "Character_EssayViewPier",
@@ -9312,7 +9387,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Backpack_EssayViewMyth",
@@ -9321,7 +9396,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Backpack_EssayViewPier",
@@ -9330,7 +9405,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Pickaxe_EssayViewMyth",
@@ -9339,7 +9414,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Pickaxe_EssayViewPier",
@@ -9348,7 +9423,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Wrap_EssayView",
@@ -9357,7 +9432,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "EID_EssayViewMyth",
@@ -9366,7 +9441,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "EID_EssayViewPier",
@@ -9375,7 +9450,7 @@
      "rarity": "Icon Series",
      "series": "Icon Series",
      "set": "Kai Cenat",
-     "appearances": 8
+     "appearances": 10
     }
    ]
   },
@@ -9444,30 +9519,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Pingwin's Last Resort",
-     "appearances": 4
-    }
-   ]
-  },
-  {
-   "id": "v2:/7adf1eca582ea642caf60300a5490af582cd8df99630029970339c9a0b1c5fd1",
-   "name": "Tactical Tek",
-   "kind": "outfit",
-   "price": 800,
-   "regular": 800,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-10",
-   "section": "Infinite",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5136c962fbb85309/renderimage_0.png",
-   "gap": 127,
-   "items": [
-    {
-     "id": "Character_MezzoAce",
-     "name": "Tactical Tek",
-     "type": "outfit",
-     "rarity": "Epic",
-     "series": null,
-     "set": null,
-     "appearances": 4
+     "appearances": 6
     }
    ]
   },
@@ -9500,6 +9552,29 @@
      "series": null,
      "set": "Venture",
      "appearances": 5
+    }
+   ]
+  },
+  {
+   "id": "v2:/7adf1eca582ea642caf60300a5490af582cd8df99630029970339c9a0b1c5fd1",
+   "name": "Tactical Tek",
+   "kind": "outfit",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-06",
+   "outDate": "2026-12-10",
+   "section": "Infinite",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5136c962fbb85309/renderimage_0.png",
+   "gap": 127,
+   "items": [
+    {
+     "id": "Character_MezzoAce",
+     "name": "Tactical Tek",
+     "type": "outfit",
+     "rarity": "Epic",
+     "series": null,
+     "set": null,
+     "appearances": 4
     }
    ]
   },
@@ -9580,6 +9655,29 @@
    ]
   },
   {
+   "id": "v2:/6413009735abfab39ed193e20d35c22698076119083a3ccdc4b64345bd910de5",
+   "name": "The Knight's Nail",
+   "kind": "pickaxe",
+   "price": 800,
+   "regular": 800,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Hollow Knight ",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af2e5ae69ebbc5b6/renderimage_0.png",
+   "gap": 57,
+   "items": [
+    {
+     "id": "Pickaxe_PinkySight",
+     "name": "The Knight's Nail",
+     "type": "pickaxe",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Hollow Knight",
+     "appearances": 2
+    }
+   ]
+  },
+  {
    "id": "v2:/9168d1ec1d147ab77c56cffc0760fb6beda2a5ef2ea588df05709d957c30a91d",
    "name": "Pingwin",
    "kind": "outfit",
@@ -9598,7 +9696,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Pingwin's Last Resort",
-     "appearances": 4
+     "appearances": 6
     }
    ]
   },
@@ -9614,29 +9712,6 @@
    "image": null,
    "gap": null,
    "items": []
-  },
-  {
-   "id": "v2:/9d4d0c6256a36cb8d4f678470c3f2992188e4963138bc9b818f7a90e4a374252",
-   "name": "Elf on the Shelf",
-   "kind": "sidekick",
-   "price": 1200,
-   "regular": 1200,
-   "inDate": "2026-12-06",
-   "outDate": "2026-12-10",
-   "section": "The Elf on the Shelf",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/de3190ce3e31dbdf/renderimage_0.png",
-   "gap": "unseen",
-   "items": [
-    {
-     "id": "Companion_PrankCarbon",
-     "name": "Elf on the Shelf",
-     "type": "sidekick",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": null,
-     "appearances": 1
-    }
-   ]
   },
   {
    "id": "v2:/a82c993c14c6dd7e83a2f4efed83268a3761630195fe1814fb7199d920b9ee00",
@@ -9675,6 +9750,52 @@
      "rarity": "Rare",
      "series": null,
      "set": "Brutal Defender",
+     "appearances": 2
+    }
+   ]
+  },
+  {
+   "id": "v2:/9d4d0c6256a36cb8d4f678470c3f2992188e4963138bc9b818f7a90e4a374252",
+   "name": "Elf on the Shelf",
+   "kind": "sidekick",
+   "price": 1200,
+   "regular": 1200,
+   "inDate": "2026-12-06",
+   "outDate": "2026-12-10",
+   "section": "The Elf on the Shelf",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/de3190ce3e31dbdf/renderimage_0.png",
+   "gap": "unseen",
+   "items": [
+    {
+     "id": "Companion_PrankCarbon",
+     "name": "Elf on the Shelf",
+     "type": "sidekick",
+     "rarity": "Uncommon",
+     "series": null,
+     "set": null,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "id": "v2:/ad85f9bdcc29e1aa4ad5836f9805b59d1b84ebdaf58870c72037b72bd9baa204",
+   "name": "Hallownest Grub",
+   "kind": "backpack",
+   "price": 400,
+   "regular": 400,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Hollow Knight ",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1deb0f2ea2cd4ac9/renderimage_0.png",
+   "gap": 57,
+   "items": [
+    {
+     "id": "Backpack_PinkySight",
+     "name": "Hallownest Grub",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Hollow Knight",
      "appearances": 2
     }
    ]
@@ -9719,7 +9840,7 @@
      "rarity": "Epic",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "Backpack_OutlineLove",
@@ -9728,7 +9849,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
+     "appearances": 10
     },
     {
      "id": "Pickaxe_OutlineLove",
@@ -9737,81 +9858,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Ice and Fire",
-     "appearances": 7
-    }
-   ]
-  },
-  {
-   "id": "v2:/0031379695baf748c1769a7a28fd9cdc9d6757442dd53f4f532b62d1f502eb05",
-   "name": "Wolves Bundle",
-   "kind": "bundle",
-   "price": 1100,
-   "regular": 1300,
-   "inDate": "2026-12-08",
-   "outDate": "2026-12-09",
-   "section": "Locker Heat",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3f6ee425191dba52/renderimage_0.png",
-   "gap": 22,
-   "items": [
-    {
-     "id": "Character_MeekCrow",
-     "name": "Moon Punk Ione",
-     "type": "outfit",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Moon Wolf",
-     "appearances": 7
-    },
-    {
-     "id": "sid_placeholder_77",
-     "name": "Wolves",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Selena Gomez w/ Marshmello"
-    }
-   ]
-  },
-  {
-   "id": "v2:/bf1d4b4dd21383348f10ce944d877b2f976d654d090eafd8058585bef83dbdae",
-   "name": "Ice Fisher",
-   "kind": "backpack",
-   "price": 400,
-   "regular": 400,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/bid_436_tacticalbear/featured.png",
-   "gap": 168,
-   "items": [
-    {
-     "id": "BID_436_TacticalBear",
-     "name": "Ice Fisher",
-     "type": "backpack",
-     "rarity": "Epic",
-     "series": null,
-     "set": "Bear Brigade",
-     "appearances": 6
-    }
-   ]
-  },
-  {
-   "id": "v2:/0d872e52054bde56121ee82924eb705375bd742fa4ad033778bc04fe35c9f0e7",
-   "name": "Armed And Dangerous",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/652d5e69481b9f0e.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_428",
-     "name": "Armed And Dangerous",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Juice WRLD"
+     "appearances": 10
     }
    ]
   },
@@ -9839,6 +9886,27 @@
    ]
   },
   {
+   "id": "v2:/0d872e52054bde56121ee82924eb705375bd742fa4ad033778bc04fe35c9f0e7",
+   "name": "Armed And Dangerous",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/652d5e69481b9f0e.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_428",
+     "name": "Armed And Dangerous",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Juice WRLD"
+    }
+   ]
+  },
+  {
    "id": "v2:/6ac1f2f5eed6283eb5e0750663da8d75d10da00cbd94a05b7dda4c6968233ab1",
    "name": "Wings of Woe",
    "kind": "backpack",
@@ -9857,7 +9925,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Memento Mori",
-     "appearances": 8
+     "appearances": 11
     }
    ]
   },
@@ -9880,7 +9948,7 @@
      "rarity": "Frozen Series",
      "series": "Frozen Series",
      "set": "Frozen Legends",
-     "appearances": 0
+     "appearances": 2
     }
    ]
   },
@@ -9917,29 +9985,6 @@
    "image": null,
    "gap": null,
    "items": []
-  },
-  {
-   "id": "v2:/fd6adb164ec8ee7b06c0d499890dd22416fd67cf2e265241de82b86f8720f46a",
-   "name": "Yellow Glow",
-   "kind": "wrap",
-   "price": 300,
-   "regular": 300,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Rizart's Locker",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7acf69b172383aa3/renderimage_0.png",
-   "gap": 581,
-   "items": [
-    {
-     "id": "Wrap_199_AgentAce",
-     "name": "Yellow Glow",
-     "type": "wrap",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": "Artificial Evolved",
-     "appearances": 3
-    }
-   ]
   },
   {
    "id": "v2:/a7848a8c5764623f53cb51f83d9eadda09bf33c8954d9ded55bd043b5a49ee0d",
@@ -10030,6 +10075,38 @@
    ]
   },
   {
+   "id": "v2:/934806b49efa11779a8b3c11db65ab1e2c2c8aa96ca909cd773071c82f38d18e",
+   "name": "Master Chief",
+   "kind": "outfit",
+   "price": 1500,
+   "regular": 1500,
+   "inDate": "2026-12-10",
+   "outDate": "2026-12-14",
+   "section": "Master Chief",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/87739da4f588b11d/renderimage_0.png",
+   "gap": 101,
+   "items": [
+    {
+     "id": "CID_971_Athena_Commando_M_Jupiter_S0Z6M",
+     "name": "Master Chief",
+     "type": "outfit",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 7
+    },
+    {
+     "id": "BID_665_Jupiter_XD7AK",
+     "name": "Battle Legend",
+     "type": "backpack",
+     "rarity": "Gaming Legends Series",
+     "series": "Gaming Legends Series",
+     "set": "Master Chief",
+     "appearances": 4
+    }
+   ]
+  },
+  {
    "id": "v2:/1a2381838b81aaa1fc0ff4cc73e3a60610a562f400b5a2572c4e082b7a67d595",
    "name": "Venturion Cape",
    "kind": "backpack",
@@ -10106,27 +10183,6 @@
    ]
   },
   {
-   "id": "v2:/0e7c4faf95ff25058c4dc16f736928c8edc6c6890ea3f710f4df3fcfc7af0571",
-   "name": "Black Beatles",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-04",
-   "outDate": "2026-12-10",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/1f97277b25c402e9.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_291",
-     "name": "Black Beatles",
-     "type": "jamtrack",
-     "series": null,
-     "set": "Rae Sremmurd ft. Gucci Mane"
-    }
-   ]
-  },
-  {
    "id": "v2:/4f9d8fe3972024d0d37ad6253477dc74055737159f175fafa8b756c5c307d981",
    "name": "Lil Uzi Star",
    "kind": "backpack",
@@ -10146,6 +10202,27 @@
      "series": "Icon Series",
      "set": "Lil Uzi Vert",
      "appearances": 3
+    }
+   ]
+  },
+  {
+   "id": "v2:/0e7c4faf95ff25058c4dc16f736928c8edc6c6890ea3f710f4df3fcfc7af0571",
+   "name": "Black Beatles",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-04",
+   "outDate": "2026-12-10",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/1f97277b25c402e9.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_291",
+     "name": "Black Beatles",
+     "type": "jamtrack",
+     "series": null,
+     "set": "Rae Sremmurd ft. Gucci Mane"
     }
    ]
   },
@@ -10235,7 +10312,7 @@
      "rarity": "Epic",
      "series": null,
      "set": null,
-     "appearances": 5
+     "appearances": 7
     },
     {
      "id": "EID_SoccerJuggling",
@@ -10244,7 +10321,7 @@
      "rarity": "Rare",
      "series": null,
      "set": null,
-     "appearances": 9
+     "appearances": 11
     },
     {
      "id": "Glider_CyberFuGlitch",
@@ -10253,7 +10330,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Focal Point",
-     "appearances": 11
+     "appearances": 13
     },
     {
      "id": "Backpack_Impulse",
@@ -10262,7 +10339,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Let Them Know",
-     "appearances": 3
+     "appearances": 5
     },
     {
      "id": "Pickaxe_ID_625_HenchmanSummerMale",
@@ -10271,7 +10348,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Undercover Summer",
-     "appearances": 6
+     "appearances": 8
     },
     {
      "id": "Wrap_GreenGlass",
@@ -10280,7 +10357,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": null,
-     "appearances": 4
+     "appearances": 6
     },
     {
      "id": "Shoes_BarkBanquet",
@@ -10289,7 +10366,7 @@
      "rarity": "Uncommon",
      "series": null,
      "set": null,
-     "appearances": 3
+     "appearances": 5
     }
    ]
   },
@@ -10330,47 +10407,6 @@
    ]
   },
   {
-   "id": "v2:/4b13cbfd54663bec0c95ee5498f34fcaf848a288cb686fb7c775647a71b93780",
-   "name": "Doki Doki Literature Club! Bundle",
-   "kind": "bundle",
-   "price": 1800,
-   "regular": 3600,
-   "inDate": "2026-11-28",
-   "outDate": "2026-12-09",
-   "section": "Doki Doki Literature Club! ",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e245df3335eca59/renderimage_0.png",
-   "gap": "unseen",
-   "items": [
-    {
-     "id": "Character_BeepPrime",
-     "name": "Yuri",
-     "type": "outfit",
-     "rarity": "Gaming Legends Series",
-     "series": "Gaming Legends Series",
-     "set": "Doki Doki Literature Club!",
-     "appearances": 2
-    },
-    {
-     "id": "Character_MileAhoy",
-     "name": "Sayori",
-     "type": "outfit",
-     "rarity": "Gaming Legends Series",
-     "series": "Gaming Legends Series",
-     "set": "Doki Doki Literature Club!",
-     "appearances": 2
-    },
-    {
-     "id": "Character_SolveBade",
-     "name": "Natsuki",
-     "type": "outfit",
-     "rarity": "Gaming Legends Series",
-     "series": "Gaming Legends Series",
-     "set": "Doki Doki Literature Club!",
-     "appearances": 2
-    }
-   ]
-  },
-  {
    "id": "v2:/da32bc80100b04f20efb7e1ee2f8907cccee9fcd6a34faab449a6cfe21b18b1a",
    "name": "Miso",
    "kind": "sidekick",
@@ -10390,27 +10426,6 @@
      "series": null,
      "set": "Shinobi Shiba",
      "appearances": 5
-    }
-   ]
-  },
-  {
-   "id": "v2:/c8c6899c1464d1e459f97224061ad76210acb27c95b59a0b24e8463c2289a00a",
-   "name": "Save Your Tears",
-   "kind": "jamtrack",
-   "price": 500,
-   "regular": 500,
-   "inDate": "2026-12-01",
-   "outDate": "2026-12-31",
-   "section": "Jam Tracks",
-   "image": "https://cdn.fortnite-api.com/tracks/b60cb33fbc0f919b.jpg",
-   "gap": null,
-   "items": [
-    {
-     "id": "sid_placeholder_05",
-     "name": "Save Your Tears",
-     "type": "jamtrack",
-     "series": null,
-     "set": "The Weeknd"
     }
    ]
   },
@@ -10438,6 +10453,27 @@
    ]
   },
   {
+   "id": "v2:/c8c6899c1464d1e459f97224061ad76210acb27c95b59a0b24e8463c2289a00a",
+   "name": "Save Your Tears",
+   "kind": "jamtrack",
+   "price": 500,
+   "regular": 500,
+   "inDate": "2026-12-01",
+   "outDate": "2026-12-31",
+   "section": "Jam Tracks",
+   "image": "https://cdn.fortnite-api.com/tracks/b60cb33fbc0f919b.jpg",
+   "gap": null,
+   "items": [
+    {
+     "id": "sid_placeholder_05",
+     "name": "Save Your Tears",
+     "type": "jamtrack",
+     "series": null,
+     "set": "The Weeknd"
+    }
+   ]
+  },
+  {
    "id": "v2:/565a16f2fad4f4ec2dc351a62c91764576fe41d325664a5acef1097dd6d29eda",
    "name": "Nousagi Bunny",
    "kind": "backpack",
@@ -10457,29 +10493,6 @@
      "series": "Icon Series",
      "set": "Usada Pekora",
      "appearances": 3
-    }
-   ]
-  },
-  {
-   "id": "v2:/f8243ce586b4a18f0b434100b9186c279a76c5930933162acd02c86ce332fa66",
-   "name": "Polar Patrollers",
-   "kind": "kicks",
-   "price": 600,
-   "regular": 600,
-   "inDate": "2026-12-07",
-   "outDate": "2026-12-09",
-   "section": "Winter Legends",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/93ea014ec7d43dfa/renderimage_0.png",
-   "gap": 280,
-   "items": [
-    {
-     "id": "Shoes_BlizzardHide",
-     "name": "Polar Patrollers",
-     "type": "shoe",
-     "rarity": "Uncommon",
-     "series": null,
-     "set": null,
-     "appearances": 2
     }
    ]
   },
@@ -10569,7 +10582,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Memento Mori",
-     "appearances": 8
+     "appearances": 10
     },
     {
      "id": "Backpack_Virtuous",
@@ -10578,7 +10591,7 @@
      "rarity": "Rare",
      "series": null,
      "set": "Memento Mori",
-     "appearances": 8
+     "appearances": 11
     }
    ]
   },
@@ -10675,7 +10688,7 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-09T18:59:29.358Z",
+ "fetchedAt": "2026-12-10T01:36:46.217Z",
  "source": "https://fortnite-api.com/v2/shop?language=en",
  "historyFrom": "2025-05-04"
 }
