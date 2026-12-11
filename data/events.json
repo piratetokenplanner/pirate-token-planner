@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-11T13:34:10.115Z",
+    "checkedAt": "2026-12-11T19:18:52.192Z",
     "reachable": true,
     "found": [
      {
@@ -26,14 +26,14 @@
     ],
     "verified": true,
     "hash": "2eeacba2dcf08863",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-11T13:34:10.553Z",
+    "checkedAt": "2026-12-11T19:18:52.571Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "6d3365e41de58d22",
+    "hash": "cab6aff8c3ddad33",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-11T13:34:10.554Z",
+    "checkedAt": "2026-12-11T19:18:52.571Z",
     "reachable": true,
     "found": [
      {
@@ -77,7 +77,7 @@
     ],
     "verified": true,
     "hash": "2eeacba2dcf08863",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-11T13:34:10.839Z",
+    "checkedAt": "2026-12-11T19:18:53.026Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +136,7 @@
      }
     ],
     "verified": true,
-    "hash": "8fe6a27b8ab18717",
+    "hash": "b31b7eb1a624d888",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +144,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-11T13:34:11.020Z",
+    "checkedAt": "2026-12-11T19:18:53.243Z",
     "reachable": true,
     "found": [
      {
@@ -225,5 +225,54 @@
   "sources": [],
   "newsHits": [],
   "status": "pattern"
+ },
+ {
+  "id": "news-4f2c7c4e",
+  "name": "From the news: Infinite Hours This Saturday",
+  "from": "2026-12-12",
+  "to": "2026-12-14",
+  "claim": "reported",
+  "status": "reported",
+  "extraVbucks": 0,
+  "basis": "Detected automatically in the in-game news. Sized like a good shop day (average of the best quarter of past days), because announced drops have no past data of their own.",
+  "fromNews": {
+   "title": "Infinite Hours This Saturday",
+   "body": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.",
+   "fetchedAt": "2026-12-11T19:18:51.967Z"
+  },
+  "fromHistory": {
+   "byKind": {
+    "bundle": 22881,
+    "outfit": 23853,
+    "pickaxe": 6726,
+    "emote": 2394,
+    "backpack": 4611,
+    "instrument": 306,
+    "wrap": 1536,
+    "glider": 1863,
+    "kicks": 1815,
+    "jamtrack": 13917,
+    "other": -159,
+    "contrail": 117,
+    "car": 372,
+    "lego": 156,
+    "sidekick": 1410,
+    "loadingscreen": 174
+   },
+   "from": [
+    {
+     "label": "a good shop day (best quarter of past days), × 3 days"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://fortnite-api.com/v2/news/br?language=en",
+    "verified": true
+   }
+  ],
+  "newsHits": [
+   "Infinite Hours This Saturday"
+  ]
  }
 ]
