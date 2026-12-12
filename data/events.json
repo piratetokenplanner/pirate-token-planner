@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T07:31:01.356Z",
+    "checkedAt": "2026-12-12T13:16:23.880Z",
     "reachable": true,
     "found": [
      {
@@ -26,14 +26,14 @@
     ],
     "verified": true,
     "hash": "ec33aca6d9c54af6",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T07:31:01.605Z",
+    "checkedAt": "2026-12-12T13:16:24.113Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "1a59da9e65b6d9f4",
+    "hash": "1adce368931b2204",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-12T07:31:01.605Z",
+    "checkedAt": "2026-12-12T13:16:24.113Z",
     "reachable": true,
     "found": [
      {
@@ -77,7 +77,7 @@
     ],
     "verified": true,
     "hash": "ec33aca6d9c54af6",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T07:31:01.781Z",
+    "checkedAt": "2026-12-12T13:16:24.481Z",
     "reachable": true,
     "found": [
      {
@@ -136,15 +136,15 @@
      }
     ],
     "verified": true,
-    "hash": "774dc9b31d8d7f94",
-    "changedSinceLastCheck": false
+    "hash": "e6b4945723fa7bb9",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T07:31:01.818Z",
+    "checkedAt": "2026-12-12T13:16:24.689Z",
     "reachable": true,
     "found": [
      {
@@ -238,7 +238,7 @@
   "fromNews": {
    "title": "Infinite Hours This Saturday",
    "body": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.",
-   "fetchedAt": "2026-12-12T07:31:01.240Z"
+   "fetchedAt": "2026-12-12T13:16:23.682Z"
   },
   "fromHistory": {
    "byKind": {
