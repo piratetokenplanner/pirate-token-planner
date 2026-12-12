@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T01:30:56.156Z",
+    "checkedAt": "2026-12-12T07:31:01.356Z",
     "reachable": true,
     "found": [
      {
@@ -25,7 +25,7 @@
      }
     ],
     "verified": true,
-    "hash": "8ef4aa7bce47450b",
+    "hash": "ec33aca6d9c54af6",
     "changedSinceLastCheck": true
    },
    {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T01:30:56.570Z",
+    "checkedAt": "2026-12-12T07:31:01.605Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "ef47634269330017",
+    "hash": "1a59da9e65b6d9f4",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-12T01:30:56.570Z",
+    "checkedAt": "2026-12-12T07:31:01.605Z",
     "reachable": true,
     "found": [
      {
@@ -76,7 +76,7 @@
      }
     ],
     "verified": true,
-    "hash": "8ef4aa7bce47450b",
+    "hash": "ec33aca6d9c54af6",
     "changedSinceLastCheck": true
    }
   ],
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T01:30:56.727Z",
+    "checkedAt": "2026-12-12T07:31:01.781Z",
     "reachable": true,
     "found": [
      {
@@ -137,14 +137,14 @@
     ],
     "verified": true,
     "hash": "774dc9b31d8d7f94",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T01:30:56.890Z",
+    "checkedAt": "2026-12-12T07:31:01.818Z",
     "reachable": true,
     "found": [
      {
@@ -154,7 +154,7 @@
     ],
     "verified": true,
     "hash": "bf4de45d1034cf33",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [
@@ -225,5 +225,54 @@
   "sources": [],
   "newsHits": [],
   "status": "pattern"
+ },
+ {
+  "id": "news-ce1fa9db",
+  "name": "From the news: Infinite Hours This Saturday",
+  "from": "2026-12-19",
+  "to": "2026-12-21",
+  "claim": "reported",
+  "status": "reported",
+  "extraVbucks": 0,
+  "basis": "Detected automatically in the in-game news. Sized like a good shop day (average of the best quarter of past days), because announced drops have no past data of their own.",
+  "fromNews": {
+   "title": "Infinite Hours This Saturday",
+   "body": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.",
+   "fetchedAt": "2026-12-12T07:31:01.240Z"
+  },
+  "fromHistory": {
+   "byKind": {
+    "bundle": 22881,
+    "outfit": 23853,
+    "pickaxe": 6726,
+    "emote": 2394,
+    "backpack": 4611,
+    "instrument": 306,
+    "wrap": 1536,
+    "glider": 1863,
+    "kicks": 1815,
+    "jamtrack": 13917,
+    "other": -159,
+    "contrail": 117,
+    "car": 372,
+    "lego": 156,
+    "sidekick": 1410,
+    "loadingscreen": 174
+   },
+   "from": [
+    {
+     "label": "a good shop day (best quarter of past days), × 3 days"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://fortnite-api.com/v2/news/br?language=en",
+    "verified": true
+   }
+  ],
+  "newsHits": [
+   "Infinite Hours This Saturday"
+  ]
  }
 ]
