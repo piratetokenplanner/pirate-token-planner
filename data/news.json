@@ -1,7 +1,11 @@
 {
- "fetchedAt": "2026-12-12T13:16:23.682Z",
+ "fetchedAt": "2026-12-12T19:08:15.082Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
+  {
+   "title": "Infinite Hours Until 4 PM ET",
+   "body": "Hunt Infinites and snag unvaulted Sprite variants along the way! Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track until 4 PM ET."
+  },
   {
    "title": "A New Era Begins Now",
    "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
@@ -15,12 +19,8 @@
    "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
   },
   {
-   "title": "Loot Fit for a Hero",
-   "body": "Marvel weaponry has hit the Continent! Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor and use them to fight for Victory."
-  },
-  {
-   "title": "Infinite Hours This Saturday",
-   "body": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track."
+   "title": "Drake Outfits",
+   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options."
   }
  ]
 }

@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T13:16:23.880Z",
+    "checkedAt": "2026-12-12T19:08:15.365Z",
     "reachable": true,
     "found": [
      {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T13:16:24.113Z",
+    "checkedAt": "2026-12-12T19:08:15.786Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "1adce368931b2204",
+    "hash": "4ed16a26a95033f4",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-12T13:16:24.113Z",
+    "checkedAt": "2026-12-12T19:08:15.787Z",
     "reachable": true,
     "found": [
      {
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T13:16:24.481Z",
+    "checkedAt": "2026-12-12T19:08:16.417Z",
     "reachable": true,
     "found": [
      {
@@ -137,14 +137,14 @@
     ],
     "verified": true,
     "hash": "e6b4945723fa7bb9",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T13:16:24.689Z",
+    "checkedAt": "2026-12-12T19:08:16.467Z",
     "reachable": true,
     "found": [
      {
@@ -225,54 +225,5 @@
   "sources": [],
   "newsHits": [],
   "status": "pattern"
- },
- {
-  "id": "news-ce1fa9db",
-  "name": "From the news: Infinite Hours This Saturday",
-  "from": "2026-12-19",
-  "to": "2026-12-21",
-  "claim": "reported",
-  "status": "reported",
-  "extraVbucks": 0,
-  "basis": "Detected automatically in the in-game news. Sized like a good shop day (average of the best quarter of past days), because announced drops have no past data of their own.",
-  "fromNews": {
-   "title": "Infinite Hours This Saturday",
-   "body": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.",
-   "fetchedAt": "2026-12-12T13:16:23.682Z"
-  },
-  "fromHistory": {
-   "byKind": {
-    "bundle": 22881,
-    "outfit": 23853,
-    "pickaxe": 6726,
-    "emote": 2394,
-    "backpack": 4611,
-    "instrument": 306,
-    "wrap": 1536,
-    "glider": 1863,
-    "kicks": 1815,
-    "jamtrack": 13917,
-    "other": -159,
-    "contrail": 117,
-    "car": 372,
-    "lego": 156,
-    "sidekick": 1410,
-    "loadingscreen": 174
-   },
-   "from": [
-    {
-     "label": "a good shop day (best quarter of past days), × 3 days"
-    }
-   ]
-  },
-  "sources": [
-   {
-    "url": "https://fortnite-api.com/v2/news/br?language=en",
-    "verified": true
-   }
-  ],
-  "newsHits": [
-   "Infinite Hours This Saturday"
-  ]
  }
 ]
