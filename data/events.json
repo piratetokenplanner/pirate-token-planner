@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T19:08:15.365Z",
+    "checkedAt": "2026-12-13T01:41:36.838Z",
     "reachable": true,
     "found": [
      {
@@ -25,15 +25,15 @@
      }
     ],
     "verified": true,
-    "hash": "ec33aca6d9c54af6",
-    "changedSinceLastCheck": false
+    "hash": "e4d8cee43133ad52",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-12T19:08:15.786Z",
+    "checkedAt": "2026-12-13T01:41:37.121Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "4ed16a26a95033f4",
+    "hash": "d5c39d58b2ed3118",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-12T19:08:15.787Z",
+    "checkedAt": "2026-12-13T01:41:37.121Z",
     "reachable": true,
     "found": [
      {
@@ -76,8 +76,8 @@
      }
     ],
     "verified": true,
-    "hash": "ec33aca6d9c54af6",
-    "changedSinceLastCheck": false
+    "hash": "e4d8cee43133ad52",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T19:08:16.417Z",
+    "checkedAt": "2026-12-13T01:41:39.165Z",
     "reachable": true,
     "found": [
      {
@@ -136,15 +136,15 @@
      }
     ],
     "verified": true,
-    "hash": "e6b4945723fa7bb9",
-    "changedSinceLastCheck": false
+    "hash": "9759313be47ea325",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-12T19:08:16.467Z",
+    "checkedAt": "2026-12-13T01:41:39.238Z",
     "reachable": true,
     "found": [
      {
