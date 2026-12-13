@@ -1,11 +1,7 @@
 {
- "fetchedAt": "2026-12-13T01:41:36.476Z",
+ "fetchedAt": "2026-12-13T07:56:32.619Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
-  {
-   "title": "Live - Champion Cate Meowdy FNCS Cup",
-   "body": "Compete in the Trios Battle Royale or the Trios Zero Build Champion Cate Meowdy FNCS Cup now! Top regional performers will receive the Champion Cate Meowdy Outfit. Find additional details in the Compete Tab."
-  },
   {
    "title": "A New Era Begins Now",
    "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
@@ -19,8 +15,12 @@
    "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
   },
   {
-   "title": "Infinite Hours Tonight 9-11 PM ET",
-   "body": "Infinite Hours power up again tonight, 9-11 PM ET! Hunt Infinites and snag unvaulted Sprite variants along the way. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track."
+   "title": "Drake Outfits",
+   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options."
+  },
+  {
+   "title": "Hotline Bling Emote",
+   "body": "It can only mean one thing..."
   }
  ]
 }
