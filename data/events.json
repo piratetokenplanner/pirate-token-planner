@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-13T19:08:19.049Z",
+    "checkedAt": "2026-12-14T01:35:38.046Z",
     "reachable": true,
     "found": [
      {
@@ -25,15 +25,15 @@
      }
     ],
     "verified": true,
-    "hash": "5d312d1a94fbe615",
-    "changedSinceLastCheck": false
+    "hash": "ae36e8a999a9470e",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-13T19:08:19.467Z",
+    "checkedAt": "2026-12-14T01:35:38.332Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "2b1b87ee2dccda27",
+    "hash": "5ebee56c70da4729",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-13T19:08:19.467Z",
+    "checkedAt": "2026-12-14T01:35:38.332Z",
     "reachable": true,
     "found": [
      {
@@ -76,8 +76,8 @@
      }
     ],
     "verified": true,
-    "hash": "5d312d1a94fbe615",
-    "changedSinceLastCheck": false
+    "hash": "ae36e8a999a9470e",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-13T19:08:20.023Z",
+    "checkedAt": "2026-12-14T01:35:38.454Z",
     "reachable": true,
     "found": [
      {
@@ -136,15 +136,15 @@
      }
     ],
     "verified": true,
-    "hash": "0871a595c7d4b56b",
-    "changedSinceLastCheck": false
+    "hash": "12f2b84ced9d5f96",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-13T19:08:20.147Z",
+    "checkedAt": "2026-12-14T01:35:38.490Z",
     "reachable": true,
     "found": [
      {
@@ -168,22 +168,22 @@
   "status": "pattern",
   "fromHistory": {
    "byKind": {
-    "bundle": 5772,
-    "outfit": 80599,
-    "pickaxe": 7532,
-    "emote": 5261,
-    "backpack": -16404,
-    "instrument": 11227,
-    "wrap": 213,
-    "glider": 5704,
-    "kicks": 6197,
-    "jamtrack": -26795,
-    "other": 1459,
-    "contrail": -430,
-    "car": 158,
+    "bundle": 5786,
+    "outfit": 80802,
+    "pickaxe": 7568,
+    "emote": 5248,
+    "backpack": -16401,
+    "instrument": 11238,
+    "wrap": 227,
+    "glider": 5722,
+    "kicks": 6101,
+    "jamtrack": -26715,
+    "other": 1463,
+    "contrail": -428,
+    "car": 163,
     "lego": -261,
-    "sidekick": -2620,
-    "loadingscreen": -616
+    "sidekick": -2646,
+    "loadingscreen": -615
    },
    "from": [
     {
@@ -192,22 +192,22 @@
      "label": "Winterfest 2025",
      "days": 15,
      "byKind": {
-      "bundle": 5772,
-      "outfit": 80599,
-      "pickaxe": 7532,
-      "emote": 5261,
-      "backpack": -16404,
-      "instrument": 11227,
-      "wrap": 213,
-      "glider": 5704,
-      "kicks": 6197,
-      "jamtrack": -26795,
-      "other": 1459,
-      "contrail": -430,
-      "car": 158,
+      "bundle": 5786,
+      "outfit": 80802,
+      "pickaxe": 7568,
+      "emote": 5248,
+      "backpack": -16401,
+      "instrument": 11238,
+      "wrap": 227,
+      "glider": 5722,
+      "kicks": 6101,
+      "jamtrack": -26715,
+      "other": 1463,
+      "contrail": -428,
+      "car": 163,
       "lego": -261,
-      "sidekick": -2620,
-      "loadingscreen": -616
+      "sidekick": -2646,
+      "loadingscreen": -615
      }
     }
    ]

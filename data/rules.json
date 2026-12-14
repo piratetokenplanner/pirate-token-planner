@@ -73,7 +73,7 @@
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-13T19:08:20.299Z",
+     "checkedAt": "2026-12-14T01:35:38.648Z",
      "reachable": true,
      "found": [
       {
@@ -82,15 +82,15 @@
       }
      ],
      "verified": true,
-     "hash": "2b1e303e4d13d3ba",
-     "changedSinceLastCheck": false
+     "hash": "1ed93cbb70450f43",
+     "changedSinceLastCheck": true
     },
     {
      "url": "https://beebom.com/fortnite-pirate-shop-guide/",
      "mustContain": [
       "14 days"
      ],
-     "checkedAt": "2026-12-13T19:08:20.403Z",
+     "checkedAt": "2026-12-14T01:35:38.672Z",
      "reachable": true,
      "found": [
       {
@@ -99,7 +99,7 @@
       }
      ],
      "verified": true,
-     "hash": "991c5f73ee665f66",
+     "hash": "8e055e81abc9a9b2",
      "changedSinceLastCheck": true
     }
    ],
@@ -116,7 +116,7 @@
      "mustContain": [
       "December 15"
      ],
-     "checkedAt": "2026-12-13T19:08:20.403Z",
+     "checkedAt": "2026-12-14T01:35:38.673Z",
      "reachable": true,
      "found": [
       {
@@ -125,8 +125,8 @@
       }
      ],
      "verified": true,
-     "hash": "2b1e303e4d13d3ba",
-     "changedSinceLastCheck": false
+     "hash": "1ed93cbb70450f43",
+     "changedSinceLastCheck": true
     }
    ],
    "newsHits": [],
@@ -144,7 +144,7 @@
       "gifting",
       "real money bundles"
      ],
-     "checkedAt": "2026-12-13T19:08:20.411Z",
+     "checkedAt": "2026-12-14T01:35:38.681Z",
      "reachable": true,
      "found": [
       {
@@ -161,8 +161,8 @@
       }
      ],
      "verified": true,
-     "hash": "2b1e303e4d13d3ba",
-     "changedSinceLastCheck": false
+     "hash": "1ed93cbb70450f43",
+     "changedSinceLastCheck": true
     }
    ],
    "newsHits": [],
@@ -178,7 +178,7 @@
      "mustContain": [
       "sidekick"
      ],
-     "checkedAt": "2026-12-13T19:08:20.419Z",
+     "checkedAt": "2026-12-14T01:35:38.689Z",
      "reachable": true,
      "found": [
       {
@@ -187,8 +187,8 @@
       }
      ],
      "verified": true,
-     "hash": "2b1e303e4d13d3ba",
-     "changedSinceLastCheck": false
+     "hash": "1ed93cbb70450f43",
+     "changedSinceLastCheck": true
     }
    ],
    "newsHits": [],
@@ -204,7 +204,7 @@
      "mustContain": [
       "00:00 UTC"
      ],
-     "checkedAt": "2026-12-13T19:08:20.564Z",
+     "checkedAt": "2026-12-14T01:35:38.775Z",
      "reachable": true,
      "found": [
       {
@@ -230,7 +230,7 @@
      "mustContain": [
       "2027"
      ],
-     "checkedAt": "2026-12-13T19:08:20.564Z",
+     "checkedAt": "2026-12-14T01:35:38.775Z",
      "reachable": true,
      "found": [
       {
@@ -239,7 +239,7 @@
       }
      ],
      "verified": true,
-     "hash": "991c5f73ee665f66",
+     "hash": "8e055e81abc9a9b2",
      "changedSinceLastCheck": true
     }
    ],
