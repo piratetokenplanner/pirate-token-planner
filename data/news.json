@@ -1,10 +1,18 @@
 {
- "fetchedAt": "2026-12-14T01:35:37.853Z",
+ "fetchedAt": "2026-12-15T01:22:12.921Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
    "title": "A New Era Begins Now",
    "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
+  },
+  {
+   "title": "The Mask is Off",
+   "body": "A familiar face delivers an exclusive look at Marvel Studios’ Avengers: Doomsday – and Doom’s plans for Reload, coming December 17."
+  },
+  {
+   "title": "Winterfest Begins December 17",
+   "body": "Deck the halls with spirited Sprites! Winterfest kicks off December 17 with gifts to unwrap through January 8."
   },
   {
    "title": "Win to Become an Infinite",
@@ -13,14 +21,6 @@
   {
    "title": "The Hammer Is Down",
    "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
-  },
-  {
-   "title": "Drake Outfits",
-   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options."
-  },
-  {
-   "title": "Hotline Bling Emote",
-   "body": "It can only mean one thing..."
   }
  ]
 }

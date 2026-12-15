@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-14T01:35:38.046Z",
+    "checkedAt": "2026-12-15T01:22:13.231Z",
     "reachable": true,
     "found": [
      {
@@ -25,7 +25,7 @@
      }
     ],
     "verified": true,
-    "hash": "ae36e8a999a9470e",
+    "hash": "f51faba5786db2ad",
     "changedSinceLastCheck": true
    },
    {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-14T01:35:38.332Z",
+    "checkedAt": "2026-12-15T01:22:13.678Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "5ebee56c70da4729",
+    "hash": "19ade4a4698575fd",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-14T01:35:38.332Z",
+    "checkedAt": "2026-12-15T01:22:13.679Z",
     "reachable": true,
     "found": [
      {
@@ -76,7 +76,7 @@
      }
     ],
     "verified": true,
-    "hash": "ae36e8a999a9470e",
+    "hash": "f51faba5786db2ad",
     "changedSinceLastCheck": true
    }
   ],
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-14T01:35:38.454Z",
+    "checkedAt": "2026-12-15T01:22:15.771Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +136,7 @@
      }
     ],
     "verified": true,
-    "hash": "12f2b84ced9d5f96",
+    "hash": "41d70bab72ec5be9",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +144,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-14T01:35:38.490Z",
+    "checkedAt": "2026-12-15T01:22:16.028Z",
     "reachable": true,
     "found": [
      {
@@ -153,8 +153,8 @@
      }
     ],
     "verified": true,
-    "hash": "bf4de45d1034cf33",
-    "changedSinceLastCheck": false
+    "hash": "42cdfa4b231de16a",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -164,26 +164,28 @@
     "label": "Winterfest 2025"
    }
   ],
-  "newsHits": [],
-  "status": "pattern",
+  "newsHits": [
+   "winterfest"
+  ],
+  "status": "announced",
   "fromHistory": {
    "byKind": {
-    "bundle": 5786,
-    "outfit": 80802,
-    "pickaxe": 7568,
-    "emote": 5248,
-    "backpack": -16401,
-    "instrument": 11238,
-    "wrap": 227,
-    "glider": 5722,
-    "kicks": 6101,
-    "jamtrack": -26715,
-    "other": 1463,
-    "contrail": -428,
-    "car": 163,
-    "lego": -261,
-    "sidekick": -2646,
-    "loadingscreen": -615
+    "bundle": 4995,
+    "outfit": 80245,
+    "pickaxe": 7485,
+    "emote": 5229,
+    "backpack": -16553,
+    "instrument": 11249,
+    "wrap": 226,
+    "glider": 5763,
+    "kicks": 6096,
+    "jamtrack": -26648,
+    "other": 1467,
+    "contrail": -426,
+    "car": 157,
+    "lego": -260,
+    "sidekick": -2672,
+    "loadingscreen": -614
    },
    "from": [
     {
@@ -192,22 +194,22 @@
      "label": "Winterfest 2025",
      "days": 15,
      "byKind": {
-      "bundle": 5786,
-      "outfit": 80802,
-      "pickaxe": 7568,
-      "emote": 5248,
-      "backpack": -16401,
-      "instrument": 11238,
-      "wrap": 227,
-      "glider": 5722,
-      "kicks": 6101,
-      "jamtrack": -26715,
-      "other": 1463,
-      "contrail": -428,
-      "car": 163,
-      "lego": -261,
-      "sidekick": -2646,
-      "loadingscreen": -615
+      "bundle": 4995,
+      "outfit": 80245,
+      "pickaxe": 7485,
+      "emote": 5229,
+      "backpack": -16553,
+      "instrument": 11249,
+      "wrap": 226,
+      "glider": 5763,
+      "kicks": 6096,
+      "jamtrack": -26648,
+      "other": 1467,
+      "contrail": -426,
+      "car": 157,
+      "lego": -260,
+      "sidekick": -2672,
+      "loadingscreen": -614
      }
     }
    ]
