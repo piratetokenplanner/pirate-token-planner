@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-15T01:22:13.231Z",
+    "checkedAt": "2026-12-16T02:11:36.439Z",
     "reachable": true,
     "found": [
      {
@@ -25,7 +25,7 @@
      }
     ],
     "verified": true,
-    "hash": "f51faba5786db2ad",
+    "hash": "4b66ab38341356ab",
     "changedSinceLastCheck": true
    },
    {
@@ -33,7 +33,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-15T01:22:13.678Z",
+    "checkedAt": "2026-12-16T02:11:36.753Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "19ade4a4698575fd",
+    "hash": "938864c73cbd7cc1",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-15T01:22:13.679Z",
+    "checkedAt": "2026-12-16T02:11:36.753Z",
     "reachable": true,
     "found": [
      {
@@ -76,7 +76,7 @@
      }
     ],
     "verified": true,
-    "hash": "f51faba5786db2ad",
+    "hash": "4b66ab38341356ab",
     "changedSinceLastCheck": true
    }
   ],
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-15T01:22:15.771Z",
+    "checkedAt": "2026-12-16T02:11:39.118Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +136,7 @@
      }
     ],
     "verified": true,
-    "hash": "41d70bab72ec5be9",
+    "hash": "f76c1c963bfe93d1",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +144,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-15T01:22:16.028Z",
+    "checkedAt": "2026-12-16T02:11:39.337Z",
     "reachable": true,
     "found": [
      {
@@ -154,7 +154,7 @@
     ],
     "verified": true,
     "hash": "42cdfa4b231de16a",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [
@@ -170,22 +170,22 @@
   "status": "announced",
   "fromHistory": {
    "byKind": {
-    "bundle": 4995,
-    "outfit": 80245,
-    "pickaxe": 7485,
-    "emote": 5229,
-    "backpack": -16553,
-    "instrument": 11249,
-    "wrap": 226,
-    "glider": 5763,
-    "kicks": 6096,
-    "jamtrack": -26648,
-    "other": 1467,
-    "contrail": -426,
-    "car": 157,
+    "bundle": 4804,
+    "outfit": 80233,
+    "pickaxe": 7394,
+    "emote": 5129,
+    "backpack": -16693,
+    "instrument": 11260,
+    "wrap": 212,
+    "glider": 5804,
+    "kicks": 5826,
+    "jamtrack": -26596,
+    "other": 1471,
+    "contrail": -425,
+    "car": 150,
     "lego": -260,
-    "sidekick": -2672,
-    "loadingscreen": -614
+    "sidekick": -2934,
+    "loadingscreen": -613
    },
    "from": [
     {
@@ -194,22 +194,22 @@
      "label": "Winterfest 2025",
      "days": 15,
      "byKind": {
-      "bundle": 4995,
-      "outfit": 80245,
-      "pickaxe": 7485,
-      "emote": 5229,
-      "backpack": -16553,
-      "instrument": 11249,
-      "wrap": 226,
-      "glider": 5763,
-      "kicks": 6096,
-      "jamtrack": -26648,
-      "other": 1467,
-      "contrail": -426,
-      "car": 157,
+      "bundle": 4804,
+      "outfit": 80233,
+      "pickaxe": 7394,
+      "emote": 5129,
+      "backpack": -16693,
+      "instrument": 11260,
+      "wrap": 212,
+      "glider": 5804,
+      "kicks": 5826,
+      "jamtrack": -26596,
+      "other": 1471,
+      "contrail": -425,
+      "car": 150,
       "lego": -260,
-      "sidekick": -2672,
-      "loadingscreen": -614
+      "sidekick": -2934,
+      "loadingscreen": -613
      }
     }
    ]
