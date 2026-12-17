@@ -1,14 +1,10 @@
 {
- "fetchedAt": "2026-12-17T12:50:08.363Z",
+ "fetchedAt": "2026-12-17T21:57:40.791Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
    "title": "A New Era Begins Now",
    "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
-  },
-  {
-   "title": "The Mask is Off",
-   "body": "A familiar face delivers an exclusive look at Marvel Studios’ Avengers: Doomsday – and Doom’s plans for Reload, coming December 17."
   },
   {
    "title": "The Cabin Is Open, Gifts Await",
@@ -21,6 +17,10 @@
   {
    "title": "The Hammer Is Down",
    "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
+  },
+  {
+   "title": "Conquer Iconic Ground",
+   "body": "Marvel’s heroes and Doctor Doom’s forces are battling for control of Reload! Discover and fight through a mix of classic and brand-new locations, including Castle Doom, the X-Mansion, and Bigtown City."
   }
  ]
 }
