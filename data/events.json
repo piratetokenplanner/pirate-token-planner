@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-17T21:57:41.032Z",
+    "checkedAt": "2026-12-18T05:01:51.318Z",
     "reachable": true,
     "found": [
      {
@@ -25,15 +25,15 @@
      }
     ],
     "verified": true,
-    "hash": "5e71cbffd35eb67b",
-    "changedSinceLastCheck": false
+    "hash": "f51cac6d2f770fcd",
+    "changedSinceLastCheck": true
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-17T21:57:41.357Z",
+    "checkedAt": "2026-12-18T05:01:52.206Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "31f7cce7cda27db1",
+    "hash": "773c24b2d2d0667a",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-17T21:57:41.358Z",
+    "checkedAt": "2026-12-18T05:01:52.207Z",
     "reachable": true,
     "found": [
      {
@@ -76,8 +76,8 @@
      }
     ],
     "verified": true,
-    "hash": "5e71cbffd35eb67b",
-    "changedSinceLastCheck": false
+    "hash": "f51cac6d2f770fcd",
+    "changedSinceLastCheck": true
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-17T21:57:41.552Z",
+    "checkedAt": "2026-12-18T05:01:52.789Z",
     "reachable": true,
     "found": [
      {
@@ -137,14 +137,14 @@
     ],
     "verified": true,
     "hash": "dcf79af5e4a3fd15",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://www.techradar.com/gaming/fortnite-winterfest-2025-start-date",
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-17T21:57:41.755Z",
+    "checkedAt": "2026-12-18T05:01:53.081Z",
     "reachable": true,
     "found": [
      {
@@ -154,7 +154,7 @@
     ],
     "verified": true,
     "hash": "394913be300208b9",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [
