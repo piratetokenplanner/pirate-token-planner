@@ -1,14 +1,10 @@
 {
- "fetchedAt": "2026-12-18T12:29:14.121Z",
+ "fetchedAt": "2026-12-18T21:51:13.156Z",
  "source": "https://fortnite-api.com/v2/news/br?language=en",
  "items": [
   {
    "title": "A New Era Begins Now",
    "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
-  },
-  {
-   "title": "The Cabin Is Open, Gifts Await",
-   "body": "Join the Sprites for holiday havoc in the cabin! Open presents throughout Winterfest to unlock frosty rewards, including two Outfits."
   },
   {
    "title": "Win to Become an Infinite",
@@ -21,6 +17,10 @@
   {
    "title": "Conquer Iconic Ground",
    "body": "Marvel’s heroes and Doctor Doom’s forces are battling for control of Reload! Discover and fight through a mix of classic and brand-new locations, including Castle Doom, the X-Mansion, and Bigtown City."
+  },
+  {
+   "title": "Double XP and Infinite Hours",
+   "body": "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday! Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests."
   }
  ]
 }

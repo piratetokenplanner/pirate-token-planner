@@ -16,7 +16,7 @@
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-18T12:29:14.491Z",
+    "checkedAt": "2026-12-18T21:51:13.432Z",
     "reachable": true,
     "found": [
      {
@@ -26,14 +26,14 @@
     ],
     "verified": true,
     "hash": "2113ecd85bb480c6",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    },
    {
     "url": "https://lootrundown.com/fortnite/event-calendar",
     "mustContain": [
      "December 5"
     ],
-    "checkedAt": "2026-12-18T12:29:14.781Z",
+    "checkedAt": "2026-12-18T21:51:13.843Z",
     "reachable": true,
     "found": [
      {
@@ -42,7 +42,7 @@
      }
     ],
     "verified": true,
-    "hash": "8599c5f8178be55e",
+    "hash": "be0e0a9ebcc75e7f",
     "changedSinceLastCheck": true
    }
   ],
@@ -67,7 +67,7 @@
     "mustContain": [
      "Chapter 8"
     ],
-    "checkedAt": "2026-12-18T12:29:14.782Z",
+    "checkedAt": "2026-12-18T21:51:13.843Z",
     "reachable": true,
     "found": [
      {
@@ -77,7 +77,7 @@
     ],
     "verified": true,
     "hash": "2113ecd85bb480c6",
-    "changedSinceLastCheck": true
+    "changedSinceLastCheck": false
    }
   ],
   "calibrateFrom": [
@@ -127,7 +127,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-18T12:29:17.320Z",
+    "checkedAt": "2026-12-18T21:51:14.352Z",
     "reachable": true,
     "found": [
      {
@@ -136,7 +136,7 @@
      }
     ],
     "verified": true,
-    "hash": "c4ae772e559b64dd",
+    "hash": "badb0133e167ad94",
     "changedSinceLastCheck": true
    },
    {
@@ -144,7 +144,7 @@
     "mustContain": [
      "Winterfest"
     ],
-    "checkedAt": "2026-12-18T12:29:17.483Z",
+    "checkedAt": "2026-12-18T21:51:14.489Z",
     "reachable": true,
     "found": [
      {
@@ -164,10 +164,8 @@
     "label": "Winterfest 2025"
    }
   ],
-  "newsHits": [
-   "winterfest"
-  ],
-  "status": "announced",
+  "newsHits": [],
+  "status": "pattern",
   "fromHistory": {
    "byKind": {
     "bundle": 4543,
