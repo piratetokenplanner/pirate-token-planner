@@ -35,7 +35,7 @@
   "sidekick": 614,
   "loadingscreen": 41
  },
- "method": "past shops 2025-05-04 to 2026-12-17",
+ "method": "past shops 2025-05-04 to 2026-12-18",
  "source": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/tree/history/shop",
  "sources": [
   {
@@ -51,7 +51,7 @@
   }
  ],
  "windowFrom": "2025-05-05",
- "windowTo": "2026-12-17",
+ "windowTo": "2026-12-18",
  "days": [
   {
    "date": "2025-05-05",
@@ -3306,8 +3306,7 @@
     "wrap": 1000,
     "glider": 2100,
     "other": 1200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-19",
@@ -3322,8 +3321,7 @@
     "instrument": 1300,
     "kicks": 3400,
     "jamtrack": 1500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-20",
@@ -3339,8 +3337,7 @@
     "kicks": 4000,
     "pickaxe": 2800,
     "glider": 1700
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-21",
@@ -3355,8 +3352,7 @@
     "instrument": 2600,
     "emote": 1500,
     "glider": 1600
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-22",
@@ -3373,8 +3369,7 @@
     "kicks": 2800,
     "car": 2800,
     "jamtrack": 4500
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-23",
@@ -3390,8 +3385,7 @@
     "kicks": 3400,
     "glider": 500,
     "instrument": 800
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-24",
@@ -3406,8 +3400,7 @@
     "wrap": 1000,
     "glider": 1600,
     "kicks": 1200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-25",
@@ -3422,8 +3415,7 @@
     "emote": 2100,
     "jamtrack": 2500,
     "kicks": 1200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-26",
@@ -3438,8 +3430,7 @@
     "sidekick": 1500,
     "kicks": 4600,
     "glider": 1300
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-27",
@@ -3451,8 +3442,7 @@
     "pickaxe": 5300,
     "wrap": 800,
     "emote": 700
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-28",
@@ -3466,8 +3456,7 @@
     "emote": 2900,
     "backpack": 600,
     "wrap": 1100
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-29",
@@ -3483,8 +3472,7 @@
     "contrail": 400,
     "instrument": 500,
     "jamtrack": 1000
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-30",
@@ -3501,8 +3489,7 @@
     "instrument": 1800,
     "backpack": 1800,
     "jamtrack": 5000
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2025-12-31",
@@ -3517,8 +3504,7 @@
     "glider": 800,
     "instrument": 500,
     "kicks": 3200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-01-01",
@@ -3533,8 +3519,7 @@
     "pickaxe": 2100,
     "glider": 1200,
     "other": 1200
-   },
-   "reserved": true
+   }
   },
   {
    "date": "2026-01-02",
@@ -8541,10 +8526,29 @@
     "kicks": 4600,
     "jamtrack": 1000,
     "wrap": 600
-   }
+   },
+   "reserved": true
+  },
+  {
+   "date": "2026-12-18",
+   "count": 69,
+   "byKind": {
+    "outfit": 13700,
+    "jamtrack": 9000,
+    "backpack": 2300,
+    "bundle": 15600,
+    "pickaxe": 5200,
+    "kicks": 1200,
+    "car": 2000,
+    "glider": 1200,
+    "wrap": 2800,
+    "emote": 500,
+    "sidekick": 1200
+   },
+   "reserved": true
   }
  ],
- "medianDayVbucks": 40100,
+ "medianDayVbucks": 40200,
  "medianByKind": {
   "bundle": 8300,
   "outfit": 15900,
@@ -8683,25 +8687,25 @@
  },
  "genreDays": 199,
  "medianStayDays": 3,
- "staySamples": 225,
+ "staySamples": 226,
  "survival": [
   1,
   0.887,
   0.847,
   0.628,
-  0.384,
-  0.233,
-  0.226,
-  0.073,
-  0.066,
-  0.063,
+  0.385,
+  0.234,
+  0.227,
+  0.075,
+  0.067,
+  0.064,
+  0.03,
   0.029,
-  0.028,
-  0.028,
-  0.026,
+  0.029,
+  0.027,
   0.014,
   0.012,
-  0.011,
+  0.01,
   0.009,
   0.009,
   0.009,
@@ -8716,6 +8720,6 @@
   0.007,
   0.007
  ],
- "survivalDays": 230,
- "snapshots": 593
+ "survivalDays": 231,
+ "snapshots": 594
 }
