@@ -1456,7 +1456,7 @@
    "inDate": "2026-12-19",
    "outDate": "2026-12-19",
    "section": "Fit Check",
-   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bd1d05f13ee63798/renderimage_1.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bd1d05f13ee63798/renderimage_0.png",
    "gap": 154,
    "items": [
     {
@@ -10338,7 +10338,7 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-19T04:54:40.713Z",
+ "fetchedAt": "2026-12-19T11:51:30.606Z",
  "source": "https://fortnite-api.com/v2/shop?language=en",
  "historyFrom": "2025-05-04"
 }
